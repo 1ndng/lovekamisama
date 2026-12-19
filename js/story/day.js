@@ -187,7 +187,8 @@ RIIIZE_ADD({
         }
       },
       {
-        "bg": "images/cg/cg1.jpg"
+        "bg": "images/cg/cg1.jpg",
+        "cg": "cg1"
       },
       {
         "center": true,
@@ -235,7 +236,7 @@ RIIIZE_ADD({
       },
       {
         "center": true,
-        "text": "將太郎嘟起嘴巴，唇上不知是食物油光還是超持久玻璃唇釉在閃閃發光。你吞了吞口水。"
+        "text": "將太郎嘟起嘴巴，唇上不知是食物油光還是超持久玻璃唇釉在閃閃發光。"
       },
       {
         "who": "m1",
@@ -280,6 +281,15 @@ RIIIZE_ADD({
       {
         "center": true,
         "text": "並且很難得地，職業倦怠的你，居然開始期待起這份委託工作了。"
+      },
+      {
+        "center": true,
+        "text": "與將太郎親近度+1",
+        "effects": {
+          "vars": {
+            "close": 1
+          }
+        }
       },
       {
         "flag": "op_done"
