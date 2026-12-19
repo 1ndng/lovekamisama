@@ -126,6 +126,149 @@ window.SITE_DATA = {
         "acts": [ { "label": "與將太郎對話", "sub": "在天界說說話", "do": "scene", "scenes": [], "empty": "將太郎現在不在。" },
                   { "label": "傾聽祈願", "sub": "煩惱・數值", "do": "wish" } ] }
     ],
+    "people": {
+      "m1": {
+        "card": "images/hub/people/m1.jpg",
+        "cardY": 26,
+        "cardZoom": 64,
+        "full": "おおさき しょうたろう",
+        "tags": "",
+        "intro": "",
+        "stats": [
+          {
+            "label": "親近值",
+            "kind": "aff",
+            "id": "m1",
+            "color": "mint"
+          }
+        ]
+      },
+      "m2": {
+        "card": "images/hub/people/m2.jpg",
+        "cardY": 28,
+        "cardZoom": 64,
+        "sec": "將太郎 × 對象",
+        "title": "將太郎 × 恩奭",
+        "full": "송은석",
+        "tags": "",
+        "intro": "",
+        "stats": [
+          {
+            "label": "好感度",
+            "kind": "aff",
+            "id": "m2"
+          },
+          {
+            "label": "親密值",
+            "kind": "pair",
+            "id": "m1-m2",
+            "color": "mint"
+          }
+        ],
+        "mem": true,
+        "memories": []
+      },
+      "m3": {
+        "card": "images/hub/people/m3.jpg",
+        "cardY": 13,
+        "cardZoom": 64,
+        "sec": "將太郎 × 對象",
+        "title": "將太郎 × 成燦",
+        "full": "정성찬",
+        "tags": "",
+        "intro": "",
+        "stats": [
+          {
+            "label": "好感度",
+            "kind": "aff",
+            "id": "m3"
+          },
+          {
+            "label": "親密值",
+            "kind": "pair",
+            "id": "m1-m3",
+            "color": "mint"
+          }
+        ],
+        "mem": true,
+        "memories": []
+      },
+      "m4": {
+        "card": "images/hub/people/m4.jpg",
+        "cardY": 37,
+        "cardZoom": 64,
+        "sec": "將太郎 × 對象",
+        "title": "將太郎 × 元彬",
+        "full": "박원빈",
+        "tags": "",
+        "intro": "",
+        "stats": [
+          {
+            "label": "好感度",
+            "kind": "aff",
+            "id": "m4"
+          },
+          {
+            "label": "親密值",
+            "kind": "pair",
+            "id": "m1-m4",
+            "color": "mint"
+          }
+        ],
+        "mem": true,
+        "memories": []
+      },
+      "m5": {
+        "card": "images/hub/people/m5.jpg",
+        "cardY": 46,
+        "cardZoom": 64,
+        "sec": "將太郎 × 對象",
+        "title": "將太郎 × 炤熙",
+        "full": "이소희",
+        "tags": "",
+        "intro": "",
+        "stats": [
+          {
+            "label": "好感度",
+            "kind": "aff",
+            "id": "m5"
+          },
+          {
+            "label": "親密值",
+            "kind": "pair",
+            "id": "m1-m5",
+            "color": "mint"
+          }
+        ],
+        "mem": true,
+        "memories": []
+      },
+      "m6": {
+        "card": "images/hub/people/m6.jpg",
+        "cardY": 30,
+        "cardZoom": 72,
+        "sec": "將太郎 × 對象",
+        "title": "將太郎 × 燦榮",
+        "full": "Anton Lee",
+        "tags": "",
+        "intro": "",
+        "stats": [
+          {
+            "label": "好感度",
+            "kind": "aff",
+            "id": "m6"
+          },
+          {
+            "label": "親密值",
+            "kind": "pair",
+            "id": "m1-m6",
+            "color": "mint"
+          }
+        ],
+        "mem": true,
+        "memories": []
+      }
+    },
     "tasks": [ { "id": "t1", "title": "找出將太郎喜歡的人是誰", "hint": "變成狗到學校附近閒晃，也許會遇到他。" } ],
     "wishes": []
   },
