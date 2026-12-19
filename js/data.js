@@ -101,6 +101,9 @@ window.SITE_DATA = {
       "h": 269,
       "slice": 30,
       "height": 84
+    },
+    "tools": {
+      "style": "glass"
     }
   },
   "introVideos": {},
