@@ -388,8 +388,7 @@ window.SITE_DATA = {
       {
         "id": "forum",
         "label": "RCARD",
-        "icon": "images/icon_forum.png",
-        "hidden": true
+        "icon": "images/icon_forum.png"
       },
       {
         "id": "phone",
@@ -418,8 +417,7 @@ window.SITE_DATA = {
       {
         "id": "browser",
         "label": "瀏覽器",
-        "icon": "images/icon_browser.png",
-        "hidden": true
+        "icon": "images/icon_browser.png"
       },
       {
         "id": "shop",
@@ -567,7 +565,7 @@ window.SITE_DATA = {
       {
         "id": "m1",
         "cast": "m1",
-        "name": "將太郎",
+        "name": "タロウ",
         "avatar": "images/cast/m1.jpg",
         "status": "",
         "unread": 0,
@@ -578,7 +576,7 @@ window.SITE_DATA = {
       {
         "id": "m2",
         "cast": "m2",
-        "name": "恩奭",
+        "name": "은석",
         "avatar": "images/cast/m2.jpg",
         "status": "",
         "unread": 0,
@@ -589,7 +587,7 @@ window.SITE_DATA = {
       {
         "id": "m3",
         "cast": "m3",
-        "name": "成燦",
+        "name": "성찬",
         "avatar": "images/cast/m3.jpg",
         "status": "",
         "unread": 0,
@@ -600,7 +598,7 @@ window.SITE_DATA = {
       {
         "id": "m4",
         "cast": "m4",
-        "name": "元彬",
+        "name": "원빈",
         "avatar": "images/cast/m4.jpg",
         "status": "",
         "unread": 0,
@@ -611,7 +609,7 @@ window.SITE_DATA = {
       {
         "id": "m5",
         "cast": "m5",
-        "name": "炤熙",
+        "name": "소희",
         "avatar": "images/cast/m5.jpg",
         "status": "",
         "unread": 0,
@@ -622,7 +620,7 @@ window.SITE_DATA = {
       {
         "id": "m6",
         "cast": "m6",
-        "name": "燦榮",
+        "name": "Anton",
         "avatar": "images/cast/m6.jpg",
         "status": "",
         "unread": 0,
