@@ -355,6 +355,7 @@ window.SITE_DATA = {
   "home": {
     "wallpaper": "images/wallpaper.jpg",
     "calendar": {
+      "hidden": true,
       "events": []
     },
     "icons": [
