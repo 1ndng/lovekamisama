@@ -79,7 +79,18 @@ window.SITE_DATA = {
   "title": {
     "name": "LOVE KAMISAMA",
     "subtitle": "",
-    "bg": "images/ui/title.jpg"
+    "bg": "images/ui/title.jpg",
+    "fill": true,
+    "stack": true,
+    "btnImg": "images/ui/title-btn.png",
+    "btnStart": "開始遊戲",
+    "btnLoad": "讀檔",
+    "box": {
+      "left": 51,
+      "top": 40,
+      "width": 42,
+      "height": 33
+    }
   },
   "introVideos": {},
   "storyGap": 700,
