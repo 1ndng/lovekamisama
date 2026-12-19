@@ -120,7 +120,7 @@ window.SITE_DATA = {
     "hints": false,
     "titleBtn": true,
     "talkName": "將太郎",
-    "talk": "……今天也要好好完成委託才行。\n欸，你在看哪裡啦。\n神明大人，你真的有在聽嗎？\n肚子有點餓了……\n那個人……會喜歡什麼呢？\n別一直戳我啦！",
+    "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
     "map": { "places": {
       "p1": { "name": "學校", "x": 50, "y": 18, "text": "放學後的走廊，總有人留到很晚。" },
       "p2": { "name": "神社", "x": 82, "y": 22, "text": "你住的地方。鈴鐺偶爾會自己響。" },
@@ -137,20 +137,17 @@ window.SITE_DATA = {
     "introCards": [
       { "title": "★ 說明 ★", "lines": [
         "這裡是主畫面，你可以在這裡進行你的委託工作。",
-        "「型態轉換」可以切換人類、狗、天使三種型態，每個型態能做的事都不一樣。",
-        "人類型態：查看手機，收訊息、逛社群。",
-        "狗型態：瀏覽地圖，到處閒晃、遇見各種人。",
-        "天使型態：與將太郎對話、傾聽祈願，也只有這個型態能累積親近值。",
-        "上方的「任務」可以隨時確認目前的委託和任務。"
+        "「型態轉換」可以讓你化身為人類、狗、天使三種型態，每個型態能做的事都不一樣。",
+        "「任務」可以讓你確認目前的進度。"
       ] },
-      { "title": "★ 施工中 ★", "lines": ["劇情目前寫到這裡，後面施工中！", "敬請期待～"], "toTitle": true }
+      { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"], "toTitle": true, "again": true }
     ],
     "forms": [
-      { "id": "human", "name": "人類", "image": "images/hub/form-human.png", "say": "手機好像有新訊息……",
+      { "id": "human", "name": "人類", "image": "images/hub/form-human.png", "label": "★ 人類 ★", "say": [ { "text": "視間人類的時刻到了。", "when": "phone" }, { "text": "人類⋯⋯很有趣⋯⋯" } ],
         "acts": [ { "label": "查看手機", "sub": "訊息・照片・社群", "do": "phone" } ] },
-      { "id": "dog", "name": "狗", "image": "images/hub/form-dog.png", "say": "汪！去外面走走吧",
+      { "id": "dog", "name": "狗", "image": "images/hub/form-dog.png", "label": "★ 狗 ★", "say": [ { "text": "汪！出去玩出去玩", "when": "map" }, { "text": "汪汪汪你想當舔狗還是單身狗。" } ],
         "acts": [ { "label": "瀏覽地圖", "sub": "到處閒晃・找人", "do": "map" } ] },
-      { "id": "angel", "name": "天使", "image": "images/hub/form-angel.png", "say": "有人在祈禱……", "short": "對話・祈願",
+      { "id": "angel", "name": "天使", "image": "images/hub/form-angel.png", "label": "★ 天使 ★", "say": [ { "text": "將太郎好像欲言又止。", "when": "talk" }, { "text": "好像聽到了誰的聲音⋯⋯", "when": "wish" }, { "text": "在下是！卡咪撒嗎！" } ], "short": "對話・祈願",
         "acts": [ { "label": "與Taro對話", "sub": "在天界說說話", "do": "scene", "scenes": [], "empty": "將太郎現在不在。" },
                   { "label": "傾聽祈願", "sub": "煩惱・數值", "do": "wish" } ] }
     ],
@@ -166,8 +163,8 @@ window.SITE_DATA = {
         "stats": [
           {
             "label": "親近值",
-            "kind": "aff",
-            "id": "m1",
+            "kind": "vars",
+            "id": "close",
             "color": "mint"
           }
         ]
@@ -176,7 +173,7 @@ window.SITE_DATA = {
         "card": "images/hub/people/m2.jpg",
         "cardY": 28,
         "cardZoom": 64,
-        "sec": "可牽線對象",
+        "sec": "心動男嘉賓",
         "title": "將太郎 × 恩奭",
         "full": "송은석",
         "tags": "",
@@ -201,7 +198,7 @@ window.SITE_DATA = {
         "card": "images/hub/people/m3.jpg",
         "cardY": 13,
         "cardZoom": 64,
-        "sec": "可牽線對象",
+        "sec": "心動男嘉賓",
         "title": "將太郎 × 成燦",
         "full": "정성찬",
         "tags": "",
@@ -226,7 +223,7 @@ window.SITE_DATA = {
         "card": "images/hub/people/m4.jpg",
         "cardY": 37,
         "cardZoom": 64,
-        "sec": "可牽線對象",
+        "sec": "心動男嘉賓",
         "title": "將太郎 × 元彬",
         "full": "박원빈",
         "tags": "",
@@ -251,7 +248,7 @@ window.SITE_DATA = {
         "card": "images/hub/people/m5.jpg",
         "cardY": 46,
         "cardZoom": 64,
-        "sec": "可牽線對象",
+        "sec": "心動男嘉賓",
         "title": "將太郎 × 炤熙",
         "full": "이소희",
         "tags": "",
@@ -276,7 +273,7 @@ window.SITE_DATA = {
         "card": "images/hub/people/m6.jpg",
         "cardY": 30,
         "cardZoom": 72,
-        "sec": "可牽線對象",
+        "sec": "心動男嘉賓",
         "title": "將太郎 × 燦榮",
         "full": "Anton Lee",
         "tags": "",
