@@ -71,6 +71,7 @@ window.SITE_DATA = {
   "posters": [],
   "reactions": [],
   "title": {
+    "restartText": "存檔會保留",
     "name": "LOVE KAMISAMA",
     "subtitle": "",
     "credit": "dng",

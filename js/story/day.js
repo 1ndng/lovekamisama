@@ -86,7 +86,8 @@ RIIIZE_ADD({
             "委託事項：協助委託人在時限內脫單。不計任何手段。"
           ],
           "photo": "images/story/client.jpg",
-          "photoLabel": "委託人照片"
+          "photoLabel": "委託人照片",
+          "mustPhoto": true
         }
       },
       {
