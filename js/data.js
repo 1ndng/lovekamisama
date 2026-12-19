@@ -122,6 +122,7 @@ window.SITE_DATA = {
     "inSettings": ["save", "title"],
     "settingsHide": ["replay", "gallery"],
     "phoneMusic": false,
+    "wishNoTitle": true,
     "text": { "wishNone": "你什麼都沒聽到。", "map": "打開地圖" },
     "cgGlass": true,
     "talkName": "將太郎",
@@ -152,7 +153,7 @@ window.SITE_DATA = {
       { "id": "dog", "name": "狗", "image": "images/hub/form-dog.png", "open": "dog_open", "lockText": "神力不足", "label": "★ 狗 ★", "say": [ { "text": "汪！出去玩出去玩", "when": "map" }, { "text": "汪汪汪你想當舔狗還是單身狗。" } ],
         "acts": [ { "label": "打開地圖", "sub": "到處閒晃・找人", "do": "map" } ] },
       { "id": "angel", "name": "天使", "image": "images/hub/form-angel.png", "label": "★ 天使 ★", "say": [ { "text": "將太郎好像欲言又止。", "when": "talk" }, { "text": "好像聽到了誰的聲音⋯⋯", "when": "wish" }, { "text": "在下是！卡咪撒嗎！" } ], "short": "對話・祈願",
-        "acts": [ { "label": "與Taro對話", "sub": "在天界說說話", "do": "scene", "scenes": [ { "id": "talk_01", "if": "op_done" } ], "empty": ["將太郎睡著了。", "將太郎出門了。", "將太郎看了你一眼，沒有理你。", "將太郎在認真練舞中。", "將太郎在死命地趕作業。"] },
+        "acts": [ { "label": "與他對話", "sub": "在天界說說話", "do": "scene", "scenes": [ { "id": "talk_01", "if": "op_done" } ], "empty": ["將太郎睡著了。", "將太郎出門了。", "將太郎看了你一眼，沒有理你。", "將太郎在認真練舞中。", "將太郎在死命地趕作業。"] },
                   { "label": "傾聽祈願", "sub": "煩惱・數值", "do": "wish" } ] }
     ],
     "people": {
