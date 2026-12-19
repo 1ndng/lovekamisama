@@ -112,9 +112,7 @@ window.SITE_DATA = {
       "pair": 50,
       "flag": "couple_{pair}"
     },
-    "awake": {
-      "value": 3
-    }
+    "awake": false
   },
   "endings": {
     "end": {
