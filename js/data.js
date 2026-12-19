@@ -77,7 +77,7 @@ window.SITE_DATA = {
     "creditBottom": 7.6,
     "bg": "images/ui/title.jpg",
     "fill": true,
-    "contain": true,
+    "keepBottom": 6.5,
     "stack": true,
     "loadStyle": "glass",
     "btnImg": "images/ui/title-btn.png",
@@ -330,6 +330,7 @@ window.SITE_DATA = {
   },
   "game": {
     "version": "0.1.0",
+    "links": [ { "label": "前作", "text": "sosho", "url": "https://1ndng.github.io/sosho/" } ],
     "startDate": "2026-01-01",
     "endDate": "2026-06-30",
     "saveSlots": 10,
