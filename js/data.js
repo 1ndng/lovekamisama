@@ -120,6 +120,7 @@ window.SITE_DATA = {
     "hints": false,
     "titleBtn": true,
     "inSettings": ["save", "title"],
+    "settingsHide": ["replay", "gallery"],
     "phoneMusic": false,
     "text": { "wishNone": "你什麼都沒聽到。", "map": "打開地圖" },
     "cgGlass": true,
