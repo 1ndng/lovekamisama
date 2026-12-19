@@ -301,7 +301,7 @@ window.SITE_DATA = {
     "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "物色身邊男人", "hint": "多去探索各種地方吧！", "if": "op_done" } ],
     "wishes": []
   },
-  "cg": [ { "id": "cg1", "title": "初次見面", "image": "images/cg/cg1.jpg" } ],
+  "cg": [ { "id": "cg1", "title": "與委託人的初見", "image": "images/cg/cg1.jpg" } ],
   "intro": {
     "skip": ["name", "birthday", "photo", "start"],
     "notice": { "title": "★ 警告 ★", "text": "本作為all醬cp向，除外的成員互動皆為cb。\n不保證任何，若有雷到您的部分請自行退出。", "ok": "OK", "back": false },
