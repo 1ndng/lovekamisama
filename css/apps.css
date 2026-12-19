@@ -1,0 +1,312 @@
+/* KakaoTalk */
+.app-overlay { position: absolute; inset: 0; z-index: 5; pointer-events: none; }
+.app-overlay > * { pointer-events: auto; }
+
+/* =========================================================
+ * KakaoTalk
+ * ========================================================= */
+.kakao-app .app-scroll { background: #fff; color: #191919; padding-bottom: 34px; }
+.kk-head { display: flex; align-items: center; justify-content: space-between; padding: 8px 12px 6px 18px; }
+.kk-head h1 { font-size: 22px; margin: 0; font-weight: 700; }
+.kk-chatrow:active { background: #f5f5f5; }
+.kk-chatrow { display: flex; align-items: center; gap: 12px; padding: 9px 18px; }
+.kk-chatrow img { width: 48px; height: 48px; border-radius: 19px; object-fit: cover; flex: none; }
+.kk-chatrow-mid { flex: 1; min-width: 0; }
+.kk-chatrow-mid b { display: block; font-size: 15px; font-weight: 600; }
+.kk-chatrow-mid small { display: block; font-size: 13px; color: #8e8e8e; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 2px; }
+.kk-chatrow-r { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
+.kk-chatrow-r small { font-size: 11px; color: #a0a0a0; white-space: nowrap; }
+.kk-badge { font-style: normal; background: #ff4d3d; color: #fff; font-size: 11px; font-weight: 700; min-width: 18px; height: 18px; line-height: 18px; text-align: center; border-radius: 9px; padding: 0 5px; }
+
+
+/* 聊天室 */
+.kk-chat { position: absolute; inset: 0; z-index: 3; background: #bacee0; display: flex; flex-direction: column; padding-top: 44px; }
+.kk-chat-head { display: grid; grid-template-columns: 40px 1fr 40px; align-items: center; height: 48px; padding: 0 8px; }
+.kk-chat-head a { display: flex; align-items: center; justify-content: center; height: 40px; color: #191919; }
+.kk-chat-head a svg { width: 24px; height: 24px; }
+.kk-chat-head b { font-size: 16px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kk-chat-head svg { width: 23px; height: 23px; }
+.kk-callbtn { display: flex; align-items: center; justify-content: center; height: 40px; color: #191919; }
+.kk-msgs { flex: 1; overflow-y: auto; padding: 6px 10px 12px; overflow-anchor: none; }
+.kk-date { text-align: center; margin: 18px 0 4px; }
+.kk-date span { display: inline-block; background: rgba(0,0,0,.12); color: #fff; font-size: 11.5px; padding: 3px 12px; border-radius: 12px; }
+.kk-msg { display: flex; margin-top: 8px; }   /* 同一個人連續的訊息 */
+.kk-msg.first { margin-top: 18px; }   /* 換人說話 */
+.kk-bubble { max-width: 240px; padding: 7px 10px; border-radius: 13px; font-size: 14.5px; line-height: 1.4; word-break: break-word; white-space: pre-line; position: relative; }
+.kk-msg.me { justify-content: flex-end; align-items: flex-end; gap: 5px; }
+.kk-msg.me .kk-bubble { background: #fee500; color: #191919; }
+.kk-msg.me .kk-bubble.tail { border-top-right-radius: 3px; }
+.kk-meta { display: flex; flex-direction: column; align-items: flex-end; font-size: 10px; color: #556677; line-height: 1.25; white-space: nowrap; }
+.kk-meta i { font-style: normal; color: #f2c200; font-weight: 700; font-size: 11px; }
+.kk-meta small { font-size: 10px; }
+.kk-msg.them { gap: 8px; }
+.kk-av { width: 38px; height: 38px; border-radius: 15px; object-fit: cover; flex: none; }
+.kk-them-col { min-width: 0; }
+.kk-name { font-size: 12px; color: #4b5a68; margin: 0 0 4px 2px; }
+.kk-ntime { display: none; font-style: normal; }   /* 名字後面的 [時間]：只有像素風顯示 */
+.kk-row { display: flex; align-items: flex-end; gap: 5px; }
+.kk-msg.them .kk-bubble { background: #fff; }
+.kk-msg.them .kk-bubble.tail { border-top-left-radius: 3px; }
+.kk-row .kk-meta { align-items: flex-start; }
+.kk-input { display: flex; align-items: center; gap: 6px; background: #fff; padding: 6px 8px 40px 12px; }
+.kk-field { flex: 1; display: flex; align-items: center; background: #f4f4f4; border-radius: 18px; padding: 0 6px 0 14px; height: 36px; }
+.kk-field input { flex: 1; min-width: 0; border: 0; background: none; outline: none; font: inherit; font-size: 16px; }
+.kk-send { width: 34px; height: 34px; border-radius: 50%; background: #fee500; color: #191919; display: flex; align-items: center; justify-content: center; }
+.kk-send:disabled { background: #f0f0f0; color: #b4b4b4; }
+.kk-send svg { width: 20px; height: 20px; }
+
+.kk-photo { display: block; max-width: 200px; border-radius: 12px; overflow: hidden; background: #ddd; }
+.kk-photo img { display: block; width: 100%; height: auto; max-height: 300px; object-fit: cover; }
+.kk-viewer { position: absolute; inset: 0; z-index: 6; background: #000; display: flex; align-items: center; justify-content: center; }
+.kk-viewer img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.kk-viewer video { max-width: 100%; max-height: 100%; }
+.kk-video { position: relative; }
+.kk-video video { display: block; width: 100%; height: auto; max-height: 300px; object-fit: cover; pointer-events: none; }
+.kk-play { position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: rgba(0,0,0,.45); }
+.kk-play::after { content: ''; position: absolute; left: 17px; top: 13px; border-left: 14px solid #fff; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+
+
+
+/* 群組聊天室 */
+.kk-count { font-style: normal; font-weight: 400; color: #a0a0a0; font-size: .9em; margin-left: 5px; }
+/* 群組頭貼：圓形大頭照、白框、互相疊一點（照 Kakao 的樣子） */
+.kk-gav { position: relative; display: block !important; background: none !important; border-radius: 0 !important; overflow: visible; }
+.kk-gav img { position: absolute; border-radius: 50% !important; border: 2px solid #fff; object-fit: cover; box-sizing: border-box; }
+.kk-gav.n1 img { inset: 0; width: 100%; height: 100%; }
+.kk-gav.n2 img { width: 66%; height: 66%; }
+.kk-gav.n2 img:nth-child(1) { left: 0; top: 0; }
+.kk-gav.n2 img:nth-child(2) { right: 0; bottom: 0; }
+.kk-gav.n3 img { width: 56%; height: 56%; }
+.kk-gav.n3 img:nth-child(1) { left: 22%; top: 0; }
+.kk-gav.n3 img:nth-child(2) { left: 0; bottom: 0; }
+.kk-gav.n3 img:nth-child(3) { right: 0; bottom: 0; }
+.kk-gav.n4 img { width: 52%; height: 52%; }
+.kk-gav.n4 img:nth-child(1) { left: 0; top: 0; }
+.kk-gav.n4 img:nth-child(2) { right: 0; top: 0; }
+.kk-gav.n4 img:nth-child(3) { left: 0; bottom: 0; }
+.kk-gav.n4 img:nth-child(4) { right: 0; bottom: 0; }
+.kk-chatrow-av { width: 48px; height: 48px; border-radius: 19px; object-fit: cover; flex: none; }
+
+/* KakaoTalk 密碼畫面（照 Kakao 的「My 비밀번호 입력」排版）：白底、標題在上方、黃色圓點、數字鍵盤在下方 */
+.kk-lock { position: absolute; inset: 0; z-index: 4; background: #fff; color: #191919; display: flex; flex-direction: column; align-items: center; padding: 0 0 44px; }
+.kk-lock::before { content: ""; flex: 0 0 22%; }   /* 標題放在畫面約 1/4 高的位置 */
+.kk-lock-title { font-size: 25px; font-weight: 700; letter-spacing: -.3px; }
+.kk-lock-hint { margin-top: 10px; font-size: 15px; color: #8a8a8a; }
+.kk-lock-dots { display: flex; gap: 34px; margin-top: 34px; height: 20px; align-items: center; }
+/* 還沒輸入：灰色短橫線；輸入後：黃色圓點 */
+.kk-lock-dots i { width: 18px; height: 3px; border-radius: 2px; background: #a8a8a8; transition: all .12s; }
+.kk-lock-dots i.on { width: 19px; height: 19px; border-radius: 50%; background: #f7df3f; }
+.kk-lock-dots.shake { animation: lockshake .4s; }
+.kk-lock-keys { margin-top: auto; width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); row-gap: 6px; padding: 0 18px; }
+.kk-lock-key { height: 74px; font-size: 32px; font-weight: 300; color: #191919; }
+.kk-lock-key:active { color: #999; }
+.kk-lock-del { height: 74px; display: flex; align-items: center; justify-content: center; color: #8a8a8a; }
+.kk-lock-del svg { width: 32px; height: 22px; }
+
+/* Kakao 通話紀錄泡泡 */
+.kk-call { display: flex; align-items: center; gap: 9px; padding: 9px 13px 9px 11px; }
+.kk-call svg { width: 24px; height: 24px; flex: none; }
+.kk-call span { display: flex; flex-direction: column; line-height: 1.25; }
+.kk-call b { font-weight: 600; font-size: 14px; }
+.kk-call small { font-size: 12px; opacity: .65; }
+
+/* Kakao 連結訊息（點了打開論壇文章） */
+.kk-link { display: flex; flex-direction: column; gap: 3px; max-width: 230px; padding: 10px 12px; background: #fff; color: #191919; text-decoration: none; }
+.kk-link small { font-size: 11px; color: #8a8a8a; }
+.kk-link b { font-size: 14px; font-weight: 600; line-height: 1.35; }
+.kk-link span { font-size: 11px; color: #3b6db8; word-break: break-all; }
+.kk-link:active { filter: brightness(.95); }
+
+/* Kakao 收回的訊息 */
+.kk-msg .kk-bubble.kk-recalled { display: flex; align-items: center; gap: 5px; background: rgba(255,255,255,.55); color: #6b7682; font-size: 13.5px; }
+.kk-recalled svg { width: 16px; height: 16px; flex: none; }
+/* 語音訊息 */
+.kk-voicebox { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-width: 0; }
+.kk-msg.me .kk-voicebox { align-items: flex-end; }
+.kk-msg .kk-bubble.kk-voice { display: flex; align-items: center; gap: 8px; border: 0; font: inherit; color: inherit; cursor: pointer; min-width: 150px; }
+.kk-vplay { width: 0; height: 0; border-style: solid; border-width: 6px 0 6px 10px; border-color: transparent transparent transparent currentColor; flex: none; }
+.kk-voice.on .kk-vplay { width: 10px; height: 12px; border: 0; border-left: 3px solid currentColor; border-right: 3px solid currentColor; box-sizing: border-box; }
+.kk-vwave { display: flex; align-items: center; gap: 2px; flex: 1; height: 18px; }
+.kk-vwave b { width: 2px; border-radius: 1px; background: currentColor; opacity: .55; height: 40%; }
+.kk-vwave b:nth-child(3n) { height: 80%; } .kk-vwave b:nth-child(4n+1) { height: 60%; } .kk-vwave b:nth-child(5n) { height: 100%; }
+.kk-voice.on .kk-vwave b { animation: kkWave .8s ease-in-out infinite alternate; }
+.kk-voice.on .kk-vwave b:nth-child(2n) { animation-delay: .3s; }
+@keyframes kkWave { to { transform: scaleY(.4); } }
+.kk-vlen { font-size: 12px; opacity: .7; flex: none; }
+.kk-vtext { border: 0; background: none; color: #6b7682; font: inherit; font-size: 12px; padding: 0 4px; cursor: pointer; text-decoration: underline; }
+.kk-vtextbox { font-size: 13px; color: #4a5560; background: rgba(255,255,255,.6); border-radius: 10px; padding: 6px 10px; max-width: 220px; }
+.kk-expired { width: 150px; height: 110px; border-radius: 10px; background: #dfe3e8; color: #8a949e; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 12.5px; }
+.kk-expired svg { width: 30px; height: 30px; }
+
+/* 自己的聊天室：名字旁的「我」 */
+.kk-me-tag { display: inline-flex; align-items: center; justify-content: center; min-width: 17px; height: 17px; padding: 0 4px; margin-left: 5px; border-radius: 50%; background: #5f6b7a; color: #fff; font-size: 10.5px; font-style: normal; font-weight: 700; vertical-align: 2px; }
+
+/* ---------- 即時訊息的通知橫幅 ---------- */
+.kk-banner { position: absolute; left: 8px; right: 8px; top: 50px; z-index: 95; display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 22px;
+  background: rgba(245,245,247,.88); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); box-shadow: 0 8px 28px rgba(0,0,0,.18); color: #111;
+  transform: translateY(-200%); transition: transform .35s cubic-bezier(.2,.8,.2,1); text-decoration: none; }
+.kk-banner.show { transform: none; }
+.kk-banner-av { width: 42px; height: 42px; border-radius: 12px; object-fit: cover; flex: none; }
+.kk-banner-txt { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.kk-banner-now { position: absolute; right: 16px; top: 13px; font-size: 13px; color: #8e8e93; }
+.kk-banner-txt b { padding-right: 40px; }
+.kk-banner-txt b { font-size: 15px; font-weight: 700; }
+.kk-banner-txt span { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+
+/* 對方正在輸入 */
+.kk-typing { display: inline-flex; gap: 4px; align-items: center; padding: 11px 13px; }
+.kk-typing i { width: 6px; height: 6px; border-radius: 50%; background: #9aa3ad; animation: kkDot 1.2s infinite ease-in-out; }
+.kk-typing i:nth-child(2) { animation-delay: .2s; }
+.kk-typing i:nth-child(3) { animation-delay: .4s; }
+@keyframes kkDot { 0%, 60%, 100% { opacity: .35; transform: none; } 30% { opacity: 1; transform: translateY(-3px); } }
+
+/* 通話紀錄泡泡可以點（再打一次） */
+button.kk-call { font: inherit; color: inherit; text-align: left; cursor: pointer; }
+
+/* =========================================================
+ * KakaoTalk 語音通話畫面
+ * ========================================================= */
+.kc { position: absolute; inset: 0; z-index: 45; overflow: hidden; color: #fff; background: #1c1c1e; display: flex; flex-direction: column; align-items: center; padding: 58px 0 54px; opacity: 0; transform: translateY(24px); transition: opacity .25s, transform .25s; }
+.kc.show { opacity: 1; transform: none; }
+.kc.kc-story { z-index: 90; }   /* 劇情裡打來的電話：蓋在劇情畫面上面 */
+.kc.kc-story.kc-kept { z-index: 40; }   /* keep：講完沒掛，退到劇情（對話框、許願選單）後面 */
+.kc.kc-kept .kc-btns { visibility: hidden; }
+#phone.kc-keeping .day-stage, #phone.kc-keeping .day-fade { display: none; }   /* 電話沒掛的時候：背景是通話畫面，不是日期畫面 */
+.kc-bg { position: absolute; inset: -40px; background: #333 center / cover no-repeat; filter: blur(30px) brightness(.45) saturate(1.2); }
+.kc > *:not(.kc-bg) { position: relative; }
+.kc-top { display: flex; align-items: center; gap: 6px; font-size: 13px; opacity: .85; }
+.kc-top svg { width: 15px; height: 15px; }
+.kc-who { display: flex; flex-direction: column; align-items: center; margin-top: 34px; transition: margin .3s; }
+.kc-who img { width: 104px; height: 104px; border-radius: 40px; object-fit: cover; box-shadow: 0 6px 24px rgba(0,0,0,.3); transition: width .3s, height .3s, border-radius .3s; }
+.kc-who b { font-size: 26px; font-weight: 600; margin-top: 16px; }
+.kc-who span { font-size: 15px; opacity: .8; margin-top: 6px; font-variant-numeric: tabular-nums; min-height: 1.3em; }
+/* 接通後頭貼縮小，讓出字幕的位置 */
+.kc.connected .kc-who { margin-top: 18px; }
+.kc.connected .kc-who img { width: 72px; height: 72px; border-radius: 28px; }
+.kc.connected .kc-who b { font-size: 21px; margin-top: 10px; }
+.kc-caps { flex: 1; min-height: 0; width: 100%; overflow-y: auto; padding: 14px 22px 6px; display: flex; flex-direction: column; gap: 10px; scrollbar-width: none; }
+.kc-caps::-webkit-scrollbar { display: none; }
+.kc-cap { max-width: 82%; animation: kcIn .25s; }
+.kc-cap div { font-size: 16px; line-height: 1.45; }
+.kc-cap small { display: block; font-size: 12.5px; opacity: .65; margin-top: 2px; }
+.kc-cap.them { align-self: flex-start; }
+.kc-cap.me { align-self: flex-end; text-align: right; color: #fee500; }
+@keyframes kcIn { from { opacity: 0; transform: translateY(6px); } }
+.kc-choices { width: 100%; display: flex; flex-direction: column; gap: 8px; padding: 0 22px; }
+.kc-choices:not(:empty) { margin-bottom: 18px; }
+.kc-choices button { background: rgba(255,255,255,.16); color: #fff; border-radius: 14px; padding: 12px 14px; font-size: 15px; text-align: center; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.kc-choices button:active { background: rgba(255,255,255,.3); }
+.kc-choices small { display: block; font-size: 12px; opacity: .7; margin-top: 2px; }
+.kc-btns { display: flex; justify-content: center; gap: 34px; width: 100%; }
+.kc-btns > div { display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 12px; opacity: .95; }
+.kc-btns button { width: 66px; height: 66px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; }
+.kc-btns svg { width: 30px; height: 30px; }
+.kc-red { background: #ff3b30; }
+.kc-green { background: #34c759; }
+.kc-in { gap: 120px; }
+.kc-in .kc-green svg { animation: kcRing 1.2s infinite; }
+@keyframes kcRing { 0%, 60%, 100% { transform: none; } 10%, 30%, 50% { transform: rotate(-14deg); } 20%, 40% { transform: rotate(14deg); } }
+
+/* 選項式回覆：輸入框上面一行選項，太多可以左右滑；點了放進輸入框（不能修改，點別的選項換掉） */
+.kk-choices { flex: none; display: flex; gap: 8px; padding: 10px 12px 8px; background: #fff; border-top: 1px solid #ececec; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+.kk-choices::-webkit-scrollbar { display: none; }
+.kk-choices[hidden] { display: none; }
+.kk-chip { flex: none; white-space: nowrap; padding: 8px 14px; border-radius: 16px; background: #fff; border: 1px solid #d9d9d9; color: #191919; font: inherit; font-size: 15px; line-height: 1.3; }
+.kk-chip:active { background: #f4f4f4; }
+.kk-chip.on { background: #fff8c4; border-color: #f2d600; }
+.kk-field input[readonly] { cursor: default; }
+
+/* 聊天室右上角按鈕（電話、群組選單） */
+.kk-chat-head { grid-template-columns: 80px 1fr 80px; }
+.kk-chat-head b { text-align: center; }
+.kk-head-btns { display: flex; justify-content: flex-end; }
+.kk-head-btns .kk-callbtn { width: 38px; }
+/* 群組的聊天室成員：從右邊滑出來 */
+.kk-drawer { position: absolute; inset: 0; z-index: 30; }
+.kk-drawer-bg { position: absolute; inset: 0; background: rgba(0,0,0,.35); opacity: 0; transition: opacity .25s; }
+.kk-drawer-panel { position: absolute; top: 0; right: 0; bottom: 0; width: 78%; padding-top: 54px; background: #fff; transform: translateX(100%); transition: transform .25s; display: flex; flex-direction: column; }
+.kk-drawer.show .kk-drawer-bg { opacity: 1; }
+.kk-drawer.show .kk-drawer-panel { transform: none; }
+.kk-drawer-head { display: flex; align-items: baseline; gap: 6px; padding: 10px 18px 12px; border-bottom: .5px solid #e5e5e5; }
+.kk-drawer-head b { font-size: 16px; font-weight: 600; }
+.kk-drawer-head span { font-size: 14px; color: #999; }
+.kk-drawer-list { flex: 1; overflow-y: auto; padding: 6px 0 40px; }
+.kk-mem { display: flex; align-items: center; gap: 12px; padding: 8px 18px; color: #191919; text-decoration: none; }
+.kk-mem img { width: 40px; height: 40px; border-radius: 15px; object-fit: cover; }
+.kk-mem b { font-size: 15px; font-weight: 500; }
+.kk-mem .kk-me-tag { margin-left: -4px; }
+/* 群組通話 */
+.kc-group { display: flex; justify-content: center; }
+.kc-group img { width: 64px; height: 64px; border-radius: 24px; object-fit: cover; margin: 0 -6px; border: 2px solid rgba(255,255,255,.25); box-shadow: 0 4px 14px rgba(0,0,0,.3); }
+.kc.connected .kc-group img { width: 48px; height: 48px; border-radius: 18px; }
+.kc-who b small { font-size: .7em; opacity: .65; font-weight: 500; }
+.kc-cap i { display: block; font-style: normal; font-size: 12px; opacity: .65; margin-bottom: 2px; }
+
+/* 好友的個人檔案（點頭貼、聊天室上方的名字、群組成員） */
+.kk-chat-head b[data-kprof] { cursor: pointer; }
+.kk-av[data-kprof] { cursor: pointer; }
+button.kk-mem { width: 100%; background: none; border: 0; font: inherit; text-align: left; cursor: pointer; }
+.kk-prof { position: absolute; inset: 0; z-index: 40; overflow: hidden; color: #fff; background: #4a4f57; opacity: 0; transition: opacity .2s; }
+.kk-prof.show { opacity: 1; }
+.kk-prof-bg { position: absolute; inset: -40px; background: center / cover no-repeat; filter: blur(26px) brightness(.55); }
+.kk-prof-bg.own { inset: 0; filter: brightness(.8); }
+.kk-prof > *:not(.kk-prof-bg) { position: relative; }
+.kk-prof-x { position: absolute !important; top: 52px; left: 12px; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; color: #fff; background: none; border: 0; }
+.kk-prof-x svg { width: 24px; height: 24px; }
+.kk-prof-main { position: absolute !important; left: 0; right: 0; bottom: 170px; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 0 30px; text-align: center; }
+.kk-prof-main img { width: 96px; height: 96px; border-radius: 36px; object-fit: cover; }
+.kk-prof-main b { display: inline-flex; align-items: center; gap: 4px; font-size: 20px; font-weight: 600; }
+.kk-prof-main small { font-size: 13px; opacity: .75; }
+.kk-prof-pen { display: inline-flex; width: 28px; height: 28px; align-items: center; justify-content: center; color: #fff; background: none; border: 0; opacity: .85; }
+.kk-prof-pen svg { width: 18px; height: 18px; }
+.kk-prof-edit { display: flex; gap: 8px; width: 100%; }
+.kk-prof-edit input { flex: 1; min-width: 0; padding: 9px 12px; border: 0; border-bottom: 1.5px solid rgba(255,255,255,.8); background: transparent; color: #fff; font: inherit; font-size: 18px; text-align: center; outline: none; }
+.kk-prof-edit input::placeholder { color: rgba(255,255,255,.5); }
+.kk-prof-edit button { padding: 0 12px; border: 0; border-radius: 10px; background: #fee500; color: #191919; font: inherit; font-size: 14px; font-weight: 600; }
+.kk-prof-acts { position: absolute !important; left: 0; right: 0; bottom: 60px; display: flex; justify-content: center; gap: 46px; padding-top: 18px; border-top: .5px solid rgba(255,255,255,.25); margin: 0 24px; }
+.kk-prof-acts a, .kk-prof-acts button { display: flex; flex-direction: column; align-items: center; gap: 6px; color: #fff; text-decoration: none; background: none; border: 0; font: inherit; font-size: 12px; }
+.kk-prof-acts svg { width: 26px; height: 26px; }
+/* 每日聊天聊完：「繼續」按鈕（取代輸入框） */
+.kk-choices.kk-done-bar { padding: 12px 12px 46px; }
+.kk-older { text-align: center; margin: 14px 0 2px; }
+.kk-older span { display: inline-block; color: rgba(0,0,0,.42); font-size: 11.5px; padding: 3px 10px; }
+
+/* 每日聊天的 dark：全暗 1 秒，再漸漸亮起來（js/apps/kakao.js） */
+.kk-dark { position: absolute; inset: 0; background: #000; z-index: 9999; opacity: 1; transition: opacity .8s ease; pointer-events: none; border-radius: inherit; }
+.kk-dark.out { opacity: 0; }
+
+/* 好感的模糊提示：外框愛心 + 從下往上填滿的愛心（--h = 填滿的比例） */
+.kk-heart { position: relative; display: inline-block; width: 13px; height: 13px; margin-left: 5px; vertical-align: -1px; }
+.kk-heart svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.kk-heart svg:first-child { fill: none; stroke: #f19ab8; stroke-width: 2.2; }
+.kk-heart svg:last-child { fill: #f06292; clip-path: inset(calc(100% - var(--h, 0%)) 0 0 0); transition: clip-path .4s; }
+.kk-heart.big { width: 22px; height: 22px; margin: 0; }
+
+/* 電腦（滑鼠）：左右捲動的區塊可以拖曳（js/desktop.js）；手機不受影響 */
+@media (hover: hover) and (pointer: fine) {
+  .kk-choices, .ig-hl, .ig-car, .pt-strip { cursor: grab; }
+  .dt-dragging, .dt-dragging * { cursor: grabbing !important; user-select: none; }
+}
+
+/* 存照片到遊戲相簿（js/photo-save.js）：長按不出瀏覽器本身的選單，改出「儲存影像」 */
+#app-ig .ig-car img, #app-ig .ig-car video, #app-x .x-imgs img, #app-x .x-imgs video, #app-x .x-viewer img,
+#app-kakao .kk-photo img, #app-kakao .kk-video, #kakao-overlay .kk-viewer img, #kakao-overlay .kk-viewer video { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; -webkit-user-drag: none; }
+.ps-sheet-wrap { position: absolute; inset: 0; z-index: 120; }
+.ps-sheet-bg { position: absolute; inset: 0; background: rgba(0,0,0,0); transition: background .25s; }
+.ps-sheet { position: absolute; left: 8px; right: 8px; bottom: 34px; transform: translateY(130%); transition: transform .3s cubic-bezier(.2,.8,.2,1); font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang TC", "Noto Sans TC", sans-serif; }
+.ps-sheet-wrap.show .ps-sheet-bg { background: rgba(0,0,0,.35); }
+.ps-sheet-wrap.show .ps-sheet { transform: none; }
+.ps-grp { border-radius: 14px; overflow: hidden; background: rgba(250,250,252,.96); }
+.ps-grp button, .ps-cancel { display: block; width: 100%; height: 56px; font-size: 19px; color: var(--pk-blue,#007aff); background: none; border: 0; }
+.ps-cancel { margin-top: 8px; border-radius: 14px; background: #fff; font-weight: 600; }
+/* 聊天室傳照片（kakao.chatPhotos） */
+.kk-attach { border: 0; background: none; color: #9aa3ad; padding: 4px; display: grid; place-items: center; cursor: pointer; }
+.kk-attach svg { width: 24px; height: 24px; }
+.kk-pick { position: absolute; inset: 0; z-index: 60; background: #fff; display: flex; flex-direction: column; }
+.kk-pick-bar { display: flex; align-items: center; justify-content: space-between; padding: 54px 14px 10px; border-bottom: 1px solid #eee; }
+.kk-pick-bar button { border: 0; background: none; font: inherit; color: var(--pk-blue,#3478f6); cursor: pointer; }
+.kk-pick-grid { flex: 1; overflow-y: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; align-content: start; }
+.kk-pick-grid button { border: 0; padding: 0; aspect-ratio: 1; overflow: hidden; background: #eee; cursor: pointer; }
+.kk-pick-grid img, .kk-pick-grid video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.kk-pick-none { text-align: center; color: #888; margin-top: 40px; }

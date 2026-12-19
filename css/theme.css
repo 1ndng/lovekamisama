@@ -1,0 +1,311 @@
+/* =========================================================
+ * 劇情與選單的外觀：對話框直接用設計圖（images/ui/），其他選單照它的粉紅格紋風格
+ *   對話框本體 85% 不透明（15% 透明），名字牌不透明
+ * ========================================================= */
+/* 劇情用的字體：Kaisei Decol（fonts/）；它沒有的字（例如「你」「說」「奭」「炤」）依序用
+ *   UoqMunThenKhung → JiangChengJieXingTi 補（兩個都只留 Kaisei 沒有的字，筆畫調細到跟 Kaisei 差不多），還是沒有才用 Noto Serif TC
+ * Kaisei Decol 是日文字體，，。、！？：；「」 這些全形標點會擠在左下角（日文的位置）
+ * → unicode-range 不包含全形標點（U+3000–303F、U+FF00–FFEF），讓它們用 Noto Serif TC，照繁體中文置中 */
+@font-face {
+  font-family: "Kaisei Decol";
+  src: url("../fonts/KaiseiDecol-Regular.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0000-2FFF, U+3040-FEFF, U+FFF0-10FFFF;
+}
+@font-face {
+  font-family: "UoqMunThenKhung";
+  src: url("../fonts/UoqMunThenKhung-sub.woff2") format("woff2");
+  font-weight: 400 700;   /* 跟 Kaisei Decol 一樣：粗體時不另外加粗 */
+  font-display: swap;
+}
+@font-face {
+  font-family: "JiangChengJieXingTi";
+  src: url("../fonts/JiangChengJieXingTi-sub.woff2") format("woff2");
+  font-weight: 400 700;   /* 跟 Kaisei Decol 一樣：粗體時不另外加粗 */
+  font-display: swap;
+}
+.vn, .vn-name, .sch, .pl, .end-card, .day-stage, .day-fade {
+  font-family: var(--pk-font, "Kaisei Decol", "UoqMunThenKhung", "JiangChengJieXingTi", "Noto Serif TC", "Songti TC", "PMingLiU", serif);
+}
+.vn button, .vn input, .vn select, .vn-name button, .vn-name input, .vn-name select, .sch button, .pl button { font-family: inherit; }
+
+:root {
+  --pk-text: #6b3358;        /* 文字 */
+  --pk-deep: #b9729f;        /* 花紋、框線 */
+  --pk-plate: #ffd6ef;       /* 名字牌、按鈕 */
+  --pk-plate-line: #c98bb3;
+  --pk-light: #fde4f2;
+  --pk-name: #7a3d66;        /* 名字、標題的字 */
+  --pk-accent: #a3487f;      /* 選中、強調 */
+  --pk-panel: rgba(226, 160, 202, .95);   /* 選人、存檔、標題選單的面板 */
+  --pk-soft: rgba(255, 240, 248, .85);    /* 面板裡的淺色格子 */
+  --pk-page: #e7aed0;        /* 每月安排的底色 */
+  /* 外觀（data.js 的 theme，SORT「設定 → 外觀」）會蓋掉上面這些和 --pk-font */
+  /* 格紋：粉紅底＋白色半透明的直條、橫條交錯 */
+  --pk-gingham:
+    repeating-linear-gradient(90deg, rgba(255,255,255,.2) 0 22px, transparent 22px 44px),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.2) 0 22px, transparent 22px 44px),
+    repeating-linear-gradient(45deg, rgba(255,255,255,.07) 0 1px, transparent 1px 4px);
+}
+
+/* ---------- 對話框：直接用設計圖（images/ui/dialog-box.webp），比例固定不變形 ----------
+ *   dialog-box.webp      有人說話時（有名字牌）
+ *   dialog-narration.webp 旁白（沒有名字牌）
+ *   文字、名字的位置用百分比對齊圖上的位置 */
+.vn-box {
+  left: 8px; right: 8px; bottom: 34px; min-height: 0;
+  aspect-ratio: 1490 / 840; padding: 0;
+  background: none; border: 0; border-radius: 0; box-shadow: none;
+  backdrop-filter: none; -webkit-backdrop-filter: none; overflow: visible;
+}
+.vn-box::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: url("../images/ui/dialog-box.webp") no-repeat center / 100% 100%; }
+.vn-box.narration::before { background-image: url("../images/ui/dialog-narration.webp"); }
+.vn-box::after { content: none; }
+/* 成員說話時的頭像（粉紅相框圖，images/portrait/）：在對話框右上方，相框下緣的蕾絲壓在對話框上緣 */
+.vn-face { position: absolute; z-index: 0; right: 1.7%; bottom: 79.3%; width: 50.5%; height: auto; pointer-events: none; }
+.vn-face[hidden] { display: none; }
+.vn-text {
+  position: absolute; z-index: 1; left: 6.5%; right: 6.5%; top: 25%; height: 51%; overflow: hidden;
+  color: var(--pk-text); font-size: 16px; font-weight: 500; line-height: 1.6; text-shadow: 0 1px 0 rgba(255,255,255,.45);
+}
+.vn-box.narration .vn-text { color: var(--pk-text); }
+.vn-next { z-index: 1; border-top-color: var(--pk-deep); right: 7%; bottom: 23%; }
+/* 名字：放在圖上名字牌的正中間 */
+.vn-who {
+  position: absolute; z-index: 2; left: 6.4%; width: 24.6%; top: 5.7%; height: 12.5%;
+  display: flex; align-items: center; justify-content: center; padding: 0; min-width: 0;
+  background: none; border: 0; box-shadow: none; border-radius: 0;
+  color: var(--pk-name); font-size: 15px; font-weight: 700; letter-spacing: .5px; white-space: nowrap;
+}
+.vn-who::before, .vn-who::after { content: none; }
+.vn-who[hidden] { display: none; }
+
+/* ---------- 共用：粉紅名字牌風格的按鈕 ---------- */
+.vn-choices button, .vn-name button, .sch-col button, .sch-cast button, .sch-actions button,
+.pl-actions button {
+  background: var(--pk-plate) !important; color: var(--pk-name) !important;
+  border: 2px solid var(--pk-plate-line) !important;
+  box-shadow: 0 4px 10px rgba(185, 114, 159, .3), inset 0 -5px 8px rgba(201, 139, 179, .16) !important;
+  font-weight: 700;
+}
+.vn-choices button:active, .sch-col button:active, .sch-cast button:active { filter: brightness(.96); transform: scale(.98); }
+
+/* 選項：畫面變淡粉，選項像名字牌 */
+.vn-choices { background: rgba(120, 50, 95, .22); padding: 0 30px 150px; gap: 14px; }
+.vn-choices button { border-radius: 18px; padding: 15px 18px; font-size: 16px; }
+
+/* 右上角的紀錄、存檔 */
+.vn-tools button { background: rgba(255, 214, 239, .92); color: var(--pk-name); border: 1.5px solid var(--pk-plate-line); font-weight: 700; backdrop-filter: none; -webkit-backdrop-filter: none; }
+
+/* ---------- 紀錄、存檔面板：格紋底 ---------- */
+.vn-log, .vn-save { background: var(--pk-gingham), rgba(236, 184, 216, .97); color: var(--pk-text); }
+.vn-log-head, .vn-save-head { border-bottom: 2px solid rgba(255,255,255,.55); }
+.vn-log-head b, .vn-save-head b { color: var(--pk-name); }
+.vn-log-head button, .vn-save-head button { color: var(--pk-name); font-weight: 700; }
+.vn-log-line { background: rgba(255, 236, 247, .8); border-radius: 14px; padding: 10px 14px; margin-bottom: 10px; }
+.vn-log-line b { color: var(--pk-deep); }
+.vn-log-choice { color: var(--pk-accent); font-weight: 700; margin: 0 0 12px 6px; }
+.vn-save-note { opacity: .75; }
+.vn-save-list button { background: rgba(255, 236, 247, .85); color: var(--pk-text); border: 1.5px solid rgba(201, 139, 179, .5); }
+.vn-save-list button:active { background: #fff; }
+
+/* ---------- 輸入名字、生日 ---------- */
+.vn-name { background: rgba(120, 50, 95, .35); }
+.vn-name form { padding: 30px 22px 26px; border-radius: 22px; background: var(--pk-gingham), var(--pk-panel); border: 2px solid rgba(255, 220, 240, .9); box-shadow: 0 10px 26px rgba(120, 50, 95, .3); color: var(--pk-text); }
+.vn-name b { color: var(--pk-name); }
+.vn-name p { color: var(--pk-text); opacity: .8; }
+.vn-name input, .vn-bday select { border: 2px solid var(--pk-plate-line); background: #fff7fb; color: var(--pk-text); }
+.vn-name button:disabled { opacity: .5; }
+
+/* ---------- 選人、送禮 ---------- */
+.sch { background: rgba(120, 50, 95, .28); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.sch-in { padding: 26px 18px 22px; border-radius: 22px; background: var(--pk-gingham), var(--pk-panel); border: 2px solid rgba(255, 220, 240, .9); box-shadow: 0 10px 26px rgba(120, 50, 95, .3); color: var(--pk-text); }
+.sch-in small { color: var(--pk-text); opacity: .75; }
+.sch-in > b { color: var(--pk-name); }
+.sch-in > p { color: var(--pk-text); }
+.sch-cast button.on { background: #fff !important; border-color: var(--pk-accent) !important; }
+.sch-cast button i { color: var(--pk-accent); }
+.sch-col button:last-child, .sch-home { background: rgba(255, 240, 248, .75) !important; }
+.sch-col.same button:last-child { background: var(--pk-plate) !important; }   /* 許願：兩個按鈕一樣的顏色 */
+.sch-go:disabled { opacity: .45; }
+
+/* ---------- 每月安排 ---------- */
+.pl { background: var(--pk-gingham), var(--pk-page); color: var(--pk-text); }
+.pl-title { color: var(--pk-name); }
+.pl-in > p { color: var(--pk-text); opacity: .8; }
+.pl-clear { background: rgba(255, 240, 248, .75) !important; }
+
+/* ---------- 第一次遊玩：上傳照片、是否開始 ---------- */
+.ob-photo { display: flex; flex-direction: column; align-items: center; gap: 10px; cursor: pointer; }
+.ob-photo img { width: 110px; height: 110px; border-radius: 50%; object-fit: cover; border: 3px solid var(--pk-plate-line); background: #fff; box-shadow: 0 6px 16px rgba(120, 50, 95, .25); }
+.ob-photo span { padding: 7px 16px; border-radius: 14px; background: var(--pk-soft); color: var(--pk-name); font-size: 14px; font-weight: 700; border: 1.5px solid var(--pk-plate-line); }
+.ob-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+.ob-btns button { margin-top: 0 !important; }
+.ob-btns button:first-child { background: rgba(255, 240, 248, .75) !important; }
+.ob-sum { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 18px 0 6px; }
+.ob-sum img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--pk-plate-line); background: #fff; }
+.ob-sum span { text-align: left; }
+.ob-sum strong { display: block; font-size: 20px; color: var(--pk-name); }
+.ob-sum small { display: block; font-size: 14px; color: var(--pk-text); margin-top: 2px; }
+.ob-photo input[type=file] { display: none !important; }
+
+/* ---------- 成員大頭照（cast 的 avatar） ---------- */
+.sch-cast button { display: flex; align-items: center; gap: 8px; padding: 0 10px; text-align: left; }
+.sch-cast button img { width: 36px; height: 36px; flex: none; border-radius: 50%; object-fit: cover; border: 2px solid #fff; background: #fff; }
+.sch-cast button span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 15px; }
+
+/* 每月安排：日程框框不超出格子，兩行字也放得下 */
+/* 上傳照片：「移除」是小小的文字按鈕（不是大按鈕） */
+.vn-name .ob-remove { display: block; width: auto !important; margin: 8px auto 0 !important; padding: 4px 10px !important; background: none !important; border: 0 !important; box-shadow: none !important; color: var(--pk-accent) !important; font-size: 13px; font-weight: 700; text-decoration: underline; }
+.vn-name .ob-remove[hidden] { display: none; }
+/* 劇情右上角：自動、快轉開著的時候 */
+.vn-tools button.on { background: var(--pk-accent) !important; color: #fff !important; border-color: var(--pk-accent) !important; }
+.vn-tools { gap: 6px; }
+.vn-tools button { padding: 6px 11px; }
+
+/* ---------- 這週的放學後（每週回顧） ---------- */
+.wk { position: absolute; inset: 0; z-index: 48; display: flex; align-items: center; justify-content: center; padding: 0 20px; background: rgba(120, 50, 95, .28); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); opacity: 0; transition: opacity .25s; font-family: var(--pk-font, "Kaisei Decol", "UoqMunThenKhung", "JiangChengJieXingTi", "Noto Serif TC", serif); }
+.wk.show { opacity: 1; }
+.wk-in { width: 100%; padding: 22px 16px 18px; border-radius: 22px; background: var(--pk-gingham), var(--pk-panel); border: 2px solid rgba(255, 220, 240, .9); box-shadow: 0 10px 26px rgba(120, 50, 95, .3); color: var(--pk-text); text-align: center; }
+.wk-in small { display: block; font-size: 13px; opacity: .75; }
+.wk-in > b { display: block; margin-top: 4px; font-size: 21px; color: var(--pk-name); }
+.wk-in ul { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; text-align: left; }
+.wk-in li { display: grid; grid-template-columns: 74px 64px 1fr; align-items: center; gap: 6px; padding: 7px 10px; border-radius: 12px; background: var(--pk-soft); font-size: 14px; }
+.wk-d { color: var(--pk-text); opacity: .8; font-size: 13px; }
+.wk-a { font-weight: 700; color: var(--pk-name); white-space: nowrap; }
+.wk-m { display: flex; flex-wrap: wrap; gap: 3px; justify-content: flex-end; }
+.wk-m i img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 1.5px solid #fff; display: block; }
+.wk-m em { font-style: normal; font-size: 12px; opacity: .6; }
+/* 這週加了多少好感、關係（js/plan.js 的 gainsHTML）：標題一行，下面固定一排三個（六個人 = 上三個、下三個） */
+.wk-gain { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-top: 10px; font-size: 12.5px; }
+.wk-gain i { grid-column: 1 / -1; font-style: normal; font-weight: 700; color: var(--pk-name); text-align: center; }
+.wk-gain span { padding: 2px 4px; border-radius: 9px; background: var(--pk-soft); white-space: nowrap; text-align: center; }
+.wk-gain b { color: #c2407f; }
+.wk-in p { margin: 12px 0 0; font-size: 13.5px; line-height: 1.5; }
+.wk-in button { margin-top: 14px; width: 100%; padding: 12px; border-radius: 14px; font: inherit; font-size: 16px; background: var(--pk-plate) !important; color: var(--pk-name) !important; border: 2px solid var(--pk-plate-line) !important; font-weight: 700; box-shadow: 0 4px 10px rgba(185, 114, 159, .3); }
+
+/* ---------- 標題畫面 ---------- */
+.title-scr { position: absolute; inset: 0; z-index: 99; overflow: hidden; background: #e9d6e3; opacity: 0; transition: opacity .45s; font-family: var(--pk-font, "Kaisei Decol", "UoqMunThenKhung", "JiangChengJieXingTi", "Noto Serif TC", serif); container-type: size; }
+/* 標題圖：9:16 完整顯示在中間；旁邊用同一張圖放大模糊填滿 */
+.title-blur { position: absolute; inset: -30px; background: center / cover no-repeat; filter: blur(18px) brightness(.95); }
+.title-art { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(100cqw, 100cqh * 9 / 16); aspect-ratio: 9 / 16; background: center / 100% 100% no-repeat; }
+/* 圖上的粉紅框：按鈕放在裡面（位置寫在 data.js 的 title.box） */
+.title-box { position: absolute; display: flex; align-items: center; justify-content: center; padding: 6% 6%; container-type: size; }
+/* 框裡五個直式按鈕排成一排（字直著寫）；大小跟著框縮放 */
+.title-row { flex-direction: row !important; gap: 3.5cqw !important; max-width: none !important; width: 100%; height: 100%; justify-content: center; }
+.title-box .title-v { flex: 1; max-width: 17cqw; height: 100%; max-height: none; padding: 6px 0; border-radius: 12px; writing-mode: vertical-rl; text-orientation: upright;
+  display: flex; align-items: center; justify-content: center; gap: 4px; font-size: min(17px, 13cqh); letter-spacing: 2px; line-height: 1; box-shadow: 0 2px 6px rgba(120, 50, 95, .22); }
+/* 音效的「開／關」：不影響「音效」兩個字的位置（跟其他按鈕的字對齊），固定在下面一點 */
+.title-box .title-v { position: relative; }
+.title-box .title-v small { position: absolute; left: 50%; bottom: 9%; transform: translateX(-50%); font-size: .78em; opacity: .7; letter-spacing: 0; }
+.title-box .title-v[disabled] { opacity: .45; box-shadow: none; cursor: default; }
+.title-panel button.on { opacity: .6; }
+/* 沒有框、或讀檔清單／確認視窗：蓋在畫面中間 */
+.title-layer { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 56px; padding: 0 36px; pointer-events: none; }
+.title-layer > * { pointer-events: auto; }
+.title-scr.show { opacity: 1; }
+/* 開發者小字：置中、在最下面粉色花邊上方（比照 SOSHO 論壇頁面底部的小字） */
+.title-credit { position: absolute; left: 0; right: 0; bottom: 6.4%; text-align: center; font-family: -apple-system, "Noto Sans TC", sans-serif; font-size: 12px; color: rgba(255, 255, 255, .55); letter-spacing: .5px; text-shadow: 0 1px 2px rgba(107, 51, 88, .25); pointer-events: none; }
+.title-logo { text-align: center; color: #fff; text-shadow: 0 2px 16px rgba(120, 50, 95, .55), 0 1px 3px rgba(120, 50, 95, .4); }
+.title-logo b { display: block; font-size: 58px; font-weight: 700; letter-spacing: 2px; line-height: 1.1; }
+.title-logo span { display: block; margin-top: 10px; font-size: 17px; letter-spacing: 8px; }
+.title-btns { display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 260px; }
+.title-scr button { padding: 13px 16px; border-radius: 16px; font: inherit; font-size: 17px; font-weight: 700; background: var(--pk-plate); color: var(--pk-name); border: 2px solid var(--pk-plate-line); box-shadow: 0 4px 12px rgba(120, 50, 95, .25); cursor: pointer; }
+.title-scr button.quiet { background: rgba(255, 240, 248, .7); font-size: 15px; }
+.title-scr button:active { transform: scale(.98); }
+.title-panel { width: 100%; max-width: 300px; padding: 22px 16px 18px; border-radius: 22px; background: var(--pk-gingham), var(--pk-panel); border: 2px solid rgba(255, 220, 240, .9); color: var(--pk-text); text-align: center; box-shadow: 0 10px 26px rgba(120, 50, 95, .3); }
+.title-panel > b { display: block; font-size: 20px; color: var(--pk-name); margin-bottom: 12px; }
+.title-panel p { font-size: 14px; line-height: 1.6; margin: 0 0 14px; }
+.title-panel .title-btns { max-width: none; }
+.title-list { display: flex; flex-direction: column; gap: 8px; max-height: 360px; overflow-y: auto; margin-bottom: 12px; }
+.title-list button { text-align: left; font-size: 15px; padding: 10px 14px; }
+.title-list button small { display: block; font-size: 12.5px; font-weight: 400; opacity: .75; margin-top: 2px; }
+
+/* ---------- 小螢幕（例如 iPhone SE）：選人、每週回顧、每月安排不超出畫面 ---------- */
+.sch-cast { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.sch-cast button { min-width: 0; }
+.wk-m { flex-wrap: nowrap; }
+.wk-m i + i { margin-left: -8px; }
+.wk-in { max-height: calc(100% - 24px); overflow-y: auto; }
+@media (max-width: 360px) {
+  .sch { padding: 0 12px; }
+  .sch-in { padding: 20px 12px 16px; }
+  .sch-cast { gap: 8px; }
+  .sch-cast button { gap: 6px; padding: 0 8px; }
+  .sch-cast button img { width: 30px; height: 30px; }
+  .sch-cast button span { font-size: 14px; }
+  .wk { padding: 0 12px; }
+  .wk-in { padding: 18px 12px 14px; }
+  .wk-in li { grid-template-columns: 70px 50px 1fr; padding: 6px 8px; font-size: 13px; }
+  .wk-d { font-size: 11.5px; white-space: nowrap; letter-spacing: -.3px; }
+  .wk-m i img { width: 22px; height: 22px; }
+  .wk-m i + i { margin-left: -9px; }
+}
+@media (max-height: 620px) {
+  .pl { padding: 24px 10px 12px; }
+  .pl-title { font-size: 18px; }
+  .pl-in > p { margin: 2px 0 6px; font-size: 11.5px; }
+  .pl-actions { margin-top: 10px; }
+  .pl-actions button { height: 40px; }
+  .wk-in { padding-top: 14px; padding-bottom: 12px; }
+  .wk-in ul { margin-top: 10px; gap: 4px; }
+  .wk-in p { margin-top: 8px; font-size: 12.5px; }
+  .wk-in button { margin-top: 10px; padding: 10px; }
+}
+
+/* 成員出場介紹動畫（js/story.js 的 introVideo）：9:16 影片置中，上下空白用黑底；介紹台詞放在影片上的粉紅框裡 */
+.vn-intro { position: absolute; inset: 0; z-index: 40; display: flex; align-items: center; justify-content: center; background: #000; opacity: 0; transition: opacity .4s; }
+.vn-intro.show { opacity: 1; }
+/* 劇情插入圖片／影片（{ media }） */
+.vn-media { container-type: inline-size; position: absolute; inset: 0; z-index: 40; display: flex; align-items: center; justify-content: center; background: #000; opacity: 0; transition: opacity .4s; }
+.vn-media.show { opacity: 1; }
+.vn-media img, .vn-media video { width: 100%; height: 100%; object-fit: contain; display: block; }
+.vn-media .vn-intro-tap { opacity: 0; transition: opacity .3s; }
+.vn-media.over .vn-intro-tap { opacity: 1; }
+.vn-intro-frame { position: relative; width: 100%; max-height: 100%; aspect-ratio: 9 / 16; container-type: inline-size; }
+.vn-intro-frame video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.vn-intro-cap {
+  position: absolute; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center;
+  justify-content: flex-start !important; padding: 6.2cqw 1.5cqw .6cqw 3.2cqw; color: var(--pk-text); font-size: 4cqw; letter-spacing: .06em; font-weight: 600; line-height: 1.45;
+  text-shadow: 0 1px 0 rgba(255,255,255,.5); opacity: 0; transition: opacity .5s;
+}
+.vn-intro-cap.on { opacity: 1; }
+
+/* 出場動畫播完：停在最後一格，右下角出現「點一下繼續」的小三角形 */
+.vn-intro-tap { position: absolute; right: 5cqw; bottom: 5cqw; width: 0; height: 0; border-left: 2.4cqw solid transparent; border-right: 2.4cqw solid transparent; border-top: 3cqw solid rgba(255, 214, 239, .95); opacity: 0; transition: opacity .3s; filter: drop-shadow(0 1px 2px rgba(0,0,0,.4)); }
+.vn-intro.over .vn-intro-tap { opacity: 1; animation: vnTapBob 1s ease-in-out infinite; }
+.vn-intro.over { cursor: pointer; }
+@keyframes vnTapBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(1cqw); } }
+/* 試玩版結束的卡片（js/plan.js 的 trialBlock） */
+.vn-name .trial-msg { margin: 10px 0 0; font-size: 13px; }
+.vn-name.trial-end p:not(.trial-msg) { margin-bottom: 8px; }   /* 存檔鍵往上靠一點 */
+.vn-name .trial-msg[hidden] { display: none; }
+
+/* 愛情線選擇（第一次玩、設定 → 愛情線選擇）：點一下選（變灰＋✕）、再點一下取消 */
+.blk { text-align: left; }
+.blk-sec { margin: 12px 0 6px; font-size: 13px; font-weight: 700; opacity: .85; }
+.blk-me { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.blk-pairs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.blk-chip { position: relative; display: flex; flex-direction: column; align-items: center; gap: 3px; margin: 0 !important; padding: 5px 2px !important; border-radius: 10px; border: 1.5px solid var(--pk-plate-line, #e3a6c8); background: rgba(255, 245, 251, .85) !important; color: var(--pk-text, #6b3358); font: inherit; font-size: 12px !important; font-weight: 600; cursor: pointer; line-height: 1.2; }
+.blk-chip img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
+.blk-pair { padding: 7px 2px !important; }
+.blk-chip.on { background: rgba(120, 110, 118, .55) !important; color: #fff; border-color: rgba(120, 110, 118, .8); }
+.blk-chip.on img { filter: grayscale(1) opacity(.6); }
+.blk-chip.on::after { content: "✕"; position: absolute; top: 1px; right: 4px; font-size: 11px; color: #fff; }
+.vn-name-wide form { max-height: 92%; overflow-y: auto; padding-bottom: 34px; }
+.vn-name-wide .ob-btns { margin-bottom: 8px; }   /* 配對禁止：按鈕離下邊框遠一點 */
+.blk-me .blk-chip span { white-space: nowrap; font-size: 11px; letter-spacing: -.02em; }
+.blk-pair { font-size: 17px !important; letter-spacing: .08em; }
+.pl-wd { background: var(--pk-soft); color: var(--pk-text); border: 1.5px solid transparent; }
+.pl-wd.on { background: #c75a96; color: #fff; border-color: var(--pk-accent); box-shadow: 0 3px 8px rgba(185, 114, 159, .35); }
+.pl-wk-head { color: var(--pk-text); }
+
+/* 標題畫面的讀取進度條（放在按鈕的位置，跑完才出現按鈕） */
+.title-load { width: 100%; max-width: 260px; display: flex; flex-direction: column; align-items: center; gap: 10px; transition: opacity .35s; }
+.title-box .title-load { max-width: 86%; }
+.title-load.done { opacity: 0; }
+.title-load-track { width: 100%; height: 18px; padding: 3px; border-radius: 999px; background: var(--pk-plate); border: 2px solid var(--pk-plate-line); box-shadow: 0 4px 12px rgba(120, 50, 95, .25); box-sizing: border-box; overflow: hidden; }
+.title-load-track i { display: block; width: 0; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #f3a6d4, #d872b2); transition: width .2s ease-out; }
+.title-load span { font-size: 15px; font-weight: 700; color: var(--pk-name); letter-spacing: 2px; text-shadow: 0 1px 0 rgba(255, 255, 255, .7); }
+.title-load b { font-weight: 700; letter-spacing: 0; }

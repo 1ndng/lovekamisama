@@ -1,0 +1,152 @@
+/* =========================================================
+ * 設定（iPhone「設定」風格）
+ * ========================================================= */
+.settings-app .app-scroll { background: #f2f2f7; color: #000; padding-bottom: 60px; }
+.settings-app button { font: inherit; }
+.st-h1 { margin: 0; padding: 8px 18px 14px; font-size: 32px; font-weight: 700; letter-spacing: -.5px; }
+.st-h1-s { padding-top: 0; }
+.st-nav { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; height: 44px; padding: 0 6px; background: #f2f2f7; }
+.st-nav::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 44px; background: #f2f2f7; }
+.st-nav a { display: flex; align-items: center; color: var(--pk-blue,#007aff); font-size: 17px; }
+.st-nav a svg { width: 24px; height: 24px; }
+.st-group { margin: 0 16px 26px; background: #fff; border-radius: 12px; overflow: hidden; }
+.st-sec { padding: 0 32px 6px; font-size: 13px; color: #6d6d72; }
+.st-note { margin: -18px 32px 26px; font-size: 13px; color: #6d6d72; }
+.st-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 46px; padding: 0 14px; text-align: left; color: #000; position: relative; }
+.st-row + .st-row::before, .st-slot + .st-slot::before { content: ""; position: absolute; left: 56px; right: 0; top: 0; border-top: .5px solid #d8d8dc; }
+.st-slot + .st-slot::before { left: 16px; }
+.st-row:active:not([disabled]), .st-slot:active:not([disabled]) { background: #e5e5ea; }
+.st-row[disabled] { opacity: 1; }
+.st-ico { flex: none; width: 29px; height: 29px; border-radius: 7px; display: flex; align-items: center; justify-content: center; color: #fff; }
+.st-ico svg { width: 19px; height: 19px; }
+.st-label { flex: 1; font-size: 17px; }
+.st-val { color: #8a8a8e; font-size: 15px; white-space: nowrap; }
+.st-arrow { display: flex; color: #c4c4c7; }
+.st-arrow svg { width: 16px; height: 16px; }
+.st-red { color: #ff3b30; }
+.st-slot { position: relative; display: block; width: 100%; padding: 11px 16px; text-align: left; color: #000; }
+.st-slot b { display: block; font-size: 16px; font-weight: 600; }
+.st-slot small { display: block; font-size: 13px; color: #3a3a3c; margin-top: 2px; }
+.st-slot .st-dim, .st-slot .st-empty { color: #8a8a8e; }
+.st-slot[disabled] b { color: #8a8a8e; }
+
+/* 下方滑出的選單 */
+.st-sheet-wrap { position: absolute; inset: 0; z-index: 8; }
+.st-sheet-bg { position: absolute; inset: 0; background: rgba(0,0,0,0); transition: background .25s; }
+.st-sheet { position: absolute; left: 8px; right: 8px; bottom: 34px; transform: translateY(130%); transition: transform .3s cubic-bezier(.2,.8,.2,1); }
+.st-sheet-wrap.show .st-sheet-bg { background: rgba(0,0,0,.35); }
+.st-sheet-wrap.show .st-sheet { transform: none; }
+.st-sheet-grp { background: rgba(250,250,250,.97); border-radius: 14px; overflow: hidden; }
+.st-sheet-grp button { display: block; width: 100%; height: 56px; font-size: 19px; color: var(--pk-blue,#007aff); }
+.st-sheet-grp button.st-red { color: #ff3b30; }
+.st-sheet-grp button + button { border-top: .5px solid #d8d8dc; }
+.st-sheet-cancel { display: block; width: 100%; height: 56px; margin-top: 8px; border-radius: 14px; background: #fff; font-size: 19px; font-weight: 600; color: var(--pk-blue,#007aff); }
+
+/* 數值（開發用） */
+.st-note-top { margin: -6px 32px 18px; }
+.st-stat { position: relative; display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 12px 0 16px; }
+.st-stat + .st-stat::before { content: ""; position: absolute; left: 16px; right: 0; top: 0; border-top: .5px solid #d8d8dc; }
+.st-stat span { flex: 1; font-size: 16px; }
+.st-stat span { display: flex; align-items: center; gap: 10px; }
+.st-av { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none; }
+.st-stat b { min-width: 34px; text-align: center; font-size: 17px; font-variant-numeric: tabular-nums; }
+.st-stat button { width: 34px; height: 30px; border-radius: 8px; background: #eeeef0; color: var(--pk-blue,#007aff); font-size: 19px; line-height: 1; }
+.st-stat button:active { background: #dcdce0; }
+.st-flags { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px; }
+.st-flags i { font-style: normal; font-size: 13px; padding: 4px 9px; border-radius: 12px; background: #eeeef0; color: #3a3a3c; }
+.st-flags small { color: #8a8a8e; font-size: 14px; padding: 2px 4px; }
+
+/* 結局圖鑑：後日談縮排 */
+.st-ep { padding-left: 16px !important; }
+.st-ep small { color: #8a8a8e !important; margin: 0 0 1px !important; font-size: 12px !important; }
+.st-ep b { font-weight: 500 !important; }
+.st-slot[disabled] small { color: #c4c4c7; }
+.st-awoke { margin-left: 6px; padding: 1px 6px; border-radius: 6px; background: #34c759; color: #fff; font-size: 11px; font-weight: 600; }
+
+/* 背景圖片：鎖定畫面、主畫面兩張預覽 */
+.st-wps { display: flex; justify-content: center; gap: 24px; margin: 8px 16px 30px; }
+.st-wp { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.st-wp-img { position: relative; width: 132px; height: 280px; border-radius: 22px; background: #ddd center / cover no-repeat; box-shadow: 0 2px 10px rgba(0,0,0,.15); overflow: hidden; }
+.st-wp-img.lock b { position: absolute; top: 34px; left: 0; right: 0; text-align: center; font-size: 34px; font-weight: 600; color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.25); }
+.st-wp-img.home { display: grid; grid-template-columns: repeat(4, 22px); grid-auto-rows: 22px; gap: 9px; align-content: start; justify-content: center; padding-top: 108px; }
+.st-wp-img.home i { border-radius: 6px; background: rgba(255,255,255,.75); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.st-wp > span { font-size: 14px; color: #3c3c43; }
+.st-wp-btn, .st-wp-reset { min-width: 96px; padding: 7px 14px; border: 0; border-radius: 16px; background: #fff; color: var(--pk-blue,#007aff); font: inherit; font-size: 15px; text-align: center; cursor: pointer; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+.st-wp-reset { color: #ff3b30; }
+.st-wp-btn input { display: none !important; }
+
+/* 劇情回想（js/apps/settings.js 的 renderReplay） */
+.st-sec span { float: right; }
+.st-rp .st-rp-item { padding: 9px 16px; }
+.st-rp .st-rp-item b { font-size: 14.5px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* 線索收集（js/apps/settings.js 的 renderClues） */
+.st-clue { display: flex; align-items: center; gap: 10px; }
+.st-clue b { flex: 1; }
+.st-clue-emoji { display: inline-block; width: 26px; }
+.st-clue-dots { display: flex; gap: 6px; }
+.st-clue-dots i { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--pk-plate-line, #c98bb3); background: var(--pk-light, #fde4f2); }
+.st-clue-dots i.on { background: var(--pk-deep, #b9729f); border-color: var(--pk-deep, #b9729f); }
+.st-clue small { margin: 0 0 0 6px; color: var(--pk-deep, #b9729f); font-weight: 600; }
+
+/* 開發者資訊 */
+.st-dev { display: flex; align-items: center; justify-content: space-between; text-decoration: none; color: inherit; }
+.st-dev span { color: #8a8a8e; font-size: 15px; }
+.st-dev-link span { color: var(--pk-deep, #b9729f); font-weight: 600; }
+
+/* CG 圖鑑：兩欄的縮圖（9:16），沒看過的顯示？？？ */
+.st-cg-count { margin-left: 8px; font-size: 15px; font-weight: 500; color: #8e8e93; }
+.st-cg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0 16px 24px; }
+.st-cg { container-type: inline-size; position: relative; padding: 0; border: 0; border-radius: 12px; overflow: hidden; background: #e5e5ea; aspect-ratio: 9 / 16; cursor: pointer; font: inherit; }
+.st-cg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.st-cg span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #aeaeb2; font-size: 20px; font-weight: 700; }
+.st-cg b { position: absolute; left: 0; right: 0; bottom: 0; padding: 18px 8px 8px; font-size: 13px; font-weight: 600; color: #fff; text-align: left; background: linear-gradient(transparent, rgba(0, 0, 0, .55)); }
+.st-cg[disabled] { cursor: default; }
+.st-cg[disabled] b { display: none; }
+/* 重看 CG：蓋住整個手機（比設定 App 高），點一下關掉 */
+.cg-view { z-index: 120; cursor: pointer; }
+.cg-view .vn-intro-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* CG 圖鑑頁的「對話框 開／關」；重看時關掉 = 畫面上什麼都不蓋 */
+.st-cg-opt { margin-bottom: 14px; }
+.cg-view.cg-nobox .vn-intro-cap, .cg-view.cg-nobox .vn-intro-tap { display: none; }
+/* 縮圖、重看畫面的介紹台詞：用劇情的字體（不是手機的系統字體），縮圖上一開始就顯示 */
+.st-cg .vn-intro-cap, .cg-view .vn-intro-cap { font-family: var(--pk-font, "Kaisei Decol", "UoqMunThenKhung", "JiangChengJieXingTi", "Noto Serif TC", serif); }
+.st-cg .vn-intro-cap { pointer-events: none; text-align: left; }
+/* 設定 → 不想配對：白底版本 */
+.blk-st { padding: 6px 14px 14px; }
+.blk-st .blk-chip { background: #f2f2f7 !important; border-color: #e5e5ea; color: #1c1c1e; }
+.blk-st .blk-chip.on { background: #8e8e93 !important; color: #fff; border-color: #8e8e93; }
+
+/* 設定首頁每一區的小標（淺色、在那一區的左上方）；收集那一區的小標後面寫總收集率 */
+.st-sec-main { padding-top: 4px; }
+.st-sec-main .st-collect { float: none; margin-left: 4px; color: #6d6d72; }
+
+/* 人物資訊：六位的列表（兩欄卡片）＋一位的卡片 */
+.pf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 16px 30px; }
+.pf-tile { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 8px 14px; border-radius: 14px; background: #fff; color: #000; }
+.pf-tile:active { background: #e5e5ea; }
+.pf-tile img { width: 76px; height: 76px; border-radius: 50%; object-fit: cover; margin-bottom: 4px; }
+.pf-tile b { font-size: 16px; font-weight: 600; }
+.pf-tile small { font-size: 12px; color: #ff2d78; }
+.pf-head { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 4px 16px 20px; }
+.pf-head img { width: 110px; height: 110px; border-radius: 50%; object-fit: cover; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+.pf-head h1 { margin: 0; font-size: 24px; font-weight: 700; }
+.pf-line { position: relative; display: flex; gap: 12px; padding: 11px 16px; font-size: 15px; }
+.pf-line + .pf-line::before, .pf-rel + .pf-rel::before, .pf-story + .pf-story::before { content: ""; position: absolute; left: 16px; right: 0; top: 0; border-top: .5px solid #d8d8dc; }
+.pf-line span { flex: none; width: 108px; white-space: nowrap; color: #8a8a8e; }
+.pf-line b { flex: 1; font-weight: 400; line-height: 1.45; }
+.pf-cols { display: flex; justify-content: flex-end; gap: 0; padding-right: 28px; }   /* 跟下面的列對齊：外框 16px＋列的右邊 12px */
+.pf-cols span:first-child { width: 56px; text-align: center; }
+.pf-cols span:last-child { width: 56px; text-align: center; }
+.pf-rel { position: relative; display: flex; align-items: center; min-height: 46px; padding: 0 12px 0 16px; }
+.pf-who { flex: 1; display: flex; align-items: center; gap: 10px; font-size: 16px; }
+.pf-num { width: 56px; text-align: center; font-size: 17px; font-variant-numeric: tabular-nums; }
+.pf-stage { width: 56px; text-align: center; font-size: 13px; color: #ff2d78; }
+.pf-story { position: relative; padding: 12px 16px; }
+.pf-story b { display: block; font-size: 15px; font-weight: 600; }
+.pf-story p { margin: 4px 0 0; font-size: 14px; line-height: 1.6; color: #3a3a3c; }
+.pf-story.locked b { color: #8a8a8e; font-weight: 500; }
+
+/* 結局圖鑑：製作結局卡 */
+.st-endcards { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 16px 0; font-size: 13px; color: #8e8e93; }
+.st-endcards button { padding: 5px 12px; border-radius: 99px; border: 1px solid #d1d1d6; background: #fff; color: var(--pk-blue,#007aff); font: inherit; font-size: 13px; }

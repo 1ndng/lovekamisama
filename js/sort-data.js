@@ -1,0 +1,1 @@
+window.SORT_ITEMS = [];

@@ -1,0 +1,490 @@
+/* =========================================================
+ * LOVE KAMISAMA（結緣神的六個月姻緣任務）
+ *   程式和 RIIIIZE 一樣；設定的寫法可以參考 RIIIIZE 的 js/data.js 裡的註解
+ *   大部分內容都可以在 SORT 改：手機模擬、劇情、月曆、設定
+ * ========================================================= */
+window.SITE_DATA = {
+  "notUpdatedText": "尚未更新",
+  "cast": [
+    {
+      "id": "m1",
+      "no": 1,
+      "name": "大﨑将太郎",
+      "short": "將太郎",
+      "emoji": "🧋",
+      "birthday": "11-25",
+      "activities": [],
+      "avatar": "images/cast/m1.jpg",
+      "portrait": "images/portrait/m1.webp"
+    },
+    {
+      "id": "m2",
+      "no": 2,
+      "name": "宋恩奭",
+      "short": "恩奭",
+      "emoji": "🪨",
+      "birthday": "03-19",
+      "activities": [],
+      "avatar": "images/cast/m2.jpg",
+      "portrait": "images/portrait/m2.webp"
+    },
+    {
+      "id": "m3",
+      "no": 3,
+      "name": "鄭成燦",
+      "short": "成燦",
+      "emoji": "🦌",
+      "birthday": "09-13",
+      "activities": [],
+      "avatar": "images/cast/m3.jpg",
+      "portrait": "images/portrait/m3.webp"
+    },
+    {
+      "id": "m4",
+      "no": 4,
+      "name": "朴元彬",
+      "short": "元彬",
+      "emoji": "🎸",
+      "birthday": "03-02",
+      "activities": [],
+      "avatar": "images/cast/m4.jpg",
+      "portrait": "images/portrait/m4.webp"
+    },
+    {
+      "id": "m5",
+      "no": 5,
+      "name": "李炤熙",
+      "short": "炤熙",
+      "emoji": "💂",
+      "birthday": "11-21",
+      "activities": [],
+      "avatar": "images/cast/m5.jpg",
+      "portrait": "images/portrait/m5.webp"
+    },
+    {
+      "id": "m6",
+      "no": 6,
+      "name": "李燦榮",
+      "short": "燦榮",
+      "emoji": "🦕",
+      "birthday": "03-21",
+      "activities": [],
+      "avatar": "images/cast/m6.jpg",
+      "portrait": "images/portrait/m6.webp"
+    }
+  ],
+  "profiles": {},
+  "posters": [],
+  "reactions": [],
+  "title": {
+    "name": "LOVE KAMISAMA",
+    "subtitle": "",
+    "bg": "images/ui/title.jpg"
+  },
+  "introVideos": {},
+  "storyGap": 700,
+  "storySpeed": 22,
+  "storyBg": "",
+  "intro": {
+    "seeMs": 1000,
+    "dayTime": "7:58",
+    "endWait": 2000
+  },
+  "scenes": {},
+  "story": [],
+  "clues": {},
+  "hideScenes": [],
+  "plan": {
+    "activities": [],
+    "weekdays": {},
+    "perWeek": 0,
+    "meet": {},
+    "meetGain": 0,
+    "specials": [],
+    "gift": false
+  },
+  "romance": {
+    "lover": {
+      "aff": 130,
+      "flag": "confess_{id}"
+    },
+    "couple": {
+      "pair": 50,
+      "flag": "couple_{pair}"
+    },
+    "awake": {
+      "value": 3
+    }
+  },
+  "endings": {
+    "end": {
+      "title": "END",
+      "text": "",
+      "scene": "ending",
+      "after": "explore"
+    }
+  },
+  "endingText": {
+    "end": ""
+  },
+  "game": {
+    "version": "0.1.0",
+    "startDate": "2026-01-01",
+    "endDate": "2026-06-30",
+    "saveSlots": 10,
+    "debug": false,
+    "hideCollect": true,
+    "hidePeopleStats": true,
+    "pairBlock": false,
+    "music": {},
+    "sounds": {},
+    "sleepLabel": "睡覺",
+    "sleepTitle": "要睡覺了嗎？",
+    "sleepText": "今天就會結束，接著會照安排往後過日子，直到下一個有事的日子。",
+    "cancelLabel": "取消",
+    "features": {
+      "plan": false
+    },
+    "hideMe": true,
+    "peopleStats": {
+      "focus": "m1",
+      "aff": "好感度",
+      "pair": "親密度",
+      "note": "對將太郎",
+      "close": "close",
+      "closeLabel": "和你的親近值"
+    }
+  },
+  "lock": {
+    "wallpaper": "images/wallpaper.jpg",
+    "passcode": "birthday",
+    "title": "輸入密碼",
+    "deleteLabel": "刪除",
+    "cancelLabel": "取消",
+    "swipeText": "滑動以解鎖"
+  },
+  "home": {
+    "wallpaper": "images/wallpaper.jpg",
+    "calendar": {
+      "events": []
+    },
+    "icons": [
+      {
+        "id": "photos",
+        "label": "相簿",
+        "icon": "images/icon_photos.png",
+        "hidden": true
+      },
+      {
+        "id": "notes",
+        "label": "備忘錄",
+        "icon": "images/icon_notes.png"
+      },
+      {
+        "id": "kakao",
+        "label": "KakaoTalk",
+        "icon": "images/icon_kakao.png"
+      },
+      {
+        "id": "ig",
+        "label": "Instagram",
+        "icon": "images/icon_insta.png"
+      },
+      {
+        "id": "x",
+        "label": "X",
+        "icon": "images/icon_x.png",
+        "hidden": true
+      },
+      {
+        "id": "forum",
+        "label": "RCARD",
+        "icon": "images/icon_forum.png",
+        "hidden": true
+      },
+      {
+        "id": "phone",
+        "label": "電話",
+        "icon": "images/icon_phone.png",
+        "hidden": true
+      },
+      {
+        "id": "sms",
+        "label": "訊息",
+        "icon": "images/icon_sms.png",
+        "hidden": true
+      },
+      {
+        "id": "map",
+        "label": "地圖",
+        "icon": "images/icon_map.png",
+        "hidden": true
+      },
+      {
+        "id": "music",
+        "label": "音樂",
+        "icon": "images/icon_music.png",
+        "hidden": true
+      },
+      {
+        "id": "browser",
+        "label": "瀏覽器",
+        "icon": "images/icon_browser.png",
+        "hidden": true
+      },
+      {
+        "id": "shop",
+        "label": "購物",
+        "icon": "images/icon_shop.png",
+        "hidden": true
+      },
+      {
+        "id": "items",
+        "label": "道具",
+        "icon": "images/icon_items.png",
+        "hidden": true
+      },
+      {
+        "id": "settings",
+        "label": "設定",
+        "icon": "images/icon_settings.png"
+      }
+    ]
+  },
+  "instagram": {
+    "defaultAccount": "me",
+    "username": "me",
+    "private": false,
+    "followersCount": 0,
+    "followingCount": 0,
+    "name": "我",
+    "following": [],
+    "closeFriendsList": [],
+    "postsLabel": "貼文",
+    "followersLabel": "位粉絲",
+    "followingLabel": "追蹤中",
+    "bio": [],
+    "editProfileLabel": "編輯個人檔案",
+    "shareProfileLabel": "分享個人檔案",
+    "highlights": [],
+    "posts": [],
+    "reposts": [],
+    "text": {
+      "commentsTitle": "留言",
+      "commentPlaceholder": "為 {user} 新增留言……",
+      "postButton": "發佈",
+      "reply": "回覆",
+      "noComments": "還沒有留言",
+      "justNow": "剛剛",
+      "linkCopied": "已複製連結",
+      "reposted": "已轉發到你的個人檔案",
+      "unreposted": "已取消轉發",
+      "savedTitle": "已儲存",
+      "noSaved": "還沒有儲存任何貼文",
+      "noReposts": "還沒有轉發任何貼文",
+      "noTagged": "還沒有被標註的相片",
+      "storyMessageSent": "訊息已傳送",
+      "editTitle": "編輯個人檔案",
+      "nameLabel": "名稱",
+      "bioLabel": "個人簡介",
+      "cancelLabel": "取消",
+      "doneLabel": "完成",
+      "closeFriendsTitle": "摯友",
+      "noCloseFriends": "還沒有摯友",
+      "archiveTitle": "典藏",
+      "archiveStories": "限時動態",
+      "archivePosts": "貼文",
+      "noArchive": "沒有典藏的內容",
+      "privateTitle": "此帳號不公開",
+      "privateDesc": "追蹤這個帳號即可查看相片和影片。",
+      "requestedLabel": "已要求"
+    },
+    "postTitle": "貼文",
+    "likedBySuffix": "說讚",
+    "storyMessagePlaceholder": "傳送訊息……",
+    "followLabel": "追蹤",
+    "followingButtonLabel": "追蹤中",
+    "settings": {
+      "title": "設定和動態",
+      "sections": [
+        {
+          "title": "功能",
+          "items": [
+            {
+              "icon": "saved",
+              "label": "已儲存"
+            },
+            {
+              "icon": "archive",
+              "label": "典藏"
+            }
+          ]
+        },
+        {
+          "title": "隱私",
+          "items": [
+            {
+              "icon": "lock",
+              "label": "帳號隱私設定"
+            },
+            {
+              "icon": "star",
+              "label": "摯友"
+            }
+          ]
+        }
+      ]
+    },
+    "otherAccounts": [],
+    "searchOnlyAccounts": [],
+    "story": []
+  },
+  "photos": {
+    "hiddenPasscode": "0904",
+    "hiddenAlwaysWrong": false,
+    "wrongHint": "？？？？？生日",
+    "wrongHintAfter": 5,
+    "photos": [],
+    "albums": []
+  },
+  "x": {
+    "me": "me",
+    "accounts": [
+      {
+        "handle": "me",
+        "name": "我",
+        "avatar": "images/default_avatar.png"
+      }
+    ],
+    "tweets": []
+  },
+  "notes": {
+    "passcode": "0000",
+    "notes": []
+  },
+  "forum": {
+    "name": "RCARD",
+    "posts": []
+  },
+  "kakao": {
+    "live": [],
+    "incoming": [],
+    "dayChats": [],
+    "shareReplies": {},
+    "noAnswerMs": 8000,
+    "friends": [
+      {
+        "id": "m1",
+        "cast": "m1",
+        "name": "將太郎",
+        "avatar": "images/cast/m1.jpg",
+        "status": "",
+        "unread": 0,
+        "messages": [],
+        "replies": [],
+        "defaultReply": []
+      },
+      {
+        "id": "m2",
+        "cast": "m2",
+        "name": "恩奭",
+        "avatar": "images/cast/m2.jpg",
+        "status": "",
+        "unread": 0,
+        "messages": [],
+        "replies": [],
+        "defaultReply": []
+      },
+      {
+        "id": "m3",
+        "cast": "m3",
+        "name": "成燦",
+        "avatar": "images/cast/m3.jpg",
+        "status": "",
+        "unread": 0,
+        "messages": [],
+        "replies": [],
+        "defaultReply": []
+      },
+      {
+        "id": "m4",
+        "cast": "m4",
+        "name": "元彬",
+        "avatar": "images/cast/m4.jpg",
+        "status": "",
+        "unread": 0,
+        "messages": [],
+        "replies": [],
+        "defaultReply": []
+      },
+      {
+        "id": "m5",
+        "cast": "m5",
+        "name": "炤熙",
+        "avatar": "images/cast/m5.jpg",
+        "status": "",
+        "unread": 0,
+        "messages": [],
+        "replies": [],
+        "defaultReply": []
+      },
+      {
+        "id": "m6",
+        "cast": "m6",
+        "name": "燦榮",
+        "avatar": "images/cast/m6.jpg",
+        "status": "",
+        "unread": 0,
+        "messages": [],
+        "replies": [],
+        "defaultReply": []
+      }
+    ],
+    "groups": [],
+    "text": {
+      "olderHiddenText": "無法顯示更早的訊息",
+      "chatsTitle": "聊天",
+      "inputPlaceholder": "輸入訊息",
+      "choicePlaceholder": "選擇要回覆的內容",
+      "ampm": [
+        "上午",
+        "下午"
+      ],
+      "photoLabel": "照片",
+      "videoLabel": "影片",
+      "recalledText": "已收回訊息",
+      "expiredText": "照片已過期",
+      "expiredVideoText": "影片已過期",
+      "voiceCall": "語音通話",
+      "cancelledCall": "已取消",
+      "missedCall": "未接",
+      "yesterday": "昨天",
+      "now": "現在",
+      "linkNotice": "傳送了一條連結",
+      "meTag": "我"
+    }
+  },
+  "vars": [
+    {
+      "id": "close",
+      "name": "將太郎對小天使的親近值",
+      "start": 0
+    },
+    {
+      "id": "shinkaku",
+      "name": "神格",
+      "start": 0
+    }
+  ]
+};
+
+/* js/story/ 的劇情檔用這個把內容併進 SITE_DATA */
+function RIIIZE_ADD(part) {
+  var D = window.SITE_DATA;
+  if (part.scenes) Object.keys(part.scenes).forEach(function (k) { D.scenes[k] = part.scenes[k]; });
+  if (part.story) D.story = D.story.concat(part.story);
+  if (part.dayChats) D.kakao.dayChats = D.kakao.dayChats.concat(part.dayChats);
+  if (part.tweets) D.x.tweets = D.x.tweets.concat(part.tweets);
+  if (part.specials) D.plan.specials = (D.plan.specials || []).concat(part.specials);
+}
+var RIIIZE_STORY_FILES = ["day"];
