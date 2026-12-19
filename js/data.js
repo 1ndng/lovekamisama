@@ -119,6 +119,8 @@ window.SITE_DATA = {
   "hub": {
     "hints": false,
     "titleBtn": true,
+    "inSettings": ["save", "title"],
+    "cgGlass": true,
     "talkName": "將太郎",
     "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
     "map": { "places": {
