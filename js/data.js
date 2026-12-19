@@ -14,8 +14,7 @@ window.SITE_DATA = {
       "emoji": "🧋",
       "birthday": "11-25",
       "activities": [],
-      "avatar": "images/cast/m1.jpg",
-      "portrait": "images/portrait/m1.webp"
+      "avatar": "images/cast/m1.jpg"
     },
     {
       "id": "m2",
@@ -25,8 +24,7 @@ window.SITE_DATA = {
       "emoji": "🪨",
       "birthday": "03-19",
       "activities": [],
-      "avatar": "images/cast/m2.jpg",
-      "portrait": "images/portrait/m2.webp"
+      "avatar": "images/cast/m2.jpg"
     },
     {
       "id": "m3",
@@ -36,8 +34,7 @@ window.SITE_DATA = {
       "emoji": "🦌",
       "birthday": "09-13",
       "activities": [],
-      "avatar": "images/cast/m3.jpg",
-      "portrait": "images/portrait/m3.webp"
+      "avatar": "images/cast/m3.jpg"
     },
     {
       "id": "m4",
@@ -47,8 +44,7 @@ window.SITE_DATA = {
       "emoji": "🎸",
       "birthday": "03-02",
       "activities": [],
-      "avatar": "images/cast/m4.jpg",
-      "portrait": "images/portrait/m4.webp"
+      "avatar": "images/cast/m4.jpg"
     },
     {
       "id": "m5",
@@ -58,8 +54,7 @@ window.SITE_DATA = {
       "emoji": "💂",
       "birthday": "11-21",
       "activities": [],
-      "avatar": "images/cast/m5.jpg",
-      "portrait": "images/portrait/m5.webp"
+      "avatar": "images/cast/m5.jpg"
     },
     {
       "id": "m6",
@@ -69,8 +64,7 @@ window.SITE_DATA = {
       "emoji": "🦕",
       "birthday": "03-21",
       "activities": [],
-      "avatar": "images/cast/m6.jpg",
-      "portrait": "images/portrait/m6.webp"
+      "avatar": "images/cast/m6.jpg"
     }
   ],
   "profiles": {},
@@ -90,6 +84,23 @@ window.SITE_DATA = {
       "top": 40,
       "width": 42,
       "height": 33
+    }
+  },
+  "theme": {
+    "box": {
+      "image": "images/ui/lk-dialog.png",
+      "narration": "images/ui/lk-narration.png",
+      "w": 1500,
+      "h": 760,
+      "text": { "left": 7, "right": 7, "top": 23, "height": 60 },
+      "who": { "left": 4.7, "width": 27.3, "top": 5.3, "height": 14.5 }
+    },
+    "choice": {
+      "image": "images/ui/title-btn.png",
+      "w": 501,
+      "h": 269,
+      "slice": 30,
+      "height": 84
     }
   },
   "introVideos": {},
