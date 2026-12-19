@@ -117,6 +117,7 @@ window.SITE_DATA = {
   "storyBg": "",
   "hub": {
     "hints": false,
+    "titleBtn": true,
     "talkName": "將太郎",
     "talk": "……今天也要好好完成委託才行。\n欸，你在看哪裡啦。\n神明大人，你真的有在聽嗎？\n肚子有點餓了……\n那個人……會喜歡什麼呢？\n別一直戳我啦！",
     "map": { "places": {
@@ -340,7 +341,7 @@ window.SITE_DATA = {
     "hidePeopleStats": true,
     "pairBlock": false,
     "music": { "all": "audio/bgm.mp3" },
-    "sounds": {},
+    "sounds": { "click": "audio/click.wav", "volume": { "click": 0.5 } },
     "sleepLabel": "睡覺",
     "sleepTitle": "要睡覺了嗎？",
     "sleepText": "今天就會結束，接著會照安排往後過日子，直到下一個有事的日子。",
