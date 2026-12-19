@@ -128,7 +128,7 @@ window.SITE_DATA = {
     ],
     "people": {
       "m1": {
-        "sec": "許願人",
+        "sec": "委託人",
         "card": "images/hub/people/m1.jpg",
         "cardY": 26,
         "cardZoom": 64,
