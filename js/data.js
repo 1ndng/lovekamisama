@@ -77,6 +77,7 @@ window.SITE_DATA = {
     "creditBottom": 7.6,
     "bg": "images/ui/title.jpg",
     "fill": true,
+    "contain": true,
     "stack": true,
     "loadStyle": "glass",
     "btnImg": "images/ui/title-btn.png",
