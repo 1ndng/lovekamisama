@@ -87,6 +87,7 @@ window.SITE_DATA = {
     }
   },
   "theme": {
+    "skin": "glass",
     "box": {
       "image": "images/ui/lk-dialog.png",
       "narration": "images/ui/lk-narration.png",
@@ -111,6 +112,7 @@ window.SITE_DATA = {
   "storySpeed": 22,
   "storyBg": "",
   "intro": {
+    "notice": { "title": "遊玩前請先閱讀", "text": "本作為同人創作，與真實人物、團體無關。\n劇情含有同性戀愛元素，請斟酌遊玩。\n遊戲內所有對話、選擇皆為虛構，請勿帶入現實。", "ok": "確定進入遊戲" },
     "seeMs": 1000,
     "dayTime": "7:58",
     "endWait": 2000
