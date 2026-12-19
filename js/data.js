@@ -126,12 +126,24 @@ window.SITE_DATA = {
       "p3": { "name": "公園", "x": 25, "y": 54, "text": "長椅旁的自動販賣機很熱門。" },
       "p4": { "name": "商店街", "x": 76, "y": 52, "text": "傍晚飄著可樂餅的香味。" },
       "p5": { "name": "河堤", "x": 40, "y": 78, "text": "夕陽很漂亮，適合散步。" },
-      "p6": { "name": "車站", "x": 82, "y": 72, "text": "人來人往，說不定會遇到誰。" }
+      "p6": { "name": "車站", "x": 82, "y": 72, "text": "人來人往，說不定會遇到誰。" },
+      "p7": { "name": "委託人所在地", "x": 30, "y": 36, "text": "委託人將太郎現在在這裡。", "if": "never_show_on_hub" }
     } },
     "bg": "images/hub/home.jpg",
     "preBg": "images/wallpaper.jpg",
     "btnImg": "images/ui/title-btn.png",
     "intro": ["op_01"],
+    "introCards": [
+      { "title": "★ 說明 ★", "lines": [
+        "這裡是你的主畫面，委託期間你都會從這裡出發。",
+        "右邊的「型態轉換」可以切換人類、狗、天使三種型態，每個型態能做的事都不一樣。",
+        "人類型態：查看手機，收訊息、逛社群。",
+        "狗型態：瀏覽地圖，到處閒晃、遇見各種人。",
+        "天使型態：與將太郎對話、傾聽祈願，也只有這個型態能累積親近值。",
+        "上方的「任務」可以隨時確認目前的委託和任務。"
+      ] },
+      { "title": "★ 施工中 ★", "lines": ["劇情目前寫到這裡，後面施工中！", "敬請期待～"] }
+    ],
     "forms": [
       { "id": "human", "name": "人類", "image": "images/hub/form-human.png", "say": "手機好像有新訊息……",
         "acts": [ { "label": "查看手機", "sub": "訊息・照片・社群", "do": "phone" } ] },
@@ -285,7 +297,7 @@ window.SITE_DATA = {
         "memories": []
       }
     },
-    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "找出將太郎喜歡的人是誰", "hint": "變成狗到學校附近閒晃，也許會遇到他。" } ],
+    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "物色身邊男人", "hint": "多去探索各種地方吧！", "if": "op_done" } ],
     "wishes": []
   },
   "intro": {
