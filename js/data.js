@@ -115,6 +115,16 @@ window.SITE_DATA = {
   "storyBg": "",
   "hub": {
     "hints": false,
+    "talkName": "將太郎",
+    "talk": "……今天也要好好完成委託才行。\n欸，你在看哪裡啦。\n神明大人，你真的有在聽嗎？\n肚子有點餓了……\n那個人……會喜歡什麼呢？\n別一直戳我啦！",
+    "map": { "places": {
+      "p1": { "name": "學校", "x": 50, "y": 18, "text": "放學後的走廊，總有人留到很晚。" },
+      "p2": { "name": "神社", "x": 82, "y": 22, "text": "你住的地方。鈴鐺偶爾會自己響。" },
+      "p3": { "name": "公園", "x": 25, "y": 54, "text": "長椅旁的自動販賣機很熱門。" },
+      "p4": { "name": "商店街", "x": 76, "y": 52, "text": "傍晚飄著可樂餅的香味。" },
+      "p5": { "name": "河堤", "x": 40, "y": 78, "text": "夕陽很漂亮，適合散步。" },
+      "p6": { "name": "車站", "x": 82, "y": 72, "text": "人來人往，說不定會遇到誰。" }
+    } },
     "bg": "images/hub/home.jpg",
     "btnImg": "images/ui/title-btn.png",
     "intro": [],
@@ -122,7 +132,7 @@ window.SITE_DATA = {
       { "id": "human", "name": "人類", "image": "images/hub/form-human.png", "say": "手機好像有新訊息……",
         "acts": [ { "label": "查看手機", "sub": "訊息・照片・社群", "do": "phone" } ] },
       { "id": "dog", "name": "狗", "image": "images/hub/form-dog.png", "say": "汪！去外面走走吧",
-        "acts": [ { "label": "瀏覽地圖", "sub": "到處閒晃・找人", "do": "app", "app": "map" } ] },
+        "acts": [ { "label": "瀏覽地圖", "sub": "到處閒晃・找人", "do": "map" } ] },
       { "id": "angel", "name": "天使", "image": "images/hub/form-angel.png", "say": "有人在祈禱……", "short": "對話・祈願",
         "acts": [ { "label": "與將太郎對話", "sub": "在天界說說話", "do": "scene", "scenes": [], "empty": "將太郎現在不在。" },
                   { "label": "傾聽祈願", "sub": "煩惱・數值", "do": "wish" } ] }
