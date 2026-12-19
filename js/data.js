@@ -111,6 +111,22 @@ window.SITE_DATA = {
   "storyGap": 700,
   "storySpeed": 22,
   "storyBg": "",
+  "hub": {
+    "bg": "images/hub/home.jpg",
+    "btnImg": "images/ui/title-btn.png",
+    "intro": [],
+    "forms": [
+      { "id": "human", "name": "人類", "image": "images/hub/form-human.png", "say": "手機好像有新訊息……",
+        "acts": [ { "label": "查看手機", "sub": "訊息・照片・社群", "do": "phone" } ] },
+      { "id": "dog", "name": "狗", "image": "images/hub/form-dog.png", "say": "汪！去外面走走吧",
+        "acts": [ { "label": "瀏覽地圖", "sub": "到處閒晃・找人", "do": "app", "app": "map" } ] },
+      { "id": "angel", "name": "天使", "image": "images/hub/form-angel.png", "say": "有人在祈禱……", "short": "對話・祈願",
+        "acts": [ { "label": "與將太郎對話", "sub": "在天界說說話", "do": "scene", "scenes": [], "empty": "將太郎現在不在。" },
+                  { "label": "傾聽祈願", "sub": "煩惱・數值", "do": "wish" } ] }
+    ],
+    "tasks": [ { "id": "t1", "title": "找出將太郎喜歡的人是誰", "hint": "變成狗到學校附近閒晃，也許會遇到他。" } ],
+    "wishes": []
+  },
   "intro": {
     "skip": ["birthday", "photo"],
     "notice": { "title": "遊玩前請先閱讀", "text": "本作為同人創作，與真實人物、團體無關。\n劇情含有同性戀愛元素，請斟酌遊玩。\n遊戲內所有對話、選擇皆為虛構，請勿帶入現實。", "ok": "確定進入遊戲" },
