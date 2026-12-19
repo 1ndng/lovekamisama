@@ -126,7 +126,7 @@ window.SITE_DATA = {
     "talkName": "將太郎",
     "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
     "map": { "places": {
-      "p1": { "name": "學校", "x": 50, "y": 18, "text": "放學後的走廊，總有人留到很晚。", "if": "op_done" },
+      "p1": { "name": "學校", "x": 50, "y": 18, "text": "放學後的走廊，總有人留到很晚。", "if": "op_done", "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] } },
       "p2": { "name": "神社", "x": 82, "y": 22, "text": "你住的地方。鈴鐺偶爾會自己響。", "if": "never_show_on_hub" },
       "p3": { "name": "公園", "x": 25, "y": 54, "text": "長椅旁的自動販賣機很熱門。", "if": "never_show_on_hub" },
       "p4": { "name": "商店街", "x": 76, "y": 52, "text": "傍晚飄著可樂餅的香味。", "if": "never_show_on_hub" },
@@ -143,8 +143,7 @@ window.SITE_DATA = {
         "這裡是主畫面，你可以在這裡進行你的委託工作。",
         "「型態轉換」可以讓你化身為人類、狗、天使三種型態，每個型態能做的事都不一樣。",
         "「任務」可以讓你確認目前的進度。"
-      ] },
-      { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"], "toTitle": true, "again": true }
+      ] }
     ],
     "forms": [
       { "id": "human", "name": "人類", "image": "images/hub/form-human.png", "label": "★ 人類 ★", "say": [ { "text": "視間人類的時刻到了。", "when": "phone" }, { "text": "人類⋯⋯很有趣⋯⋯" } ],
