@@ -339,7 +339,7 @@ window.SITE_DATA = {
     "hideCollect": true,
     "hidePeopleStats": true,
     "pairBlock": false,
-    "music": {},
+    "music": { "all": "audio/bgm.mp3" },
     "sounds": {},
     "sleepLabel": "睡覺",
     "sleepTitle": "要睡覺了嗎？",
