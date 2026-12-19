@@ -347,7 +347,7 @@ window.SITE_DATA = {
   },
   "game": {
     "version": "0.1.0",
-    "links": [ { "label": "前作", "text": "sosho📱（微解謎）", "url": "https://1ndng.github.io/sosho/" } ],
+    "links": [],
     "startDate": "2026-01-01",
     "endDate": "2026-06-30",
     "saveSlots": 10,
