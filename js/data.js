@@ -135,7 +135,7 @@ window.SITE_DATA = {
       { "id": "dog", "name": "狗", "image": "images/hub/form-dog.png", "say": "汪！去外面走走吧",
         "acts": [ { "label": "瀏覽地圖", "sub": "到處閒晃・找人", "do": "map" } ] },
       { "id": "angel", "name": "天使", "image": "images/hub/form-angel.png", "say": "有人在祈禱……", "short": "對話・祈願",
-        "acts": [ { "label": "與將太郎對話", "sub": "在天界說說話", "do": "scene", "scenes": [], "empty": "將太郎現在不在。" },
+        "acts": [ { "label": "與Taro對話", "sub": "在天界說說話", "do": "scene", "scenes": [], "empty": "將太郎現在不在。" },
                   { "label": "傾聽祈願", "sub": "煩惱・數值", "do": "wish" } ] }
     ],
     "people": {
