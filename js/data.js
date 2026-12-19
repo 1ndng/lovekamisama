@@ -131,7 +131,7 @@ window.SITE_DATA = {
     "bg": "images/hub/home.jpg",
     "preBg": "images/wallpaper.jpg",
     "btnImg": "images/ui/title-btn.png",
-    "intro": [],
+    "intro": ["op_01"],
     "forms": [
       { "id": "human", "name": "人類", "image": "images/hub/form-human.png", "say": "手機好像有新訊息……",
         "acts": [ { "label": "查看手機", "sub": "訊息・照片・社群", "do": "phone" } ] },
@@ -285,12 +285,12 @@ window.SITE_DATA = {
         "memories": []
       }
     },
-    "tasks": [ { "id": "t1", "title": "找出將太郎喜歡的人是誰", "hint": "變成狗到學校附近閒晃，也許會遇到他。" } ],
+    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "找出將太郎喜歡的人是誰", "hint": "變成狗到學校附近閒晃，也許會遇到他。" } ],
     "wishes": []
   },
   "intro": {
-    "skip": ["birthday", "photo"],
-    "notice": { "title": "遊玩前請先閱讀", "text": "本作為同人創作，與真實人物、團體無關。\n劇情含有同性戀愛元素，請斟酌遊玩。\n遊戲內所有對話、選擇皆為虛構，請勿帶入現實。", "ok": "確定進入遊戲" },
+    "skip": ["name", "birthday", "photo", "start"],
+    "notice": { "title": "★ 警告 ★", "text": "本作為all醬cp向，除外的成員互動皆為cb。\n不保證任何，若有雷到您部分請自行退出。", "ok": "OK", "back": false },
     "seeMs": 1000,
     "dayTime": "7:58",
     "endWait": 2000
