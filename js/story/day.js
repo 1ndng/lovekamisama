@@ -133,6 +133,50 @@ RIIIZE_ADD({
         "bg": "images/bg/world.png"
       },
       {
+        "figure": "images/hub/form-human.png",
+        "figureGlow": true,
+        "wait": 900
+      },
+      {
+        "who": "me",
+        "text": "哦這次長得還挺可愛的。"
+      },
+      {
+        "who": "me",
+        "text": "⋯⋯不對！現在當務之急是趕緊到委託人身邊呀！"
+      },
+      {
+        "who": "me",
+        "text": "這個型態絕對會嚇到他的吧⋯⋯誰會信一個可（奇）愛（怪）女高中生自稱結緣神下凡還可以幫忙實現脫單願望啊！"
+      },
+      {
+        "figure": null,
+        "wait": 700
+      },
+      {
+        "pickForm": {
+          "only": [
+            "angel"
+          ]
+        }
+      },
+      {
+        "center": true,
+        "text": "在天使型態時，除了委託人外沒有人看得見你，你可以隨意跟將太郎對話。另外，只有在這個型態時，能聽見將太郎、甚至是其他人的祈願，也就是內心最真實的聲音；也只有在此型態時，能累積與將太郎的親近值。"
+      },
+      {
+        "figure": "images/hub/form-angel.png",
+        "figureGlow": true,
+        "wait": 900
+      },
+      {
+        "who": "me",
+        "text": "將太郎偶來惹^^~"
+      },
+      {
+        "figure": null
+      },
+      {
         "card": {
           "title": "★ 施工中 ★",
           "lines": [
