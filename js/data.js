@@ -128,6 +128,7 @@ window.SITE_DATA = {
       "p6": { "name": "車站", "x": 82, "y": 72, "text": "人來人往，說不定會遇到誰。" }
     } },
     "bg": "images/hub/home.jpg",
+    "preBg": "images/wallpaper.jpg",
     "btnImg": "images/ui/title-btn.png",
     "intro": [],
     "forms": [
