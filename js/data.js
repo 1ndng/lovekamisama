@@ -114,6 +114,7 @@ window.SITE_DATA = {
   "storySpeed": 22,
   "storyBg": "",
   "hub": {
+    "hints": false,
     "bg": "images/hub/home.jpg",
     "btnImg": "images/ui/title-btn.png",
     "intro": [],
@@ -435,7 +436,8 @@ window.SITE_DATA = {
       {
         "id": "settings",
         "label": "設定",
-        "icon": "images/icon_settings.png"
+        "icon": "images/icon_settings.png",
+        "hidden": true
       }
     ]
   },
@@ -555,6 +557,7 @@ window.SITE_DATA = {
     "posts": []
   },
   "kakao": {
+    "noHeart": true,
     "live": [],
     "incoming": [],
     "dayChats": [],
