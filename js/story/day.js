@@ -15,7 +15,8 @@ RIIIZE_ADD({
   "scenes": {
     "op_01": [
       {
-        "bg": "black"
+        "bg": "black",
+        "tools": false
       },
       {
         "center": true,
@@ -54,7 +55,8 @@ RIIIZE_ADD({
         "text": "請幫幫我這個可憐的母胎單身男同性戀吧！！！"
       },
       {
-        "bg": "images/bg/heaven.png"
+        "bg": "images/bg/heaven.png",
+        "tools": true
       },
       {
         "center": true,

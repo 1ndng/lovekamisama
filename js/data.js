@@ -290,7 +290,7 @@ window.SITE_DATA = {
   },
   "intro": {
     "skip": ["name", "birthday", "photo", "start"],
-    "notice": { "title": "★ 警告 ★", "text": "本作為all醬cp向，除外的成員互動皆為cb。\n不保證任何，若有雷到您部分請自行退出。", "ok": "OK", "back": false },
+    "notice": { "title": "★ 警告 ★", "text": "本作為all醬cp向，除外的成員互動皆為cb。\n不保證任何，若有雷到您的部分請自行退出。", "ok": "OK", "back": false },
     "seeMs": 1000,
     "dayTime": "7:58",
     "endWait": 2000
