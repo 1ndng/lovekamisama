@@ -16,7 +16,8 @@ RIIIZE_ADD({
     "op_01": [
       {
         "bg": "black",
-        "tools": false
+        "tools": false,
+        "music": "none"
       },
       {
         "center": true,
@@ -56,7 +57,8 @@ RIIIZE_ADD({
       },
       {
         "bg": "images/bg/heaven.png",
-        "tools": true
+        "tools": true,
+        "music": null
       },
       {
         "center": true,
