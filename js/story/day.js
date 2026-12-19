@@ -365,6 +365,59 @@ RIIIZE_ADD({
       {
         "text": "（結局的劇情。）"
       }
+    ],
+    "talk_01": [
+      {
+        "bg": "images/hub/home.jpg"
+      },
+      {
+        "who": "m1",
+        "text": "問你哦⋯⋯你覺得我適合什麼樣的男人？"
+      },
+      {
+        "choices": [
+          {
+            "text": "帥的",
+            "effects": {
+              "aff": {
+                "m2": 1
+              }
+            }
+          },
+          {
+            "text": "身材好的",
+            "effects": {
+              "aff": {
+                "m3": 1
+              }
+            }
+          },
+          {
+            "text": "合得來的",
+            "effects": {
+              "aff": {
+                "m4": 1
+              }
+            }
+          },
+          {
+            "text": "反差的",
+            "effects": {
+              "aff": {
+                "m5": 1
+              }
+            }
+          },
+          {
+            "text": "有內涵的",
+            "effects": {
+              "aff": {
+                "m6": 1
+              }
+            }
+          }
+        ]
+      }
     ]
   }
 });

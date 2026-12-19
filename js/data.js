@@ -120,16 +120,18 @@ window.SITE_DATA = {
     "hints": false,
     "titleBtn": true,
     "inSettings": ["save", "title"],
+    "phoneMusic": false,
+    "text": { "wishNone": "你什麼都沒聽到。" },
     "cgGlass": true,
     "talkName": "將太郎",
     "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
     "map": { "places": {
-      "p1": { "name": "學校", "x": 50, "y": 18, "text": "放學後的走廊，總有人留到很晚。" },
-      "p2": { "name": "神社", "x": 82, "y": 22, "text": "你住的地方。鈴鐺偶爾會自己響。" },
-      "p3": { "name": "公園", "x": 25, "y": 54, "text": "長椅旁的自動販賣機很熱門。" },
-      "p4": { "name": "商店街", "x": 76, "y": 52, "text": "傍晚飄著可樂餅的香味。" },
-      "p5": { "name": "河堤", "x": 40, "y": 78, "text": "夕陽很漂亮，適合散步。" },
-      "p6": { "name": "車站", "x": 82, "y": 72, "text": "人來人往，說不定會遇到誰。" },
+      "p1": { "name": "學校", "x": 50, "y": 18, "text": "放學後的走廊，總有人留到很晚。", "if": "op_done" },
+      "p2": { "name": "神社", "x": 82, "y": 22, "text": "你住的地方。鈴鐺偶爾會自己響。", "if": "never_show_on_hub" },
+      "p3": { "name": "公園", "x": 25, "y": 54, "text": "長椅旁的自動販賣機很熱門。", "if": "never_show_on_hub" },
+      "p4": { "name": "商店街", "x": 76, "y": 52, "text": "傍晚飄著可樂餅的香味。", "if": "never_show_on_hub" },
+      "p5": { "name": "河堤", "x": 40, "y": 78, "text": "夕陽很漂亮，適合散步。", "if": "never_show_on_hub" },
+      "p6": { "name": "車站", "x": 82, "y": 72, "text": "人來人往，說不定會遇到誰。", "if": "never_show_on_hub" },
       "p7": { "name": "委託人所在地", "x": 30, "y": 36, "text": "委託人將太郎現在在這裡。", "if": "never_show_on_hub" }
     } },
     "bg": "images/hub/home.jpg",
@@ -150,7 +152,7 @@ window.SITE_DATA = {
       { "id": "dog", "name": "狗", "image": "images/hub/form-dog.png", "label": "★ 狗 ★", "say": [ { "text": "汪！出去玩出去玩", "when": "map" }, { "text": "汪汪汪你想當舔狗還是單身狗。" } ],
         "acts": [ { "label": "瀏覽地圖", "sub": "到處閒晃・找人", "do": "map" } ] },
       { "id": "angel", "name": "天使", "image": "images/hub/form-angel.png", "label": "★ 天使 ★", "say": [ { "text": "將太郎好像欲言又止。", "when": "talk" }, { "text": "好像聽到了誰的聲音⋯⋯", "when": "wish" }, { "text": "在下是！卡咪撒嗎！" } ], "short": "對話・祈願",
-        "acts": [ { "label": "與Taro對話", "sub": "在天界說說話", "do": "scene", "scenes": [], "empty": "將太郎現在不在。" },
+        "acts": [ { "label": "與Taro對話", "sub": "在天界說說話", "do": "scene", "scenes": [ { "id": "talk_01", "if": "op_done" } ], "empty": ["將太郎睡著了。", "將太郎出門了。", "將太郎看了你一眼，沒有理你。", "將太郎在認真練舞中。", "將太郎在死命地趕作業。"] },
                   { "label": "傾聽祈願", "sub": "煩惱・數值", "do": "wish" } ] }
     ],
     "people": {
@@ -594,6 +596,7 @@ window.SITE_DATA = {
     "friends": [
       {
         "id": "m1",
+        "if": "kakao_m1",
         "cast": "m1",
         "name": "タロウ",
         "avatar": "images/cast/m1.jpg",
@@ -605,6 +608,7 @@ window.SITE_DATA = {
       },
       {
         "id": "m2",
+        "if": "kakao_m2",
         "cast": "m2",
         "name": "은석",
         "avatar": "images/cast/m2.jpg",
@@ -616,6 +620,7 @@ window.SITE_DATA = {
       },
       {
         "id": "m3",
+        "if": "kakao_m3",
         "cast": "m3",
         "name": "성찬",
         "avatar": "images/cast/m3.jpg",
@@ -627,6 +632,7 @@ window.SITE_DATA = {
       },
       {
         "id": "m4",
+        "if": "kakao_m4",
         "cast": "m4",
         "name": "원빈",
         "avatar": "images/cast/m4.jpg",
@@ -638,6 +644,7 @@ window.SITE_DATA = {
       },
       {
         "id": "m5",
+        "if": "kakao_m5",
         "cast": "m5",
         "name": "소희",
         "avatar": "images/cast/m5.jpg",
@@ -649,6 +656,7 @@ window.SITE_DATA = {
       },
       {
         "id": "m6",
+        "if": "kakao_m6",
         "cast": "m6",
         "name": "Anton",
         "avatar": "images/cast/m6.jpg",
