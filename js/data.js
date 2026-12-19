@@ -78,6 +78,7 @@ window.SITE_DATA = {
     "bg": "images/ui/title.jpg",
     "fill": true,
     "stack": true,
+    "loadStyle": "glass",
     "btnImg": "images/ui/title-btn.png",
     "btnStart": "開始遊戲",
     "btnLoad": "讀檔",
