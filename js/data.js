@@ -392,7 +392,8 @@ window.SITE_DATA = {
       {
         "id": "ig",
         "label": "Instagram",
-        "icon": "images/icon_insta.png"
+        "icon": "images/icon_insta.png",
+        "hidden": true
       },
       {
         "id": "x",
