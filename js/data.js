@@ -73,6 +73,8 @@ window.SITE_DATA = {
   "title": {
     "name": "LOVE KAMISAMA",
     "subtitle": "",
+    "credit": "dng",
+    "creditBottom": 7.6,
     "bg": "images/ui/title.jpg",
     "fill": true,
     "stack": true,
