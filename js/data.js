@@ -128,7 +128,7 @@ window.SITE_DATA = {
     "talkName": "將太郎",
     "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
     "map": { "places": {
-      "p1": { "name": "學校", "x": 50, "y": 18, "text": "放學後的走廊，總有人留到很晚。", "card": { "bg": "images/bg/school.png", "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] } },
+      "p1": { "name": "學校", "x": 50, "y": 18, "text": "放學後的走廊，總有人留到很晚。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true } ], "card": { "bg": "images/bg/school.png", "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] } },
       "p2": { "name": "神社", "x": 82, "y": 22, "text": "你住的地方。鈴鐺偶爾會自己響。" },
       "p3": { "name": "公園", "x": 25, "y": 54, "text": "長椅旁的自動販賣機很熱門。" },
       "p4": { "name": "商店街", "x": 76, "y": 52, "text": "傍晚飄著可樂餅的香味。" },
