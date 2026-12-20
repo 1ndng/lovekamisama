@@ -155,7 +155,7 @@ window.SITE_DATA = {
     ],
     "forms": [
       { "id": "human", "name": "人類", "image": "images/hub/form-human.png", "label": "★ 人類 ★", "say": [ { "text": "視間人類的時刻到了。", "when": "phone" }, { "text": "是時候行動了⋯⋯", "when": "map" }, { "text": "人類⋯⋯很有趣⋯⋯" } ],
-        "acts": [ { "label": "查看手機", "sub": "訊息・照片・社群", "do": "phone", "open": "phone_open", "closed": "尚未開放" }, { "label": "打開地圖", "sub": "到處走走・找人", "do": "map" } ] },
+        "acts": [ { "label": "查看手機", "sub": "訊息・照片・社群", "do": "phone", "open": "phone_open", "closed": "你還無法使用手機。" }, { "label": "打開地圖", "sub": "到處走走・找人", "do": "map" } ] },
       { "id": "dog", "name": "狗", "image": "images/hub/form-dog.png", "open": "dog_open", "lockText": "神力不足", "label": "★ 狗 ★", "say": [ { "text": "汪！出去玩出去玩", "when": "map" }, { "text": "汪汪汪你想當舔狗還是單身狗。" } ],
         "acts": [ { "label": "打開地圖", "sub": "到處閒晃・找人", "do": "map" } ] },
       { "id": "angel", "name": "天使", "image": "images/hub/form-angel.png", "label": "★ 天使 ★", "say": [ { "text": "將太郎好像欲言又止。", "when": "talk" }, { "text": "好像聽到了誰的聲音⋯⋯", "when": "wish" }, { "text": "在下是！卡咪撒嗎！" } ], "short": "對話・祈願",
