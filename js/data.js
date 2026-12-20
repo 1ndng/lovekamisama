@@ -127,6 +127,7 @@ window.SITE_DATA = {
     "settingsHide": ["replay", "gallery"],
     "phoneMusic": false,
     "wishNoTitle": true,
+    "closeBelow": true,
     "text": { "wishNone": "你什麼都沒聽到。", "map": "打開地圖" },
     "cgGlass": true,
     "talkName": "將太郎",
