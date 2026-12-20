@@ -135,7 +135,7 @@ window.SITE_DATA = {
     "talkName": "將太郎",
     "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
     "map": { "places": {
-      "p1": { "name": "學校", "x": 50, "y": 18, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "toHub": true } ], "empty": "這裡沒有人。" },
+      "p1": { "name": "學校", "x": 50, "y": 18, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true } ], "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardBack": "map" },
       "p2": { "name": "神社", "x": 82, "y": 22, "text": "人外有人，天外有天。" },
       "p3": { "name": "公園", "x": 25, "y": 54, "text": "適合來場溫情且曖昧的巧遇。" },
       "p4": { "name": "商店街", "x": 76, "y": 52, "text": "不會幫將太郎拎包的不是好男人！" },
@@ -155,7 +155,7 @@ window.SITE_DATA = {
     ],
     "forms": [
       { "id": "human", "name": "人類", "image": "images/hub/form-human.png", "label": "★ 人類 ★", "say": [ { "text": "視間人類的時刻到了。", "when": "phone" }, { "text": "是時候行動了⋯⋯", "when": "map" }, { "text": "人類⋯⋯很有趣⋯⋯" } ],
-        "acts": [ { "label": "查看手機", "sub": "訊息・照片・社群", "do": "phone", "open": "phone_open", "closed": "你還無法使用手機。" }, { "label": "打開地圖", "sub": "到處走走・找人", "do": "map", "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardIf": "school1_done" } ] },
+        "acts": [ { "label": "查看手機", "sub": "訊息・照片・社群", "do": "phone", "open": "phone_open", "closed": "你還無法使用手機。" }, { "label": "打開地圖", "sub": "到處走走・找人", "do": "map" } ] },
       { "id": "dog", "name": "狗", "image": "images/hub/form-dog.png", "open": "dog_open", "lockText": "神力不足", "label": "★ 狗 ★", "say": [ { "text": "汪！出去玩出去玩", "when": "map" }, { "text": "汪汪汪你想當舔狗還是單身狗。" } ],
         "acts": [ { "label": "打開地圖", "sub": "到處閒晃・找人", "do": "map" } ] },
       { "id": "angel", "name": "天使", "image": "images/hub/form-angel.png", "label": "★ 天使 ★", "say": [ { "text": "將太郎好像欲言又止。", "when": "talk" }, { "text": "好像聽到了誰的聲音⋯⋯", "when": "wish" }, { "text": "在下是！卡咪撒嗎！" } ], "short": "對話・祈願",
