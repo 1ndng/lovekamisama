@@ -128,6 +128,7 @@ window.SITE_DATA = {
     "phoneMusic": false,
     "wishNoTitle": true,
     "closeBelow": true,
+    "askBox": true,
     "text": { "wishNone": "你什麼都沒聽到。", "map": "打開地圖" },
     "cgGlass": true,
     "talkName": "將太郎",
@@ -147,8 +148,7 @@ window.SITE_DATA = {
     "intro": ["op_01"],
     "introCards": [
       { "title": "★ 說明 ★", "lines": [
-        "這裡是主畫面，你可以在這裡進行你的委託工作。",
-        "「型態轉換」可以讓你化身為人類、狗、天使三種型態，每個型態能做的事都不一樣。",
+        "這裡是主畫面，你可以在這裡執行你的委託。",
         "「任務」可以讓你確認目前的進度。"
       ] }
     ],
