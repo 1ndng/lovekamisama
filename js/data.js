@@ -93,6 +93,10 @@ window.SITE_DATA = {
   },
   "theme": {
     "skin": "glass",
+    "glass": {
+      "frame": { "image": "images/ui/frame-box.png", "w": 900, "h": 540, "slice": [205, 195, 295, 172], "shape": [103, 80, 97, 80], "scale": 2.367 },
+      "round": { "image": "images/ui/frame-round.png", "size": 230, "circle": 125 }
+    },
     "box": {
       "image": "images/ui/lk-dialog.png",
       "narration": "images/ui/lk-narration.png",
