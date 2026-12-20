@@ -129,7 +129,6 @@ window.SITE_DATA = {
     "wishNoTitle": true,
     "closeBelow": true,
     "askBox": true,
-    "barStyle": "glass",
     "text": { "wishNone": "你什麼都沒聽到。", "map": "打開地圖" },
     "cgGlass": true,
     "talkName": "將太郎",
