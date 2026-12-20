@@ -135,7 +135,7 @@ window.SITE_DATA = {
     "talkName": "將太郎",
     "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
     "map": { "places": {
-      "p1": { "name": "學校", "x": 50, "y": 18, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true } ], "card": { "bg": "images/bg/classroom_day.jpg", "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] } },
+      "p1": { "name": "學校", "x": 50, "y": 18, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "toHub": true } ], "empty": "這裡沒有人。" },
       "p2": { "name": "神社", "x": 82, "y": 22, "text": "人外有人，天外有天。" },
       "p3": { "name": "公園", "x": 25, "y": 54, "text": "適合來場溫情且曖昧的巧遇。" },
       "p4": { "name": "商店街", "x": 76, "y": 52, "text": "不會幫將太郎拎包的不是好男人！" },
