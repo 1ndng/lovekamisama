@@ -101,8 +101,8 @@ window.SITE_DATA = {
       "round": { "image": "images/ui/frame-round.png", "size": 230, "circle": 125 }
     },
     "box": {
-      "image": "images/ui/lk-dialog.png",
-      "narration": "images/ui/lk-narration.png",
+      "image": "images/ui/lk-dialog.png?v=2",
+      "narration": "images/ui/lk-narration.png?v=2",
       "w": 1500,
       "h": 760,
       "text": { "left": 7, "right": 7, "top": 23, "height": 60 },
