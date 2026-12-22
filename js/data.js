@@ -528,7 +528,7 @@ window.SITE_DATA = {
       }
     ]
   },
-  "cg": [ { "id": "cg1", "title": "與委託人的初見", "image": "images/cg/cg1.jpg" }, { "id": "cg2", "title": "學院芋", "image": "images/cg/cg2.jpg" }, { "id": "cg3", "title": "被抓包了", "image": "images/cg/cg3.jpg" } ],
+  "cg": [ { "id": "cg0", "title": "委託人照片", "image": "images/story/client.jpg" }, { "id": "cg1", "title": "與委託人的初見", "image": "images/cg/cg1.jpg" }, { "id": "cg2", "title": "學院芋", "image": "images/cg/cg2_card.jpg" }, { "id": "cg3", "title": "被抓包了", "image": "images/cg/cg3_card.jpg" } ],
   "intro": {
     "skip": ["name", "birthday", "photo", "start"],
     "notice": { "title": "★ 警告 ★", "text": "本作為all醬cp向。\n作者ego很大。\n不保證任何，被雷到請自行退出。", "ok": "OK", "back": false },

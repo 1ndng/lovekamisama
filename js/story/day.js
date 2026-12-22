@@ -89,7 +89,8 @@ RIIIZE_ADD({
           "photo": "images/story/client.jpg",
           "photoLabel": "委託人照片",
           "mustPhoto": true
-        }
+        },
+        "cg": "cg0"
       },
       {
         "who": "你",
