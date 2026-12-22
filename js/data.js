@@ -116,8 +116,7 @@ window.SITE_DATA = {
     },
     "tools": {
       "style": "glass",
-      "bg": "#ffffff",
-      "alpha": 1
+      "bg": "#ffffff"
     }
   },
   "introVideos": {},
