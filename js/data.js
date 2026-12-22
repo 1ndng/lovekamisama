@@ -707,7 +707,7 @@ window.SITE_DATA = {
     "reposts": [],
     "text": {
       "commentsTitle": "留言",
-      "commentPlaceholder": "為 {user} 新增留言……",
+      "commentPlaceholder": "為 {user} 新增留言⋯⋯",
       "postButton": "發佈",
       "reply": "回覆",
       "noComments": "還沒有留言",
@@ -737,7 +737,7 @@ window.SITE_DATA = {
     },
     "postTitle": "貼文",
     "likedBySuffix": "說讚",
-    "storyMessagePlaceholder": "傳送訊息……",
+    "storyMessagePlaceholder": "傳送訊息⋯⋯",
     "followLabel": "追蹤",
     "followingButtonLabel": "追蹤中",
     "settings": {
