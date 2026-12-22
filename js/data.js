@@ -574,8 +574,8 @@ window.SITE_DATA = {
   "game": {
     "version": "0.1.0",
     "links": [],
-    "startDate": "2026-01-01",
-    "endDate": "2026-06-30",
+    "startDate": "2045-01-01",
+    "endDate": "2045-06-30",
     "saveSlots": 10,
     "debug": false,
     "hideCollect": true,
