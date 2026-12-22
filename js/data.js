@@ -113,7 +113,8 @@ window.SITE_DATA = {
       "w": 501,
       "h": 269,
       "slice": 30,
-      "height": 84
+      "height": 84,
+      "wrap": true
     },
     "tools": {
       "style": "glass",
@@ -139,17 +140,17 @@ window.SITE_DATA = {
     "talkName": "將太郎",
     "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
     "map": { "places": {
-      "p1": { "name": "學校", "x": 50, "y": 18, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true } ], "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardBack": "map" },
+      "p1": { "name": "學校", "x": 50, "y": 18, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true } ], "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardBack": "map", "cardOnce": true, "bg": "images/bg/courtyard_day.jpg" },
       "p2": { "name": "神社", "x": 82, "y": 22, "bg": "images/bg/shrine_day.jpg", "text": "人外有人，天外有天。" },
       "p3": { "name": "公園", "x": 25, "y": 54, "bg": "images/bg/kiosk_day.jpg", "text": "適合來場溫情且曖昧的巧遇。" },
       "p4": { "name": "商店街", "x": 76, "y": 52, "bg": "images/bg/street_day.jpg", "text": "不會幫將太郎拎包的不是好男人！" },
       "p5": { "name": "河堤", "x": 40, "y": 78, "bg": "images/bg/bank_day.jpg", "text": "約會聖地。" },
       "p6": { "name": "車站", "x": 82, "y": 72, "bg": "images/bg/station.jpg", "text": "就算私奔，也別想逃離神的視線。" },
-      "p7": { "name": "委託人所在地", "x": 30, "y": 36, "text": "委託人將太郎現在在這裡。", "if": "never_show_on_hub" }
+      "p7": { "name": "委託人所在地", "x": 30, "y": 36, "text": "委託人現在在這裡。", "if": "never_show_on_hub" }
     } },
     "mini": {
       "run": { "form": "dog", "bg": "images/bg/bank_day.jpg", "cost": 30, "max": 3, "cgCost": 50, "stat": { "kind": "vars", "id": "close" } },
-      "hide": { "form": "human", "bg": "images/bg/street_eve.jpg", "npc": "images/hub/m1-walk.png" },
+      "hide": { "form": "human", "bg": "images/bg/street_eve.jpg", "npc": "images/hub/m1-walk.png", "onePlace": true },
       "catch": { "form": "angel", "bg": "images/bg/heaven.png", "cost": 20, "max": 3 }
     },
     "bg": "images/hub/home.jpg",
@@ -326,7 +327,7 @@ window.SITE_DATA = {
         "memories": []
       }
     },
-    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "物色身邊男人", "hint": "多去探索各種地方吧！", "if": "op_done" } ],
+    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "物色身邊男人", "hint": "去學校看看吧！", "if": "op_done" } ],
     "wishGame": {"right": "你感覺身體裡有什麼暖了一下。", "wrong": "你還聽不出來是誰。", "dunno": "不知道", "ask": "這是誰的祈願？", "actAsk": "要怎麼做？", "more": "還有 {n} 則祈願", "next": "繼續聽", "end": "好", "guess": ["m2", "m3", "m4", "m5", "m6"], "goal": 3, "doneFlag": "dog_open", "doneCard": {"title": "★ 神力恢復 ★", "lines": ["你可以化身為狗型態了。"], "ok": "OK"}, "memo": {"title": "祈願筆記"}, "dot": true},
     "wishes": [
       {
@@ -527,7 +528,7 @@ window.SITE_DATA = {
       }
     ]
   },
-  "cg": [ { "id": "cg1", "title": "與委託人的初見", "image": "images/cg/cg1.jpg" }, { "id": "cg2", "title": "學院芋", "image": "images/cg/cg2.jpg" } ],
+  "cg": [ { "id": "cg1", "title": "與委託人的初見", "image": "images/cg/cg1.jpg" }, { "id": "cg2", "title": "學院芋", "image": "images/cg/cg2.jpg" }, { "id": "cg3", "title": "被抓包了", "image": "images/cg/cg3.jpg" } ],
   "intro": {
     "skip": ["name", "birthday", "photo", "start"],
     "notice": { "title": "★ 警告 ★", "text": "本作為all醬cp向。\n作者ego很大。\n不保證任何，被雷到請自行退出。", "ok": "OK", "back": false },
@@ -806,7 +807,11 @@ window.SITE_DATA = {
   },
   "notes": {
     "passcode": "0000",
-    "notes": []
+    "notes": [
+      {"id": "memo2", "if": "scene_school_01", "date": "2026年2月3日", "time": "下午 10:30", "text": "觀察筆記｜五位心動男嘉賓\n日期：0203\n宋恩奭：高三，同班同學。優勢是臉是將太郎的菜，敗筆是不太會直球表達喜歡。\n鄭成燦：高三，同班同學。優勢是擅長讓將太郎順從，敗筆是讓人摸不著頭緒。\n朴元彬：高二，熱舞社學弟。優勢是有共同興趣，且喜歡將太郎的很明顯，敗筆是這份喜歡有點太沉重黏著了。\n李炤熙：高一，鄰居弟弟。優勢是情同手足，敗筆是情同手足。\n李燦榮：高一，以李炤熙為媒介認識了將太郎。優勢是高富帥個性又好，敗筆是不夠勇敢。\n紀錄：委託人單身的核心原因就是他自己，身邊全都是虎視眈眈覬覦他的人，大概只有他自己沒發現吧。工作方向從物色男人轉為助攻隨便一位。\n備註：下次記得切型態⋯⋯⋯⋯"},
+      {"id": "memo1b", "if": "op_done", "date": "2026年1月1日", "time": "上午 2:00", "text": "觀察筆記｜初見委託人\n日期：0101\n記錄：委託人外在條件滿分且給我的初印象極好，尚未找到多年單身的核心原因。\n備註：我主觀猜測原因是他身邊的人都眼瞎了都心盲了。"},
+      {"id": "memo1a", "if": "op_done", "date": "2026年1月1日", "time": "上午 1:00", "text": "★ 委託 ★\n委託人：將太郎\n委託時限：六個月\n委託方式：跨年夜吞了12顆大葡萄。\n委託事項：協助委託人在高三畢業前脫單。\n委託難度：？？？", "image": "images/hub/people/m1.jpg"}
+    ]
   },
   "forum": {
     "name": "RCARD",
