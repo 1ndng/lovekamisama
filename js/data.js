@@ -139,13 +139,18 @@ window.SITE_DATA = {
     "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
     "map": { "places": {
       "p1": { "name": "學校", "x": 50, "y": 18, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true } ], "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardBack": "map" },
-      "p2": { "name": "神社", "x": 82, "y": 22, "text": "人外有人，天外有天。" },
-      "p3": { "name": "公園", "x": 25, "y": 54, "text": "適合來場溫情且曖昧的巧遇。" },
-      "p4": { "name": "商店街", "x": 76, "y": 52, "text": "不會幫將太郎拎包的不是好男人！" },
-      "p5": { "name": "河堤", "x": 40, "y": 78, "text": "約會聖地。" },
-      "p6": { "name": "車站", "x": 82, "y": 72, "text": "就算私奔，也別想逃離神的視線。" },
+      "p2": { "name": "神社", "x": 82, "y": 22, "bg": "images/bg/shrine_day.jpg", "text": "人外有人，天外有天。" },
+      "p3": { "name": "公園", "x": 25, "y": 54, "bg": "images/bg/kiosk_day.jpg", "text": "適合來場溫情且曖昧的巧遇。" },
+      "p4": { "name": "商店街", "x": 76, "y": 52, "bg": "images/bg/street_day.jpg", "text": "不會幫將太郎拎包的不是好男人！" },
+      "p5": { "name": "河堤", "x": 40, "y": 78, "bg": "images/bg/bank_day.jpg", "text": "約會聖地。" },
+      "p6": { "name": "車站", "x": 82, "y": 72, "bg": "images/bg/station.jpg", "text": "就算私奔，也別想逃離神的視線。" },
       "p7": { "name": "委託人所在地", "x": 30, "y": 36, "text": "委託人將太郎現在在這裡。", "if": "never_show_on_hub" }
     } },
+    "mini": {
+      "run": { "form": "dog", "bg": "images/bg/bank_day.jpg", "cost": 30, "max": 3, "cgCost": 50, "stat": { "kind": "vars", "id": "close" } },
+      "hide": { "form": "human", "bg": "images/bg/street_eve.jpg", "npc": "images/hub/m1-walk.png" },
+      "catch": { "form": "angel", "bg": "images/bg/heaven.png", "cost": 20, "max": 3 }
+    },
     "bg": "images/hub/home.jpg",
     "preBg": "images/wallpaper.jpg",
     "btnImg": "images/ui/title-btn.png",
