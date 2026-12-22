@@ -584,7 +584,7 @@ window.SITE_DATA = {
     "peopleStats": {
       "focus": "m1",
       "aff": "好感度",
-      "pair": "親密度",
+      "pair": "親密值",
       "note": "對將太郎",
       "close": "close",
       "closeLabel": "和你的親近值"
