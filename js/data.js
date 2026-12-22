@@ -168,7 +168,7 @@ window.SITE_DATA = {
         "acts": [ { "label": "打開地圖", "sub": "到處閒晃・找人", "do": "map" } ] },
       { "id": "angel", "name": "天使", "image": "images/hub/form-angel.png", "label": "★ 天使 ★", "say": [ { "text": "將太郎好像欲言又止。", "when": "talk" }, { "text": "好像聽到了誰的聲音⋯⋯", "when": "wish" }, { "text": "在下是！卡咪撒嗎！" } ], "short": "對話・祈願",
         "acts": [ { "label": "與他對話", "sub": "在天界說說話", "do": "scene", "scenes": [ { "id": "talk_01", "if": "op_done" } ], "empty": ["將太郎睡著了。", "將太郎出門了。", "將太郎看了你一眼，沒有理你。", "將太郎在認真練舞中。", "將太郎在死命地趕作業。"] },
-                  { "label": "傾聽祈願", "sub": "煩惱・數值", "do": "wish" } ] }
+                  { "label": "結緣業務", "sub": "傾聽祈願・蒐集祈願", "do": "menu", "items": [ { "label": "傾聽祈願", "do": "wish" }, { "label": "蒐集祈願", "do": "catch" } ] } ] }
     ],
     "people": {
       "m1": {
