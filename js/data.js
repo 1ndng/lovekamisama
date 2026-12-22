@@ -94,6 +94,8 @@ window.SITE_DATA = {
   "theme": {
     "skin": "glass",
     "glass": {
+      "bg": "#ffffff",
+      "alpha": 0.72,
       "frame": { "image": "images/ui/frame-box.png", "w": 900, "h": 540, "slice": [205, 195, 295, 172], "shape": [103, 80, 97, 80], "scale": 2.367 },
       "round": { "image": "images/ui/frame-round.png", "size": 230, "circle": 125 }
     },
@@ -113,7 +115,9 @@ window.SITE_DATA = {
       "height": 84
     },
     "tools": {
-      "style": "glass"
+      "style": "glass",
+      "bg": "#ffffff",
+      "alpha": 1
     }
   },
   "introVideos": {},
