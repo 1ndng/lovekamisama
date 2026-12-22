@@ -324,7 +324,7 @@ window.SITE_DATA = {
         "id": "w1",
         "cast": "m2",
         "text": "希望明天換座位的時候，還能坐在他旁邊。",
-        "if": "scene_school_01",
+        "if": "wish_off",
         "hint": "",
         "acts": [
           {
@@ -342,7 +342,7 @@ window.SITE_DATA = {
         "id": "w2",
         "cast": "m3",
         "text": "希望他今天也有好好喝水。",
-        "if": "scene_school_01",
+        "if": "wish_off",
         "hint": "",
         "acts": [
           {
@@ -365,7 +365,7 @@ window.SITE_DATA = {
         "id": "w3",
         "cast": "m4",
         "text": "希望他今天會主動跟我說，他昨天去了哪裡。",
-        "if": "scene_school_01",
+        "if": "wish_off",
         "hint": "",
         "acts": [
           {
@@ -388,7 +388,7 @@ window.SITE_DATA = {
         "id": "w4",
         "cast": "m5",
         "text": "希望明天也順路。",
-        "if": "scene_school_01",
+        "if": "wish_off",
         "hint": "",
         "acts": [
           {
@@ -411,7 +411,7 @@ window.SITE_DATA = {
         "id": "w5",
         "cast": "m6",
         "text": "希望開玩笑的那句，他有一天會當真。",
-        "if": "scene_school_01",
+        "if": "wish_off",
         "hint": "",
         "acts": [
           {
@@ -429,7 +429,7 @@ window.SITE_DATA = {
         "id": "w6",
         "cast": "m2",
         "text": "希望他打遊戲的時候不要那麼可愛，我會輸。",
-        "if": "scene_school_01",
+        "if": "wish_off",
         "hint": "",
         "acts": [
           {
@@ -447,7 +447,7 @@ window.SITE_DATA = {
         "id": "w7",
         "cast": "m3",
         "text": "希望他不要再一個人走那條暗暗的小路回家。",
-        "if": "scene_school_01",
+        "if": "wish_off",
         "hint": "",
         "acts": [
           {
@@ -465,7 +465,7 @@ window.SITE_DATA = {
         "id": "w8",
         "cast": "m4",
         "text": "希望那首歌的雙人部分，可以跟他一起跳。",
-        "if": "scene_school_01",
+        "if": "wish_off",
         "hint": "",
         "acts": [
           {
@@ -483,7 +483,7 @@ window.SITE_DATA = {
         "id": "w9",
         "cast": "m5",
         "text": "希望他不要再偷吃我的布丁⋯⋯算了，吃吧。",
-        "if": "scene_school_01",
+        "if": "wish_off",
         "hint": "",
         "acts": [
           {
@@ -502,7 +502,7 @@ window.SITE_DATA = {
         "id": "w10",
         "cast": "m6",
         "text": "希望下雨，這樣就可以跟他撐同一把傘。",
-        "if": "scene_school_01",
+        "if": "wish_off",
         "hint": "",
         "acts": [
           {
