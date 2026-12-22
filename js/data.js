@@ -150,7 +150,7 @@ window.SITE_DATA = {
     } },
     "mini": {
       "run": { "form": "dog", "bg": "images/bg/bank_day.jpg", "cost": 30, "max": 3, "cgCost": 50, "stat": { "kind": "vars", "id": "close" } },
-      "hide": { "form": "human", "bg": "images/bg/street_eve.jpg", "npc": "images/hub/m1-walk.png", "onePlace": true },
+      "hide": { "form": "human", "bg": "images/bg/street_eve.jpg", "npc": "images/hub/m1-walk.png", "npcTurn": "images/hub/m1-turn.png", "onePlace": true },
       "catch": { "form": "angel", "bg": "images/bg/heaven.png", "cost": 20, "max": 3 }
     },
     "bg": "images/hub/home.jpg",
