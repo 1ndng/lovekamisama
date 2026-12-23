@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="520" viewBox="0 0 320 520">
-<rect width="320" height="520" fill="#f4eff1"/>
-<path d="M-10 258 C 50 244, 110 300, 190 300 S 290 312, 340 312 L340 354 C 280 350, 220 346, 150 342 S 40 300, -10 312 Z" fill="#cfe9f1"/>
-<rect x="18" y="16" width="124" height="78" rx="14" fill="#e3f3ea"/>
-<rect x="180" y="20" width="122" height="74" rx="14" fill="#f6e3ea"/>
-<rect x="22" y="122" width="116" height="84" rx="14" fill="#e3f3ea"/>
-<rect x="180" y="124" width="122" height="80" rx="14" fill="#efe8f6"/>
-<rect x="186" y="236" width="116" height="22" rx="11" fill="#e6e0ea"/>
-<rect x="24" y="380" width="110" height="80" rx="14" fill="#efeaec"/>
-<rect x="186" y="384" width="114" height="76" rx="14" fill="#efeaec"/>
-<path d="M0 108 H320 M160 0 V520 M0 220 H320 M0 366 H320" stroke="#fff" stroke-width="14"/>
-<path d="M0 108 H320 M160 0 V520 M0 220 H320 M0 366 H320" stroke="#e2d8de" stroke-width="1.5" stroke-dasharray="6 6"/>
-<path d="M190 247 H312" stroke="#d6cdd8" stroke-width="2" stroke-dasharray="4 4"/>
-<g fill="#cfe6d5"><circle cx="50" cy="160" r="14"/><circle cx="78" cy="180" r="11"/><circle cx="58" cy="192" r="9"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="490" viewBox="0 0 320 490">
+<rect width="320" height="490" fill="#f4eff1"/>
+<path d="M-10 384 C 60 364, 120 420, 190 420 S 290 430, 340 426 L340 470 C 280 468, 220 464, 150 460 S 40 424, -10 436 Z" fill="#cfe9f1"/>
+<rect x="18" y="18" width="124" height="114" rx="14" fill="#e3f3ea"/>
+<rect x="180" y="18" width="122" height="114" rx="14" fill="#f6e3ea"/>
+<rect x="22" y="176" width="116" height="122" rx="14" fill="#e3f3ea"/>
+<rect x="180" y="176" width="122" height="122" rx="14" fill="#efe8f6"/>
+<rect x="186" y="344" width="116" height="24" rx="12" fill="#e6e0ea"/>
+<path d="M0 154 H320 M160 0 V490 M0 320 H320" stroke="#fff" stroke-width="14"/>
+<path d="M0 154 H320 M160 0 V490 M0 320 H320" stroke="#e2d8de" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M192 356 H312" stroke="#d6cdd8" stroke-width="2" stroke-dasharray="4 4"/>
+<g fill="#cfe6d5"><circle cx="52" cy="226" r="15"/><circle cx="82" cy="250" r="12"/><circle cx="60" cy="266" r="10"/></g>
 </svg>

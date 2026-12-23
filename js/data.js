@@ -140,14 +140,14 @@ window.SITE_DATA = {
     "cgGlass": true,
     "talkName": "將太郎",
     "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
-    "map": { "image": "images/hub/map.svg", "places": {
-      "p1": { "name": "學校", "x": 25, "y": 11, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true } ], "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardBack": "map", "cardOnce": true, "bg": "images/bg/courtyard_day.jpg" },
-      "p2": { "name": "神社", "x": 76, "y": 11, "bg": "images/bg/shrine_day.jpg", "text": "人外有人，天外有天。" },
-      "p3": { "name": "公園", "x": 30, "y": 31, "bg": "images/bg/kiosk_day.jpg", "text": "適合來場溫情且曖昧的巧遇。" },
-      "p4": { "name": "商店街", "x": 75, "y": 31, "bg": "images/bg/street_day.jpg", "text": "不會幫將太郎拎包的不是好男人！" },
-      "p5": { "name": "河堤", "x": 28, "y": 55, "bg": "images/bg/bank_day.jpg", "text": "約會聖地。" },
-      "p6": { "name": "車站", "x": 76, "y": 48, "bg": "images/bg/station.jpg", "text": "就算私奔，也別想逃離神的視線。" },
-      "p7": { "name": "委託人所在地", "x": 50, "y": 24, "text": "委託人現在在這裡。", "if": "never_show_on_hub" }
+    "map": { "image": "images/hub/map.svg", "sheetBelow": true, "sheetH": 168, "pick": "點地圖上的地點看看。", "places": {
+      "p1": { "name": "學校", "x": 25, "y": 17, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true } ], "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardBack": "map", "cardOnce": true, "bg": "images/bg/courtyard_day.jpg" },
+      "p2": { "name": "神社", "x": 75, "y": 17, "bg": "images/bg/shrine_day.jpg", "text": "人外有人，天外有天。" },
+      "p3": { "name": "公園", "x": 30, "y": 50, "bg": "images/bg/kiosk_day.jpg", "text": "適合來場溫情且曖昧的巧遇。" },
+      "p4": { "name": "商店街", "x": 75, "y": 50, "bg": "images/bg/street_day.jpg", "text": "不會幫將太郎拎包的不是好男人！" },
+      "p5": { "name": "河堤", "x": 28, "y": 84, "bg": "images/bg/bank_day.jpg", "text": "約會聖地。" },
+      "p6": { "name": "車站", "x": 75, "y": 77, "bg": "images/bg/station.jpg", "text": "就算私奔，也別想逃離神的視線。" },
+      "p7": { "name": "委託人所在地", "x": 50, "y": 33, "text": "委託人現在在這裡。", "if": "never_show_on_hub" }
     } },
     "mini": {
       "run": { "form": "dog", "bg": "images/bg/bank_day.jpg", "cost": 30, "max": 3, "cgCost": 50, "stat": { "kind": "vars", "id": "close" } },
