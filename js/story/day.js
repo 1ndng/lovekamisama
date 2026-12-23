@@ -377,6 +377,11 @@ RIIIZE_ADD({
     ],
     "school_01": [
       {
+        "effects": {
+          "setDate": "02-03"
+        }
+      },
+      {
         "bg": "images/cg/cg2.jpg",
         "cg": "cg2"
       },
