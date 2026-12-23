@@ -95,6 +95,7 @@ window.SITE_DATA = {
     "skin": "glass",
     "glass": {
       "type": true,
+      "unify": true,
       "bg": "#ffffff",
       "alpha": 0.72,
       "frame": { "image": "images/ui/frame-box.png", "w": 900, "h": 540, "slice": [205, 195, 295, 172], "shape": [103, 80, 97, 80], "scale": 2.367 },
