@@ -146,7 +146,7 @@ window.SITE_DATA = {
       "p3": { "name": "公園", "x": 30, "y": 50, "bg": "images/bg/kiosk_day.jpg", "text": "適合來場溫情且曖昧的巧遇。" },
       "p4": { "name": "商店街", "x": 75, "y": 50, "bg": "images/bg/street_day.jpg", "text": "不會幫將太郎拎包的不是好男人！" },
       "p5": { "name": "河堤", "x": 28, "y": 84, "bg": "images/bg/bank_day.jpg", "text": "約會聖地。" },
-      "p6": { "name": "車站", "x": 75, "y": 77, "bg": "images/bg/station.jpg", "text": "就算私奔，也別想逃離神的視線。" },
+      "p6": { "name": "車站", "x": 75, "y": 80, "bg": "images/bg/station.jpg", "text": "就算私奔，也別想逃離神的視線。" },
       "p7": { "name": "委託人所在地", "x": 50, "y": 33, "text": "委託人現在在這裡。", "if": "never_show_on_hub" }
     } },
     "mini": {

@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="490" viewBox="0 0 320 490">
-<rect width="320" height="490" fill="#f4eff1"/>
-<path d="M-10 384 C 60 364, 120 420, 190 420 S 290 430, 340 426 L340 470 C 280 468, 220 464, 150 460 S 40 424, -10 436 Z" fill="#cfe9f1"/>
-<rect x="18" y="18" width="124" height="114" rx="14" fill="#e3f3ea"/>
-<rect x="180" y="18" width="122" height="114" rx="14" fill="#f6e3ea"/>
-<rect x="22" y="176" width="116" height="122" rx="14" fill="#e3f3ea"/>
-<rect x="180" y="176" width="122" height="122" rx="14" fill="#efe8f6"/>
-<rect x="186" y="344" width="116" height="24" rx="12" fill="#e6e0ea"/>
-<path d="M0 154 H320 M160 0 V490 M0 320 H320" stroke="#fff" stroke-width="14"/>
-<path d="M0 154 H320 M160 0 V490 M0 320 H320" stroke="#e2d8de" stroke-width="1.5" stroke-dasharray="6 6"/>
-<path d="M192 356 H312" stroke="#d6cdd8" stroke-width="2" stroke-dasharray="4 4"/>
-<g fill="#cfe6d5"><circle cx="52" cy="226" r="15"/><circle cx="82" cy="250" r="12"/><circle cx="60" cy="266" r="10"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+<!-- 位置用 %、圓角和樹用固定大小：地圖不論變寬變高都整張顯示、不變形 -->
+<rect width="100%" height="100%" fill="#f4eff1"/>
+<svg x="0" y="74%" width="100%" height="22%" viewBox="0 364 320 108" preserveAspectRatio="none"><path d="M-10 384 C 60 364, 120 420, 190 420 S 290 430, 340 426 L340 470 C 280 468, 220 464, 150 460 S 40 424, -10 436 Z" fill="#cfe9f1"/></svg>
+<rect x="5.6%" y="3.7%" width="38.8%" height="23.3%" rx="14" fill="#e3f3ea"/>
+<rect x="56.25%" y="3.7%" width="38.1%" height="23.3%" rx="14" fill="#f6e3ea"/>
+<rect x="6.9%" y="35.9%" width="36.3%" height="24.9%" rx="14" fill="#e3f3ea"/>
+<rect x="56.25%" y="35.9%" width="38.1%" height="24.9%" rx="14" fill="#efe8f6"/>
+<rect x="58.1%" y="70.2%" width="36.3%" height="24" rx="12" fill="#e6e0ea"/>
+<g stroke="#fff" stroke-width="14"><line x1="0" y1="31.4%" x2="100%" y2="31.4%"/><line x1="0" y1="65.3%" x2="100%" y2="65.3%"/><line x1="50%" y1="0" x2="50%" y2="100%"/></g>
+<g stroke="#e2d8de" stroke-width="1.5" stroke-dasharray="6 6"><line x1="0" y1="31.4%" x2="100%" y2="31.4%"/><line x1="0" y1="65.3%" x2="100%" y2="65.3%"/><line x1="50%" y1="0" x2="50%" y2="100%"/></g>
+<line x1="60%" y1="70.2%" x2="97.5%" y2="70.2%" stroke="#d6cdd8" stroke-width="2" stroke-dasharray="4 4" transform="translate(0 12)"/>
+<g fill="#cfe6d5"><circle cx="16.25%" cy="46.1%" r="15"/><circle cx="25.6%" cy="51%" r="12"/><circle cx="18.75%" cy="54.3%" r="10"/></g>
 </svg>
