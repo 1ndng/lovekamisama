@@ -382,7 +382,7 @@ RIIIZE_ADD({
         }
       },
       {
-        "bg": "images/cg/cg2.jpg",
+        "bg": "images/cg/cg2_card.jpg 152,0,568,1009",
         "cg": "cg2"
       },
       {
@@ -789,7 +789,7 @@ RIIIZE_ADD({
         "text": "此刻你最想做的就是跳進河裡一了百了，雖然很悲傷的，你從一開始就沒活著，所以死不了。"
       },
       {
-        "bg": "images/cg/cg3.jpg",
+        "bg": "images/cg/cg3_card.jpg 147,0,721,1280",
         "cg": "cg3"
       },
       {
