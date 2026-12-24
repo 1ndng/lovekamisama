@@ -170,7 +170,7 @@ window.SITE_DATA = {
       { "id": "dog", "name": "狗", "image": "images/hub/form-dog.png", "open": "dog_open", "lockText": "神力不足", "label": "★ 狗 ★", "say": [ { "text": "汪！出去玩出去玩", "when": "map" }, { "text": "汪汪汪你想當舔狗還是單身狗。" } ],
         "acts": [ { "label": "打開地圖", "sub": "到處閒晃・找人", "do": "map" } ] },
       { "id": "angel", "name": "天使", "image": "images/hub/form-angel.png", "label": "★ 天使 ★", "say": [ { "text": "將太郎好像欲言又止。", "when": "talk" }, { "text": "好像聽到了誰的聲音⋯⋯", "when": "wish" }, { "text": "在下是！卡咪撒嗎！" } ], "short": "對話・祈願",
-        "acts": [ { "label": "與他對話", "sub": "在天界說說話", "do": "scene", "scenes": [ { "id": "talk_01", "if": "op_done" }, { "id": "talk_02", "if": "scene_school_01" } ], "empty": ["將太郎睡著了。", "將太郎出門了。", "將太郎看了你一眼，沒有理你。", "將太郎在認真練舞中。", "將太郎在死命地趕作業。"] },
+        "acts": [ { "label": "與他對話", "sub": "在天界說說話", "do": "scene", "scenes": [ { "id": "talk_01", "if": "op_done" }, { "id": "talk_02", "if": "scene_school_01" }, { "id": "talk_03", "if": { "vars": { "close": ">=3" }, "any": [ { "aff": { "m2": ">=5" }, "pair": { "m1-m2": ">=5" } }, { "aff": { "m3": ">=5" }, "pair": { "m1-m3": ">=5" } }, { "aff": { "m4": ">=5" }, "pair": { "m1-m4": ">=5" } }, { "aff": { "m5": ">=5" }, "pair": { "m1-m5": ">=5" } }, { "aff": { "m6": ">=5" }, "pair": { "m1-m6": ">=5" } } ] } } ], "empty": ["將太郎睡著了。", "將太郎出門了。", "將太郎看了你一眼，沒有理你。", "將太郎在認真練舞中。", "將太郎在死命地趕作業。"] },
                   { "label": "結緣業務", "sub": "傾聽祈願・蒐集祈願", "do": "menu", "side": true, "items": [ { "label": "傾聽祈願", "do": "wish" }, { "label": "蒐集祈願", "do": "catch" } ] } ] }
     ],
     "people": {
@@ -328,7 +328,7 @@ window.SITE_DATA = {
         "memories": []
       }
     },
-    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "物色身邊男人", "hint": "去學校看看吧！", "if": { "flag": "op_done", "notFlag": "scene_school_01" } }, { "id": "t2", "title": "再更了解委託人一點", "hint": "試著提升與委託人的親近值吧！可以多玩玩小遊戲。", "if": "scene_school_01" }, { "id": "t3", "also": true, "title": "助攻時刻！", "hint": "試著提升委託人與你認為的好男人的親密值/好感度吧！可以多玩玩小遊戲，也可以看看哪裡有事情發生。", "if": "scene_school_01" } ],
+    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "物色身邊男人", "hint": "去學校看看吧！", "if": { "flag": "op_done", "notFlag": "scene_school_01" } }, { "id": "t2", "title": "再更了解委託人一點", "hint": "試著提升與委託人的親近值吧！可以多玩玩小遊戲。", "if": "scene_school_01" }, { "id": "t3", "also": true, "title": "助攻時刻！", "hint": "試著提升委託人與你認為的好男人的親密值/好感度吧！可以多玩玩小遊戲，也可以看看哪裡有事情發生。", "if": "scene_school_01" }, { "id": "t4", "also": true, "title": "深夜談話", "hint": "將太郎好像有什麼話想跟你說⋯⋯", "if": { "vars": { "close": ">=3" }, "any": [ { "aff": { "m2": ">=5" }, "pair": { "m1-m2": ">=5" } }, { "aff": { "m3": ">=5" }, "pair": { "m1-m3": ">=5" } }, { "aff": { "m4": ">=5" }, "pair": { "m1-m4": ">=5" } }, { "aff": { "m5": ">=5" }, "pair": { "m1-m5": ">=5" } }, { "aff": { "m6": ">=5" }, "pair": { "m1-m6": ">=5" } } ] }, "done": "scene_talk_03" }, { "id": "t5", "also": true, "title": "校慶活動", "hint": "學校舉辦校慶，趕緊去看看吧！", "if": "scene_talk_03" } ],
     "wishGame": {"right": "你頭上的天使光環散發著耀眼的金色光芒。", "wrong": "你腳下踩著的那片雲搖搖欲墜。", "dunno": "不知道", "ask": "這是誰的祈願？", "actAsk": "要怎麼做？", "noMore": true, "random": true, "buttons": true, "mustAct": true, "next": "繼續聽", "end": "好", "guess": ["m2", "m3", "m4", "m5", "m6"], "goal": 3, "doneFlag": "dog_open", "doneCard": {"title": "★ 神力恢復 ★", "lines": ["你可以化身為狗型態了。"], "ok": "OK"}, "memo": {"title": "祈願筆記"}, "dot": true},
     "wishes": [
       {
