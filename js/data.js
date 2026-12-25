@@ -153,7 +153,7 @@ window.SITE_DATA = {
       "run": { "form": "dog", "bg": "images/bg/bank_day.jpg", "cost": 30, "max": 3, "cgCost": 50, "stat": { "kind": "vars", "id": "close" }, "doneFlag": "run_all" },
       "hide": { "form": "human", "bg": "images/bg/street_eve.jpg", "npc": "images/hub/m1-walk.png", "npcTurn": "images/hub/m1-turn.png", "onePlace": true },
       "catch": { "form": "angel", "bg": "images/bg/heaven.png", "cost": 20, "max": 3, "doneFlag": "catch_all" },
-      "text": { "catchTop": "接住 ★，不要接到 💧，接到就結束", "runSheet": " ", "runBest": " " }
+      "text": { "catchTop": "接住 ★，不要接到 💧，接到就結束", "catchHelp": "左右拖曳移動天使\n接住 ★，不要接到 💧，接到就結束", "runSheet": " ", "runBest": " " }
     },
     "bg": "images/hub/home.jpg",
     "preBg": "images/wallpaper.jpg",
