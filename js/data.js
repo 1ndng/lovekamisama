@@ -132,7 +132,7 @@ window.SITE_DATA = {
     "inSettings": ["save", "title"],
     "settingsHide": ["replay"],
     "endingGrid": true,
-    "actDot": true, "formMapDot": true,
+    "actDot": true, "formMapDot": true, "phoneDot": true,
     "phoneMusic": false,
     "wishNoTitle": true,
     "closeBelow": true,
