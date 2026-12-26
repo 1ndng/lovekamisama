@@ -764,9 +764,9 @@ window.SITE_DATA = {
       { "id": "m1_hello1", "room": "m1", "when": "kakao_m1", "delay": 1500, "text": "哈囉～" },
       { "id": "m1_hello2", "room": "m1", "when": "kakao_m1", "delay": 3500, "text": "今後還請多多指教！有什麼問題都可以找我～", "flag": "kk_m1_hello" },
       { "id": "m1_fest1", "room": "m1", "when": ["kakao_m1", "kk_m1_hello", "scene_talk_03"], "if": { "not": { "flag": "scene_fest" } }, "delay": 1500, "text": "{name}同學～校慶擺攤你排到什麼工作？", "flag": "kk_m1_fest" },
-      { "id": "m1_dog1", "room": "m1", "when": ["kakao_m1", "kk_m1_hello", "dog_open"], "delay": 1500, "text": "{name}～" },
-      { "id": "m1_dog2", "room": "m1", "when": ["kakao_m1", "kk_m1_hello", "dog_open"], "delay": 3500, "text": "最近學校附近有一隻特別可愛的狗☺️" },
-      { "id": "m1_dog3", "room": "m1", "when": ["kakao_m1", "kk_m1_hello", "dog_open"], "delay": 5500, "text": "感覺他很喜歡我 ㅎㅎ", "flag": "kk_m1_dog" }
+      { "id": "m1_dog1", "room": "m1", "when": ["kakao_m1", "kk_m1_hello", "scene_dog_open"], "delay": 1500, "text": "{name}～" },
+      { "id": "m1_dog2", "room": "m1", "when": ["kakao_m1", "kk_m1_hello", "scene_dog_open"], "delay": 3500, "text": "最近學校附近有一隻特別可愛的狗☺️" },
+      { "id": "m1_dog3", "room": "m1", "when": ["kakao_m1", "kk_m1_hello", "scene_dog_open"], "delay": 5500, "text": "感覺他很喜歡我 ㅎㅎ", "flag": "kk_m1_dog" }
     ],
     "incoming": [],
     "dayChats": [],
