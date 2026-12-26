@@ -139,7 +139,22 @@ window.SITE_DATA = {
     "text": { "bday": "", "wishNone": "你什麼都沒聽到。", "map": "打開地圖" },
     "cgGlass": true,
     "talkName": "將太郎",
-    "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
+    "talk": [
+      {"text": "嗯嗯，怎麼了~"},
+      {"text": "卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT"},
+      {"text": "你的光環可以拆卸嗎？"},
+      {"text": "你會不會很無聊呀，要不要教你跳舞？"},
+      {"text": "別看元彬那樣，他可喜歡我了~", "if": {"flag": "scene_school_01", "not": {"flag": "scene_talk_03"}}},
+      {"text": "下次炤熙再未經我同意闖進我房間，你一定要神力欺負他知道嗎！", "if": {"flag": "scene_school_01", "not": {"flag": "scene_talk_03"}}},
+      {"text": "燦榮常常讓人誤以為已經跟他交往了呢。", "if": {"flag": "scene_school_01", "not": {"flag": "scene_talk_03"}}},
+      {"text": "因為恩奭是個溫柔的人，讓人好想惹他生氣看看哦。", "if": {"flag": "scene_school_01", "not": {"flag": "scene_talk_03"}}},
+      {"text": "成燦嗎⋯⋯我沒辦法想像身邊沒有他。", "if": {"flag": "scene_school_01", "not": {"flag": "scene_talk_03"}}},
+      {"text": "明天就是校慶了，好緊張⋯⋯", "if": {"flag": "scene_talk_03", "not": {"flag": "scene_fest"}}},
+      {"text": "你要來看我表演嗎？", "if": {"flag": "scene_talk_03", "not": {"flag": "scene_fest"}}},
+      {"text": "貓耳跟兔耳哪個比較可愛？⋯⋯沒有要戴的意思！", "if": {"flag": "scene_talk_03", "not": {"flag": "scene_fest"}}},
+      {"text": "如果我交到男朋友了，你就會消失嗎？", "if": {"vars": {"close": ">=5"}}},
+      {"text": "如果你不在的話，我會很孤單⋯⋯沒事啦嘿嘿。", "if": {"vars": {"close": ">=5"}}}
+    ],
     "map": { "image": "images/hub/map.svg", "sheetBelow": true, "sheetH": 168, "places": {
       "p1": { "miniScenes": { "run": ["dog_p1"] }, "name": "學校", "x": 25, "y": 17, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true }, { "id": "fest", "toHub": true, "if": { "flag": "scene_talk_03", "any": [ {"aff": {"m2": ">=5"}, "pair": {"m1-m2": ">=6"}}, {"aff": {"m3": ">=5"}, "pair": {"m1-m3": ">=6"}}, {"aff": {"m4": ">=5"}, "pair": {"m1-m4": ">=6"}}, {"aff": {"m5": ">=5"}, "pair": {"m1-m5": ">=6"}}, {"aff": {"m6": ">=5"}, "pair": {"m1-m6": ">=6"}} ] } } ], "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardBack": "map", "cardOnce": true, "bg": "images/bg/courtyard_day.jpg" },
       "p2": { "miniScenes": { "run": ["dog_p2"] }, "name": "神社", "x": 75, "y": 17, "bg": "images/bg/shrine_day.jpg", "text": "人外有人，天外有天。" },
