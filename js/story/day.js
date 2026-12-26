@@ -311,6 +311,7 @@ RIIIZE_ADD({
       }
     ],
     "fest": [
+      {"music": "school"},
       {
         "label": "fest_day"
       },
@@ -941,6 +942,7 @@ RIIIZE_ADD({
       }
     ],
     "school_01": [
+      {"music": "school"},
       {
         "effects": {
           "setDate": "02-03"

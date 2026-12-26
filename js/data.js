@@ -518,7 +518,7 @@ window.SITE_DATA = {
     "hideCollect": true,
     "hidePeopleStats": true,
     "pairBlock": false,
-    "music": { "all": "audio/bgm.mp3", "romantic": "audio/romantic.mp3", "farewell": "audio/farewell.mp3" },
+    "music": { "all": "audio/bgm.mp3", "romantic": "audio/romantic.mp3", "farewell": "audio/farewell.mp3", "school": "audio/school.mp3" },
     "sounds": { "click": "audio/click.wav", "message": "audio/message.mp3", "type": "audio/sfx/type.wav", "choice": "audio/sfx/choice.wav", "card": "audio/sfx/card.wav", "pop": "audio/sfx/pop.wav", "form": "audio/sfx/form.wav", "map": "audio/sfx/map.wav", "wish": "audio/sfx/wish.wav", "right": "audio/sfx/right.wav", "wrong": "audio/sfx/wrong.wav", "power": "audio/sfx/power.wav", "count": "audio/sfx/count.wav", "go": "audio/sfx/go.wav", "star": "audio/sfx/star.wav", "jump": "audio/sfx/jump.wav", "jump2": "audio/sfx/jump2.wav", "duck": "audio/sfx/duck.wav", "hit": "audio/sfx/hit.wav", "best": "audio/sfx/best.wav", "hidein": "audio/sfx/hidein.wav", "soon": "audio/sfx/soon.wav", "turn": "audio/sfx/turn.wav", "caught": "audio/sfx/caught.wav", "win": "audio/sfx/win.wav", "drop": "audio/sfx/drop.wav", "level": "audio/sfx/level.wav", "buy": "audio/sfx/buy.wav", "no": "audio/sfx/no.wav",
       "volume": { "click": 0.5, "message": 0.6, "type": 0.35, "choice": 0.18, "card": 0.18, "pop": 0.16, "form": 0.2, "map": 0.18, "wish": 0.2, "right": 0.23, "wrong": 0.23, "power": 0.23, "count": 0.2, "go": 0.23, "star": 0.2, "jump": 0.18, "jump2": 0.18, "duck": 0.16, "hit": 0.23, "best": 0.23, "hidein": 0.16, "soon": 0.2, "turn": 0.23, "caught": 0.23, "win": 0.23, "drop": 0.23, "level": 0.23, "buy": 0.23, "no": 0.23 } },
     "sleepLabel": "睡覺",
