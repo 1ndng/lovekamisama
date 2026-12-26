@@ -158,7 +158,7 @@ window.SITE_DATA = {
       {"text": "如果你不在的話，我會很孤單⋯⋯沒事啦嘿嘿。", "if": {"vars": {"close": ">=5"}}}
     ],
     "map": { "image": "images/hub/map.svg", "sheetBelow": true, "sheetH": 168, "places": {
-      "p1": { "miniScenes": { "run": ["dog_p1"] }, "name": "學校", "x": 25, "y": 17, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true }, { "id": "fest", "toHub": true, "if": { "flag": "scene_talk_03", "any": [ {"aff": {"m2": ">=5"}, "pair": {"m1-m2": ">=6"}}, {"aff": {"m3": ">=5"}, "pair": {"m1-m3": ">=6"}}, {"aff": {"m4": ">=5"}, "pair": {"m1-m4": ">=6"}}, {"aff": {"m5": ">=5"}, "pair": {"m1-m5": ">=6"}}, {"aff": {"m6": ">=5"}, "pair": {"m1-m6": ">=6"}} ] } } ], "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardBack": "map", "cardOnce": true, "bg": "images/bg/courtyard_day.jpg" },
+      "p1": { "miniScenes": { "run": ["dog_p1"] }, "name": "學校", "x": 25, "y": 17, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done" }, { "id": "fest", "toHub": true, "if": { "flag": "scene_talk_03", "any": [ {"aff": {"m2": ">=5"}, "pair": {"m1-m2": ">=6"}}, {"aff": {"m3": ">=5"}, "pair": {"m1-m3": ">=6"}}, {"aff": {"m4": ">=5"}, "pair": {"m1-m4": ">=6"}}, {"aff": {"m5": ">=5"}, "pair": {"m1-m5": ">=6"}}, {"aff": {"m6": ">=5"}, "pair": {"m1-m6": ">=6"}} ] } } ], "bg": "images/bg/courtyard_day.jpg" },
       "p2": { "miniScenes": { "run": ["dog_p2"] }, "name": "神社", "x": 75, "y": 17, "bg": "images/bg/shrine_day.jpg", "text": "人外有人，天外有天。" },
       "p3": { "miniScenes": { "run": ["dog_p3"] }, "name": "公園", "x": 30, "y": 50, "bg": "images/bg/kiosk_day.jpg", "text": "適合來場溫情且曖昧的巧遇。" },
       "p4": { "miniScenes": { "run": ["dog_p4"] }, "name": "商店街", "x": 75, "y": 50, "bg": "images/bg/street_day.jpg", "text": "不會幫將太郎拎包的不是好男人！" },
@@ -497,19 +497,12 @@ window.SITE_DATA = {
     "awake": false
   },
   "endings": {
-    "end": {
-      "title": "END",
-      "text": "",
-      "scene": "ending",
-      "after": "explore"
-    }
-,
-    "end_m2": { "title": "是玩伴是男伴", "text": "", "cg": "end_m2", "after": "title", "full": true, "titleTop": true },
-    "end_m3": { "title": "小火慢熬出橙子醬", "text": "", "cg": "end_m3", "after": "title", "full": true, "titleTop": true },
-    "end_m4": { "title": "名正言順盯著你", "text": "", "cg": "end_m4", "after": "title", "full": true, "titleTop": true },
-    "end_m5": { "title": "不只是鄰居弟弟", "text": "", "cg": "end_m5", "after": "title", "full": true, "titleTop": true },
-    "end_m6": { "title": "靠著彼此的肩膀，住在彼此的心房", "text": "", "cg": "end_m6", "after": "title", "full": true, "titleTop": true },
-    "end_m1": { "title": "單身獨立新芋頭（我的！）", "text": "", "cg": "end_m1", "after": "title", "full": true, "titleTop": true }
+    "end_m2": { "title": "是玩伴是男伴", "text": "結局1：是玩伴是男伴", "cg": "end_m2", "after": "title", "full": true, "titleTop": true },
+    "end_m3": { "title": "小火慢熬出橙子醬", "text": "結局2：小火慢熬出橙子醬", "cg": "end_m3", "after": "title", "full": true, "titleTop": true },
+    "end_m4": { "title": "名正言順盯著你", "text": "結局3：名正言順盯著你", "cg": "end_m4", "after": "title", "full": true, "titleTop": true },
+    "end_m5": { "title": "不只是鄰居弟弟", "text": "結局4：不只是鄰居弟弟", "cg": "end_m5", "after": "title", "full": true, "titleTop": true },
+    "end_m6": { "title": "靠著彼此的肩膀，住在彼此的心房", "text": "結局5：靠著彼此的肩膀，住在彼此的心房", "cg": "end_m6", "after": "title", "full": true, "titleTop": true },
+    "end_m1": { "title": "單身獨立新芋頭（我的！）", "text": "結局6：單身獨立新芋頭（我的！）", "cg": "end_m1", "after": "title", "full": true, "titleTop": true }
   },
   "endingText": {
     "end": "",

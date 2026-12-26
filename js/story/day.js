@@ -5,11 +5,6 @@ RIIIZE_ADD({
       "date": "01-01",
       "phase": "morning",
       "scene": "d0101_morning"
-    },
-    {
-      "date": "06-30",
-      "phase": "night",
-      "scene": "d0630_night"
     }
   ],
   "scenes": {
@@ -367,14 +362,6 @@ RIIIZE_ADD({
             "effects": {}
           }
         ]
-      }
-    ],
-    "d0630_night": [
-      {
-        "text": "（6/30 晚上：任務的最後一天。播完進入結局。）"
-      },
-      {
-        "ending": "end"
       }
     ],
     "fest": [
@@ -1003,11 +990,6 @@ RIIIZE_ADD({
       },
       {
         "ending": "end_m1"
-      }
-    ],
-    "ending": [
-      {
-        "text": "（結局的劇情。）"
       }
     ],
     "school_01": [
