@@ -141,7 +141,7 @@ window.SITE_DATA = {
     "talkName": "將太郎",
     "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
     "map": { "image": "images/hub/map.svg", "sheetBelow": true, "sheetH": 168, "places": {
-      "p1": { "name": "學校", "x": 25, "y": 17, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true } ], "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardBack": "map", "cardOnce": true, "bg": "images/bg/courtyard_day.jpg" },
+      "p1": { "name": "學校", "x": 25, "y": 17, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true }, { "id": "fest", "if": { "flag": ["scene_talk_03", "fest_open"], "any": [ {"aff": {"m2": ">=6"}, "pair": {"m1-m2": ">=6"}}, {"aff": {"m3": ">=6"}, "pair": {"m1-m3": ">=6"}}, {"aff": {"m4": ">=6"}, "pair": {"m1-m4": ">=6"}}, {"aff": {"m5": ">=6"}, "pair": {"m1-m5": ">=6"}}, {"aff": {"m6": ">=6"}, "pair": {"m1-m6": ">=6"}} ] } } ], "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardBack": "map", "cardOnce": true, "bg": "images/bg/courtyard_day.jpg" },
       "p2": { "name": "神社", "x": 75, "y": 17, "bg": "images/bg/shrine_day.jpg", "text": "人外有人，天外有天。" },
       "p3": { "name": "公園", "x": 30, "y": 50, "bg": "images/bg/kiosk_day.jpg", "text": "適合來場溫情且曖昧的巧遇。" },
       "p4": { "name": "商店街", "x": 75, "y": 50, "bg": "images/bg/street_day.jpg", "text": "不會幫將太郎拎包的不是好男人！" },
@@ -442,97 +442,6 @@ window.SITE_DATA = {
             "text": "什麼都不做。"
           }
         ]
-      },
-      {
-        "id": "w6",
-        "cast": "m2",
-        "text": "希望他打遊戲的時候不要那麼可愛，我會輸。",
-        "if": "wish_off",
-        "hint": "",
-        "acts": [
-          {
-            "text": "讓將太郎今晚手氣超好。",
-            "stat": "aff", "n": 1,
-            "result": "將太郎連贏五場，在群組裡瘋狂炫耀。宋恩奭只回了一句：「嗯，你最厲害。」"
-          },
-          {
-            "text": "什麼都不做。",
-            "result": "宋恩奭又輸了。這次好像也是故意的。"
-          }
-        ]
-      },
-      {
-        "id": "w7",
-        "cast": "m3",
-        "text": "希望他不要再一個人走那條暗暗的小路回家。",
-        "if": "wish_off",
-        "hint": "",
-        "acts": [
-          {
-            "text": "讓那條路的路燈「剛好」壞掉。",
-            "stat": "pair", "n": 2,
-            "result": "繞路的將太郎，在路口遇到了「剛好」也在那裡的鄭成燦。"
-          },
-          {
-            "text": "什麼都不做。",
-            "result": "將太郎今天也走了那條小路。身後不遠處，一直有一道很高的影子。"
-          }
-        ]
-      },
-      {
-        "id": "w8",
-        "cast": "m4",
-        "text": "希望那首歌的雙人部分，可以跟他一起跳。",
-        "if": "wish_off",
-        "hint": "",
-        "acts": [
-          {
-            "text": "讓分組抽籤如願。",
-            "stat": "pair", "n": 2,
-            "result": "名單一公布，朴元彬什麼都沒說，只是默默把將太郎的鞋帶重新綁好。"
-          },
-          {
-            "text": "什麼都不做。",
-            "result": "將太郎被分到了別組。朴元彬練習時，一直看著鏡子的某個角落。"
-          }
-        ]
-      },
-      {
-        "id": "w9",
-        "cast": "m5",
-        "text": "希望他不要再偷吃我的布丁⋯⋯算了，吃吧。",
-        "if": "wish_off",
-        "hint": "",
-        "acts": [
-          {
-            "text": "在冰箱裡多變出一個布丁。",
-            "stat": "aff", "n": 1,
-            "result": "兩個人一人一個。李炤熙難得沒有罵人。"
-          },
-          {
-            "text": "什麼都不做。",
-            "stat": "pair", "n": 1,
-            "result": "將太郎果然又吃掉了。李炤熙一邊罵，一邊又去買了一個——買給將太郎的。"
-          }
-        ]
-      },
-      {
-        "id": "w10",
-        "cast": "m6",
-        "text": "希望下雨，這樣就可以跟他撐同一把傘。",
-        "if": "wish_off",
-        "hint": "",
-        "acts": [
-          {
-            "text": "讓今天下雨。",
-            "stat": "pair", "n": 2,
-            "result": "傍晚突然下起大雨。李燦榮撐開傘，自然地把將太郎拉了進來，肩膀淋濕了一半也沒說。"
-          },
-          {
-            "text": "什麼都不做。",
-            "result": "今天是大晴天。李燦榮看著天空，嘆了一口長長的氣。"
-          }
-        ]
       }
     ]
   },
@@ -575,6 +484,13 @@ window.SITE_DATA = {
       "scene": "ending",
       "after": "explore"
     }
+,
+    "end_m2": { "title": "是玩伴是男伴", "text": "", "cg": "end_m2", "after": "title" },
+    "end_m3": { "title": "小火慢熬出橙子醬", "text": "", "cg": "end_m3", "after": "title" },
+    "end_m4": { "title": "名正言順盯著你", "text": "", "cg": "end_m4", "after": "title" },
+    "end_m5": { "title": "不只是鄰居弟弟", "text": "", "cg": "end_m5", "after": "title" },
+    "end_m6": { "title": "靠著彼此的肩膀，住在彼此的心房", "text": "", "cg": "end_m6", "after": "title" },
+    "end_m1": { "title": "單身獨立新芋頭（我的！）", "text": "", "cg": "end_m1", "after": "title" }
   },
   "endingText": {
     "end": ""

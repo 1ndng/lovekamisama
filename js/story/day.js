@@ -370,6 +370,341 @@ RIIIZE_ADD({
         "ending": "end"
       }
     ],
+    "fest": [
+      {
+        "label": "fest_day"
+      },
+      {
+        "label": "afterparty"
+      },
+      {
+        "if": {
+          "not": {
+            "aff": {
+              "m2": ">=6"
+            },
+            "pair": {
+              "m1-m2": ">=6"
+            }
+          }
+        },
+        "goto": "after_m2"
+      },
+      {
+        "if": {
+          "flag": "fest_yes"
+        },
+        "goto": "taken_m2"
+      },
+      {
+        "label": "confess_m2"
+      },
+      {
+        "choices": [
+          {
+            "text": "答應他。",
+            "flag": [
+              "yes_m2",
+              "fest_yes"
+            ],
+            "goto": "yes_m2"
+          },
+          {
+            "text": "拒絕他。",
+            "goto": "no_m2"
+          }
+        ]
+      },
+      {
+        "label": "yes_m2"
+      },
+      {
+        "goto": "after_m2"
+      },
+      {
+        "label": "no_m2"
+      },
+      {
+        "goto": "after_m2"
+      },
+      {
+        "label": "taken_m2"
+      },
+      {
+        "label": "after_m2"
+      },
+      {
+        "if": {
+          "not": {
+            "aff": {
+              "m3": ">=6"
+            },
+            "pair": {
+              "m1-m3": ">=6"
+            }
+          }
+        },
+        "goto": "after_m3"
+      },
+      {
+        "if": {
+          "flag": "fest_yes"
+        },
+        "goto": "taken_m3"
+      },
+      {
+        "label": "confess_m3"
+      },
+      {
+        "choices": [
+          {
+            "text": "答應他。",
+            "flag": [
+              "yes_m3",
+              "fest_yes"
+            ],
+            "goto": "yes_m3"
+          },
+          {
+            "text": "拒絕他。",
+            "goto": "no_m3"
+          }
+        ]
+      },
+      {
+        "label": "yes_m3"
+      },
+      {
+        "goto": "after_m3"
+      },
+      {
+        "label": "no_m3"
+      },
+      {
+        "goto": "after_m3"
+      },
+      {
+        "label": "taken_m3"
+      },
+      {
+        "label": "after_m3"
+      },
+      {
+        "if": {
+          "not": {
+            "aff": {
+              "m4": ">=6"
+            },
+            "pair": {
+              "m1-m4": ">=6"
+            }
+          }
+        },
+        "goto": "after_m4"
+      },
+      {
+        "if": {
+          "flag": "fest_yes"
+        },
+        "goto": "taken_m4"
+      },
+      {
+        "label": "confess_m4"
+      },
+      {
+        "choices": [
+          {
+            "text": "答應他。",
+            "flag": [
+              "yes_m4",
+              "fest_yes"
+            ],
+            "goto": "yes_m4"
+          },
+          {
+            "text": "拒絕他。",
+            "goto": "no_m4"
+          }
+        ]
+      },
+      {
+        "label": "yes_m4"
+      },
+      {
+        "goto": "after_m4"
+      },
+      {
+        "label": "no_m4"
+      },
+      {
+        "goto": "after_m4"
+      },
+      {
+        "label": "taken_m4"
+      },
+      {
+        "label": "after_m4"
+      },
+      {
+        "if": {
+          "not": {
+            "aff": {
+              "m5": ">=6"
+            },
+            "pair": {
+              "m1-m5": ">=6"
+            }
+          }
+        },
+        "goto": "after_m5"
+      },
+      {
+        "if": {
+          "flag": "fest_yes"
+        },
+        "goto": "taken_m5"
+      },
+      {
+        "label": "confess_m5"
+      },
+      {
+        "choices": [
+          {
+            "text": "答應他。",
+            "flag": [
+              "yes_m5",
+              "fest_yes"
+            ],
+            "goto": "yes_m5"
+          },
+          {
+            "text": "拒絕他。",
+            "goto": "no_m5"
+          }
+        ]
+      },
+      {
+        "label": "yes_m5"
+      },
+      {
+        "goto": "after_m5"
+      },
+      {
+        "label": "no_m5"
+      },
+      {
+        "goto": "after_m5"
+      },
+      {
+        "label": "taken_m5"
+      },
+      {
+        "label": "after_m5"
+      },
+      {
+        "if": {
+          "not": {
+            "aff": {
+              "m6": ">=6"
+            },
+            "pair": {
+              "m1-m6": ">=6"
+            }
+          }
+        },
+        "goto": "after_m6"
+      },
+      {
+        "if": {
+          "flag": "fest_yes"
+        },
+        "goto": "taken_m6"
+      },
+      {
+        "label": "confess_m6"
+      },
+      {
+        "choices": [
+          {
+            "text": "答應他。",
+            "flag": [
+              "yes_m6",
+              "fest_yes"
+            ],
+            "goto": "yes_m6"
+          },
+          {
+            "text": "拒絕他。",
+            "goto": "no_m6"
+          }
+        ]
+      },
+      {
+        "label": "yes_m6"
+      },
+      {
+        "goto": "after_m6"
+      },
+      {
+        "label": "no_m6"
+      },
+      {
+        "goto": "after_m6"
+      },
+      {
+        "label": "taken_m6"
+      },
+      {
+        "label": "after_m6"
+      },
+      {
+        "if": {
+          "vars": {
+            "close": "<6"
+          }
+        },
+        "goto": "to_end"
+      },
+      {
+        "label": "bond"
+      },
+      {
+        "label": "to_end"
+      },
+      {
+        "if": {
+          "flag": "yes_m2"
+        },
+        "ending": "end_m2"
+      },
+      {
+        "if": {
+          "flag": "yes_m3"
+        },
+        "ending": "end_m3"
+      },
+      {
+        "if": {
+          "flag": "yes_m4"
+        },
+        "ending": "end_m4"
+      },
+      {
+        "if": {
+          "flag": "yes_m5"
+        },
+        "ending": "end_m5"
+      },
+      {
+        "if": {
+          "flag": "yes_m6"
+        },
+        "ending": "end_m6"
+      },
+      {
+        "ending": "end_m1"
+      }
+    ],
     "ending": [
       {
         "text": "（結局的劇情。）"
