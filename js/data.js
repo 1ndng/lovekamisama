@@ -485,15 +485,16 @@ window.SITE_DATA = {
       "after": "explore"
     }
 ,
-    "end_m2": { "title": "是玩伴是男伴", "text": "", "cg": "end_m2", "after": "title" },
-    "end_m3": { "title": "小火慢熬出橙子醬", "text": "", "cg": "end_m3", "after": "title" },
-    "end_m4": { "title": "名正言順盯著你", "text": "", "cg": "end_m4", "after": "title" },
-    "end_m5": { "title": "不只是鄰居弟弟", "text": "", "cg": "end_m5", "after": "title" },
-    "end_m6": { "title": "靠著彼此的肩膀，住在彼此的心房", "text": "", "cg": "end_m6", "after": "title" },
-    "end_m1": { "title": "單身獨立新芋頭（我的！）", "text": "", "cg": "end_m1", "after": "title" }
+    "end_m2": { "title": "是玩伴是男伴", "text": "", "cg": "end_m2", "after": "title", "full": true },
+    "end_m3": { "title": "小火慢熬出橙子醬", "text": "", "cg": "end_m3", "after": "title", "full": true },
+    "end_m4": { "title": "名正言順盯著你", "text": "", "cg": "end_m4", "after": "title", "full": true },
+    "end_m5": { "title": "不只是鄰居弟弟", "text": "", "cg": "end_m5", "after": "title", "full": true },
+    "end_m6": { "title": "靠著彼此的肩膀，住在彼此的心房", "text": "", "cg": "end_m6", "after": "title", "full": true },
+    "end_m1": { "title": "單身獨立新芋頭（我的！）", "text": "", "cg": "end_m1", "after": "title", "full": true }
   },
   "endingText": {
-    "end": ""
+    "end": "",
+    "tap": "點一下畫面回到標題頁"
   },
   "game": {
     "version": "0.1.0",
