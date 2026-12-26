@@ -151,7 +151,7 @@ window.SITE_DATA = {
       {"text": "燦榮常常讓人誤以為已經跟他交往了呢。", "if": {"flag": "scene_school_01", "not": {"flag": "scene_talk_03"}}},
       {"text": "因為恩奭是個溫柔的人，讓人好想惹他生氣看看哦。", "if": {"flag": "scene_school_01", "not": {"flag": "scene_talk_03"}}},
       {"text": "成燦嗎⋯⋯我沒辦法想像身邊沒有他。", "if": {"flag": "scene_school_01", "not": {"flag": "scene_talk_03"}}},
-      {"text": "明天就是校慶了，好緊張⋯⋯", "if": {"flag": "scene_talk_03", "not": {"flag": "scene_fest"}}},
+      {"text": "校慶快到了，好緊張⋯⋯", "if": {"flag": "scene_talk_03", "not": {"flag": "scene_fest"}}},
       {"text": "你要來看我表演嗎？", "if": {"flag": "scene_talk_03", "not": {"flag": "scene_fest"}}},
       {"text": "貓耳跟兔耳哪個比較可愛？⋯⋯沒有要戴的意思！", "if": {"flag": "scene_talk_03", "not": {"flag": "scene_fest"}}},
       {"text": "如果我交到男朋友了，你就會消失嗎？", "if": {"vars": {"close": ">=5"}}},
@@ -349,7 +349,7 @@ window.SITE_DATA = {
         "memories": ["dog_p4"]
       }
     },
-    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "物色身邊男人", "hint": "去學校看看吧！", "if": { "flag": "op_done", "notFlag": "scene_school_01" } }, { "id": "t2", "title": "再更了解委託人一點", "hint": "試著提升與委託人的親近值吧！可以多玩玩小遊戲。", "if": "scene_school_01", "done": "run_all" }, { "id": "t3", "also": true, "title": "助攻時刻！", "hint": "試著提升委託人與你認為的好男人的親密值/好感度吧！可以多玩玩小遊戲，也可以看看哪裡有事情發生。", "if": "scene_school_01", "done": ["catch_all", "story_all"] }, { "id": "t4", "also": true, "title": "深夜談話", "hint": "將太郎好像有什麼話想跟你說⋯⋯", "if": { "vars": { "close": ">=4" }, "any": [ { "aff": { "m2": ">=4" }, "pair": { "m1-m2": ">=4" } }, { "aff": { "m3": ">=4" }, "pair": { "m1-m3": ">=4" } }, { "aff": { "m4": ">=4" }, "pair": { "m1-m4": ">=4" } }, { "aff": { "m5": ">=4" }, "pair": { "m1-m5": ">=4" } }, { "aff": { "m6": ">=4" }, "pair": { "m1-m6": ">=4" } } ] }, "done": "scene_talk_03" }, { "id": "t5a", "also": true, "title": "校慶活動", "hint": "校慶快到了！不過現在去的話，沒有人會告白⋯⋯", "if": { "flag": "scene_talk_03", "not": { "any": [ { "aff": { "m2": ">=5" }, "pair": { "m1-m2": ">=6" } }, { "aff": { "m3": ">=5" }, "pair": { "m1-m3": ">=6" } }, { "aff": { "m4": ">=5" }, "pair": { "m1-m4": ">=6" } }, { "aff": { "m5": ">=5" }, "pair": { "m1-m5": ">=6" } }, { "aff": { "m6": ">=5" }, "pair": { "m1-m6": ">=6" } } ] } } }, { "id": "t5", "also": true, "title": "校慶活動", "hint": "學校舉辦校慶，趕緊去看看吧！去了之後故事會往結局走，還沒達標的人不會告白。", "if": { "flag": "scene_talk_03", "any": [ { "aff": { "m2": ">=5" }, "pair": { "m1-m2": ">=6" } }, { "aff": { "m3": ">=5" }, "pair": { "m1-m3": ">=6" } }, { "aff": { "m4": ">=5" }, "pair": { "m1-m4": ">=6" } }, { "aff": { "m5": ">=5" }, "pair": { "m1-m5": ">=6" } }, { "aff": { "m6": ">=5" }, "pair": { "m1-m6": ">=6" } } ] } } ],
+    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "物色身邊男人", "hint": "去學校看看吧！", "if": { "flag": "op_done", "notFlag": "scene_school_01" } }, { "id": "t2", "title": "再更了解委託人一點", "hint": "試著提升與委託人的親近值吧！可以多玩玩小遊戲。", "if": "scene_school_01", "done": "run_all" }, { "id": "t3", "also": true, "title": "助攻時刻！", "hint": "試著提升委託人與你認為的好男人的親密值/好感度吧！可以多玩玩小遊戲，也可以看看哪裡有事情發生。", "if": "scene_school_01", "done": ["scene_dog_p1", "scene_dog_p2", "scene_dog_p3", "scene_dog_p4", "scene_dog_p5", "scene_dog_p6"] }, { "id": "t4", "also": true, "title": "深夜談話", "hint": "將太郎好像有什麼話想跟你說⋯⋯", "if": { "vars": { "close": ">=4" }, "any": [ { "aff": { "m2": ">=4" }, "pair": { "m1-m2": ">=4" } }, { "aff": { "m3": ">=4" }, "pair": { "m1-m3": ">=4" } }, { "aff": { "m4": ">=4" }, "pair": { "m1-m4": ">=4" } }, { "aff": { "m5": ">=4" }, "pair": { "m1-m5": ">=4" } }, { "aff": { "m6": ">=4" }, "pair": { "m1-m6": ">=4" } } ] }, "done": "scene_talk_03" }, { "id": "t5a", "also": true, "title": "校慶活動", "hint": "校慶快到了！在此之前多和心動男嘉賓們培養感情吧。", "if": { "flag": "scene_talk_03", "not": { "any": [ { "aff": { "m2": ">=5" }, "pair": { "m1-m2": ">=6" } }, { "aff": { "m3": ">=5" }, "pair": { "m1-m3": ">=6" } }, { "aff": { "m4": ">=5" }, "pair": { "m1-m4": ">=6" } }, { "aff": { "m5": ">=5" }, "pair": { "m1-m5": ">=6" } }, { "aff": { "m6": ">=5" }, "pair": { "m1-m6": ">=6" } } ] } } }, { "id": "t5", "also": true, "title": "校慶活動", "hint": "學校舉辦校慶，趕緊去看看吧！去了之後故事會往結局走，還沒達標的人不會告白。", "if": { "flag": "scene_talk_03", "any": [ { "aff": { "m2": ">=5" }, "pair": { "m1-m2": ">=6" } }, { "aff": { "m3": ">=5" }, "pair": { "m1-m3": ">=6" } }, { "aff": { "m4": ">=5" }, "pair": { "m1-m4": ">=6" } }, { "aff": { "m5": ">=5" }, "pair": { "m1-m5": ">=6" } }, { "aff": { "m6": ">=5" }, "pair": { "m1-m6": ">=6" } } ] } } ],
     "wishGame": {"right": "你頭上的天使光環散發著耀眼的金色光芒。", "wrong": "你腳下踩著的那片雲搖搖欲墜。", "dunno": "不知道", "ask": "這是誰的祈願？", "actAsk": "要怎麼做？", "noMore": true, "random": true, "buttons": true, "mustAct": true, "next": "繼續聽", "end": "好", "guess": ["m2", "m3", "m4", "m5", "m6"], "goal": 5, "goalBy": "answered", "doneFlag": "dog_open", "doneCard": {"title": "★ 神力恢復 ★", "lines": ["你可以化身為狗型態了。"], "ok": "OK"}, "doneScene": "dog_open", "memo": {"title": "祈願筆記"}, "dot": true},
     "wishes": [
       {
@@ -450,7 +450,7 @@ window.SITE_DATA = {
           {
             "text": "用神力讓他如願。",
             "stat": "pair", "n": 1,
-            "result": "將太郎不小心靠在他肩上睡著了。他小心翼翼地在不驚醒將太郎的情況下做自己的事，姿勢彆扭的很。"
+            "result": "將太郎不小心靠在他肩上睡著了。他小心翼翼地在不驚醒將太郎的情況下做自己的事，姿勢彆扭得很。"
           },
           {
             "text": "讓將太郎向他傾訴。",
@@ -497,12 +497,12 @@ window.SITE_DATA = {
     "awake": false
   },
   "endings": {
-    "end_m2": { "title": "是玩伴是男伴", "text": "結局1：是玩伴是男伴", "cg": "end_m2", "after": "title", "full": true, "titleTop": true },
-    "end_m3": { "title": "小火慢熬出橙子醬", "text": "結局2：小火慢熬出橙子醬", "cg": "end_m3", "after": "title", "full": true, "titleTop": true },
-    "end_m4": { "title": "名正言順盯著你", "text": "結局3：名正言順盯著你", "cg": "end_m4", "after": "title", "full": true, "titleTop": true },
-    "end_m5": { "title": "不只是鄰居弟弟", "text": "結局4：不只是鄰居弟弟", "cg": "end_m5", "after": "title", "full": true, "titleTop": true },
-    "end_m6": { "title": "靠著彼此肩膀住在彼此心房", "text": "結局5：靠著彼此肩膀住在彼此心房", "cg": "end_m6", "after": "title", "full": true, "titleTop": true },
-    "end_m1": { "title": "單身獨立新芋頭（我的！）", "text": "結局6：單身獨立新芋頭（我的！）", "cg": "end_m1", "after": "title", "full": true, "titleTop": true }
+    "end_m2": { "title": "是玩伴是男伴", "text": "結局1：是玩伴是男伴", "cg": "end_m2", "after": "title", "full": true, "titleTop": true, "music": "farewell" },
+    "end_m3": { "title": "小火慢熬出橙子醬", "text": "結局2：小火慢熬出橙子醬", "cg": "end_m3", "after": "title", "full": true, "titleTop": true, "music": "farewell" },
+    "end_m4": { "title": "名正言順盯著你", "text": "結局3：名正言順盯著你", "cg": "end_m4", "after": "title", "full": true, "titleTop": true, "music": "farewell" },
+    "end_m5": { "title": "不只是鄰居弟弟", "text": "結局4：不只是鄰居弟弟", "cg": "end_m5", "after": "title", "full": true, "titleTop": true, "music": "farewell" },
+    "end_m6": { "title": "靠著彼此肩膀住在彼此心房", "text": "結局5：靠著彼此肩膀住在彼此心房", "cg": "end_m6", "after": "title", "full": true, "titleTop": true, "music": "farewell" },
+    "end_m1": { "title": "單身獨立新芋頭（我的！）", "text": "結局6：單身獨立新芋頭（我的！）", "cg": "end_m1", "after": "title", "full": true, "titleTop": true, "music": "farewell" }
   },
   "endingText": {
     "end": "",
@@ -518,7 +518,7 @@ window.SITE_DATA = {
     "hideCollect": true,
     "hidePeopleStats": true,
     "pairBlock": false,
-    "music": { "all": "audio/bgm.mp3" },
+    "music": { "all": "audio/bgm.mp3", "romantic": "audio/romantic.mp3", "farewell": "audio/farewell.mp3" },
     "sounds": { "click": "audio/click.wav", "message": "audio/message.mp3", "type": "audio/sfx/type.wav", "choice": "audio/sfx/choice.wav", "card": "audio/sfx/card.wav", "pop": "audio/sfx/pop.wav", "form": "audio/sfx/form.wav", "map": "audio/sfx/map.wav", "wish": "audio/sfx/wish.wav", "right": "audio/sfx/right.wav", "wrong": "audio/sfx/wrong.wav", "power": "audio/sfx/power.wav", "count": "audio/sfx/count.wav", "go": "audio/sfx/go.wav", "star": "audio/sfx/star.wav", "jump": "audio/sfx/jump.wav", "jump2": "audio/sfx/jump2.wav", "duck": "audio/sfx/duck.wav", "hit": "audio/sfx/hit.wav", "best": "audio/sfx/best.wav", "hidein": "audio/sfx/hidein.wav", "soon": "audio/sfx/soon.wav", "turn": "audio/sfx/turn.wav", "caught": "audio/sfx/caught.wav", "win": "audio/sfx/win.wav", "drop": "audio/sfx/drop.wav", "level": "audio/sfx/level.wav", "buy": "audio/sfx/buy.wav", "no": "audio/sfx/no.wav",
       "volume": { "click": 0.5, "message": 0.6, "type": 0.35, "choice": 0.18, "card": 0.18, "pop": 0.16, "form": 0.2, "map": 0.18, "wish": 0.2, "right": 0.23, "wrong": 0.23, "power": 0.23, "count": 0.2, "go": 0.23, "star": 0.2, "jump": 0.18, "jump2": 0.18, "duck": 0.16, "hit": 0.23, "best": 0.23, "hidein": 0.16, "soon": 0.2, "turn": 0.23, "caught": 0.23, "win": 0.23, "drop": 0.23, "level": 0.23, "buy": 0.23, "no": 0.23 } },
     "sleepLabel": "睡覺",
@@ -724,10 +724,6 @@ window.SITE_DATA = {
     "story": []
   },
   "photos": {
-    "hiddenPasscode": "0904",
-    "hiddenAlwaysWrong": false,
-    "wrongHint": "？？？？？生日",
-    "wrongHintAfter": 5,
     "photos": [],
     "albums": []
   },
@@ -748,7 +744,7 @@ window.SITE_DATA = {
     "dateOnly": true,
     "notes": [
       {"id": "memo2", "if": "scene_school_01", "date": "2045年2月3日", "time": "下午 10:30", "text": "0203｜五位心動男嘉賓\n宋恩奭：高三，同班同學。優勢是臉是將太郎的菜，敗筆是不太會直球表達喜歡。\n鄭成燦：高三，同班同學。優勢是擅長讓將太郎順從，敗筆是讓人摸不著頭緒。\n朴元彬：高二，熱舞社學弟。優勢是有共同興趣，且喜歡將太郎的很明顯，敗筆是這份喜歡有點太沉重黏著了。\n李炤熙：高一，鄰居弟弟。優勢是情同手足，敗筆是情同手足。\n李燦榮：高一，以李炤熙為媒介認識了將太郎。優勢是高富帥個性又好，敗筆是不夠勇敢。\n紀錄：委託人單身的核心原因就是他自己，身邊全都是虎視眈眈覬覦他的人，大概只有他自己沒發現吧。工作方向從物色男人轉為助攻隨便一位。\n備註：下次記得切型態⋯⋯⋯⋯"},
-      {"id": "memo1b", "if": "op_done", "date": "2045年1月1日", "time": "上午 2:00", "text": "0101｜初見委託人\n記錄：委託人外在條件滿分且給我的初印象極好，尚未找到多年單身的核心原因。\n備註：我主觀猜測原因是他身邊的人都眼瞎了都心盲了。"},
+      {"id": "memo1b", "if": "op_done", "date": "2045年1月1日", "time": "上午 2:00", "text": "0101｜初見委託人\n紀錄：委託人外在條件滿分且給我的初印象極好，尚未找到多年單身的核心原因。\n備註：我主觀猜測原因是他身邊的人都眼瞎了都心盲了。"},
       {"id": "memo1a", "if": "op_done", "date": "2045年1月1日", "time": "上午 1:00", "text": "★ 委託 ★\n委託人：將太郎\n委託時限：六個月\n委託方式：跨年夜吞了12顆大葡萄。\n委託事項：協助委託人在高三畢業前脫單。\n委託難度：？？？", "image": "images/story/client.jpg"}
     ]
   },
@@ -875,11 +871,6 @@ window.SITE_DATA = {
     {
       "id": "close",
       "name": "將太郎對小天使的親近值",
-      "start": 0
-    },
-    {
-      "id": "shinkaku",
-      "name": "神格",
       "start": 0
     }
   ]
