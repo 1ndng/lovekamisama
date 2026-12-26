@@ -181,8 +181,7 @@ window.SITE_DATA = {
       { "title": "★ 說明 ★", "lines": [
         "這裡是主畫面，你可以在這裡執行你的委託。",
         "「任務」可以讓你確認目前的進度。"
-      ] },
-      { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"], "ok": "回到標題頁", "toTitle": true, "again": true, "if": { "flag": "fest_wip" } }
+      ] }
     ],
     "forms": [
       { "id": "human", "name": "人類", "image": "images/hub/form-human.png", "label": "★ 人類 ★", "say": [ { "text": "視間人類的時刻到了。", "when": "phone" }, { "text": "是時候行動了⋯⋯", "when": "map" }, { "text": "人類⋯⋯很有趣⋯⋯" } ],
