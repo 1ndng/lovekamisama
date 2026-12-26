@@ -167,7 +167,7 @@ window.SITE_DATA = {
       "p7": { "name": "委託人所在地", "x": 50, "y": 33, "text": "委託人現在在這裡。", "if": "never_show_on_hub" }
     } },
     "mini": {
-      "run": { "form": "dog", "bg": "images/bg/bank_day.jpg", "cost": 30, "max": 3, "cgCost": 50, "stat": { "kind": "vars", "id": "close" }, "doneFlag": "run_all", "sceneSlots": 3, "cgs": ["photo1", "photo2", "photo3", "photo4", "photo5", "photo6", "photo8", "photo9", "photo10", "photo11", "photo12", "photo13", "photo14", "photo15", "photo16", "photo17", "photo18", "photo19", "photo20", "photo21"] },
+      "run": { "form": "dog", "bg": "images/bg/bank_day.jpg", "cost": 30, "max": 3, "cgCost": 10, "storyCard": true, "stat": { "kind": "vars", "id": "close" }, "doneFlag": "run_all", "sceneSlots": 3, "cgs": ["photo1", "photo2", "photo3", "photo4", "photo5", "photo6", "photo8", "photo9", "photo10", "photo11", "photo12", "photo13", "photo14", "photo15", "photo16", "photo17", "photo18", "photo19", "photo20", "photo21"] },
       "hide": { "form": "human", "bg": "images/bg/street_eve.jpg", "npc": "images/hub/m1-walk.png", "npcTurn": "images/hub/m1-turn.png", "onePlace": true, "cgs": ["follow1", "follow2", "follow3"] },
       "catch": { "form": "angel", "bg": "images/bg/heaven.png", "cost": 20, "max": 3, "doneFlag": "catch_all" },
       "helpMarks": true,
