@@ -157,7 +157,7 @@ window.SITE_DATA = {
       {"text": "如果我交到男朋友了，你就會消失嗎？", "if": {"vars": {"close": ">=5"}}},
       {"text": "如果你不在的話，我會很孤單⋯⋯沒事啦嘿嘿。", "if": {"vars": {"close": ">=5"}}}
     ],
-    "map": { "image": "images/hub/map.svg", "sheetBelow": true, "sheetH": 168, "places": {
+    "map": { "image": "images/hub/map.svg", "sheetBelow": true, "sheetH": 168, "shopBtn": "兌換小舖", "places": {
       "p1": { "miniScenes": { "run": [{ "id": "dog_p1", "memo": "李炤熙和將太郎從校門口走出來後，我邊汪汪叫邊跑去蹭將太郎的小腿。將太郎蹲下把我抱在懷裡，輕柔地撫摸我；李炤熙在旁邊邊喊著好可愛，邊小心翼翼地摸（戳）我。" }] }, "name": "學校", "x": 25, "y": 17, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done" }, { "id": "fest", "toHub": true, "if": { "flag": "scene_talk_03", "any": [ {"aff": {"m2": ">=5"}, "pair": {"m1-m2": ">=6"}}, {"aff": {"m3": ">=5"}, "pair": {"m1-m3": ">=6"}}, {"aff": {"m4": ">=5"}, "pair": {"m1-m4": ">=6"}}, {"aff": {"m5": ">=5"}, "pair": {"m1-m5": ">=6"}}, {"aff": {"m6": ">=5"}, "pair": {"m1-m6": ">=6"}} ] } } ], "bg": "images/bg/courtyard_day.jpg" },
       "p2": { "miniScenes": { "run": [{ "id": "dog_p2", "memo": "在神社吸收神力時，居然看到將太郎獨自一人在祈禱著，嘴裡喃喃自語：「⋯⋯希望卡咪撒嗎和我身邊的人都能幸福。」" }] }, "name": "神社", "x": 75, "y": 17, "bg": "images/bg/shrine_day.jpg", "text": "人外有人，天外有天。" },
       "p3": { "miniScenes": { "run": [{ "id": "dog_p3", "memo": "在公園看到朴元彬和將太郎。我朝著朴元彬汪汪叫，他以喵喵叫回擊，但身體不爭氣地往將太郎身上貼去。將太郎牽著朴元彬離開了。（為了這兩位，我也是犧牲自己當反派狗了⋯⋯）" }] }, "name": "公園", "x": 30, "y": 50, "bg": "images/bg/kiosk_day.jpg", "text": "適合來場溫情且曖昧的巧遇。" },
@@ -168,7 +168,7 @@ window.SITE_DATA = {
     } },
     "mini": {
       "run": { "form": "dog", "bg": "images/bg/bank_day.jpg", "cost": 15, "max": 3, "cgCost": 5, "storyCard": true, "memo": { "title": "狗狗日記", "place": "地點：", "text": "紀錄：" }, "stat": { "kind": "vars", "id": "close" }, "doneFlag": "run_all", "sceneSlots": 3, "cgs": ["photo1", "photo2", "photo3", "photo4", "photo5", "photo6", "photo8", "photo9", "photo10", "photo11", "photo12", "photo13", "photo14", "photo15", "photo16", "photo17", "photo18", "photo19", "photo20", "photo21"] },
-      "hide": { "form": "human", "bg": "images/bg/street_eve.jpg", "npc": "images/hub/m1-walk.png", "npcTurn": "images/hub/m1-turn.png", "onePlace": true, "cgs": ["follow1", "follow2", "follow3"] },
+      "hide": { "form": "human", "bg": "images/bg/street_eve.jpg", "npc": "images/hub/m1-walk.png", "npcTurn": "images/hub/m1-turn.png", "onePlace": true, "cgNoWin": true, "cgs": ["follow1", "follow2", "follow3"] },
       "catch": { "form": "angel", "bg": "images/bg/heaven.png", "cost": 15, "max": 3, "doneFlag": "catch_all" },
       "helpMarks": true,
       "text": { "cgGotLine": "{title}（{n}/{max}）", "catchTop": "接住 ★，不要接到 💧，接到就結束", "catchHelp": "左右拖曳移動天使\n接住 ★，不要接到 💧，接到就結束", "runSheet": " ", "runBest": " " }
