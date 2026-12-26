@@ -205,7 +205,7 @@ window.SITE_DATA = {
         "stats": [
           {
             "label": "親近值",
-            "max": 7,
+            "max": 8,
             "kind": "vars",
             "id": "close",
             "color": "mint"
