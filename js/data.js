@@ -70,7 +70,7 @@ window.SITE_DATA = {
   "profiles": {},
   "posters": [],
   "reactions": [],
-  "title": { "endAsk": true,
+  "title": { "endAsk": true, "preloadFirst": true,
     "restartText": "存檔會保留",
     "name": "LOVE KAMISAMA",
     "subtitle": "",
