@@ -71,6 +71,7 @@ window.SITE_DATA = {
   "posters": [],
   "reactions": [],
   "title": { "endAsk": true, "preloadFirst": true,
+    "endAskText": "你已經看過結局了。\n重新開始：從頭玩起，CG 圖鑑和劇情回想會保留。\n繼續遊玩：回到剛才的進度。",
     "restartText": "存檔會保留",
     "name": "LOVE KAMISAMA",
     "subtitle": "",
