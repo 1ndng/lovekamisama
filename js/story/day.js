@@ -1551,7 +1551,8 @@ RIIIZE_ADD({
     ],
     "talk_02": [
       {
-        "bg": "images/hub/home.jpg"
+        "bg": "images/cg/cg8.jpg",
+        "cg": "cg8"
       },
       {
         "who": "m1",
