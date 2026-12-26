@@ -138,6 +138,7 @@ window.SITE_DATA = {
     "barNumNear": true, "noPull": true, "fade": 1400, "noneCenter": true,
     "text": { "bday": "", "wishNone": "你什麼都沒聽到。", "map": "打開地圖" },
     "cgGlass": true,
+    "gates": [ { "id": "fest", "if": { "flag": "scene_talk_03", "any": [ { "aff": { "m2": ">=5" }, "pair": { "m1-m2": ">=5" } }, { "aff": { "m3": ">=5" }, "pair": { "m1-m3": ">=5" } }, { "aff": { "m4": ">=5" }, "pair": { "m1-m4": ">=5" } }, { "aff": { "m5": ">=5" }, "pair": { "m1-m5": ">=5" } }, { "aff": { "m6": ">=5" }, "pair": { "m1-m6": ">=5" } } ] }, "title": "★ 提醒 ★", "lines": ["校慶好像快到了⋯⋯", "現在去的話，故事會往結局走，還沒達標的人不會告白。"], "buttons": [ { "text": "現在就去", "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] } }, { "text": "再等等" } ] } ],
     "talkName": "將太郎",
     "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
     "map": { "image": "images/hub/map.svg", "sheetBelow": true, "sheetH": 168, "places": {
@@ -150,7 +151,7 @@ window.SITE_DATA = {
       "p7": { "name": "委託人所在地", "x": 50, "y": 33, "text": "委託人現在在這裡。", "if": "never_show_on_hub" }
     } },
     "mini": {
-      "run": { "form": "dog", "bg": "images/bg/bank_day.jpg", "cost": 30, "max": 3, "cgCost": 50, "stat": { "kind": "vars", "id": "close" }, "doneFlag": "run_all" },
+      "run": { "form": "dog", "bg": "images/bg/bank_day.jpg", "cost": 30, "max": 3, "cgCost": 50, "stat": { "kind": "vars", "id": "close" }, "doneFlag": "run_all", "sceneSlots": 3 },
       "hide": { "form": "human", "bg": "images/bg/street_eve.jpg", "npc": "images/hub/m1-walk.png", "npcTurn": "images/hub/m1-turn.png", "onePlace": true },
       "catch": { "form": "angel", "bg": "images/bg/heaven.png", "cost": 20, "max": 3, "doneFlag": "catch_all" },
       "helpMarks": true,
@@ -330,7 +331,7 @@ window.SITE_DATA = {
         "memories": []
       }
     },
-    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "物色身邊男人", "hint": "去學校看看吧！", "if": { "flag": "op_done", "notFlag": "scene_school_01" } }, { "id": "t2", "title": "再更了解委託人一點", "hint": "試著提升與委託人的親近值吧！可以多玩玩小遊戲。", "if": "scene_school_01", "done": "run_all" }, { "id": "t3", "also": true, "title": "助攻時刻！", "hint": "試著提升委託人與你認為的好男人的親密值/好感度吧！可以多玩玩小遊戲，也可以看看哪裡有事情發生。", "if": "scene_school_01", "done": ["catch_all", "story_all"] }, { "id": "t4", "also": true, "title": "深夜談話", "hint": "將太郎好像有什麼話想跟你說⋯⋯", "if": { "vars": { "close": ">=4" }, "any": [ { "aff": { "m2": ">=4" }, "pair": { "m1-m2": ">=4" } }, { "aff": { "m3": ">=4" }, "pair": { "m1-m3": ">=4" } }, { "aff": { "m4": ">=4" }, "pair": { "m1-m4": ">=4" } }, { "aff": { "m5": ">=4" }, "pair": { "m1-m5": ">=4" } }, { "aff": { "m6": ">=4" }, "pair": { "m1-m6": ">=4" } } ] }, "done": "scene_talk_03" }, { "id": "t5", "also": true, "title": "校慶活動", "hint": "學校舉辦校慶，趕緊去看看吧！", "if": "scene_talk_03" } ],
+    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "物色身邊男人", "hint": "去學校看看吧！", "if": { "flag": "op_done", "notFlag": "scene_school_01" } }, { "id": "t2", "title": "再更了解委託人一點", "hint": "試著提升與委託人的親近值吧！可以多玩玩小遊戲。", "if": "scene_school_01", "done": "run_all" }, { "id": "t3", "also": true, "title": "助攻時刻！", "hint": "試著提升委託人與你認為的好男人的親密值/好感度吧！可以多玩玩小遊戲，也可以看看哪裡有事情發生。", "if": "scene_school_01", "done": ["catch_all", "story_all"] }, { "id": "t4", "also": true, "title": "深夜談話", "hint": "將太郎好像有什麼話想跟你說⋯⋯", "if": { "vars": { "close": ">=4" }, "any": [ { "aff": { "m2": ">=4" }, "pair": { "m1-m2": ">=4" } }, { "aff": { "m3": ">=4" }, "pair": { "m1-m3": ">=4" } }, { "aff": { "m4": ">=4" }, "pair": { "m1-m4": ">=4" } }, { "aff": { "m5": ">=4" }, "pair": { "m1-m5": ">=4" } }, { "aff": { "m6": ">=4" }, "pair": { "m1-m6": ">=4" } } ] }, "done": "scene_talk_03" }, { "id": "t5", "also": true, "title": "校慶活動", "hint": "學校舉辦校慶，趕緊去看看吧！", "if": { "flag": "scene_talk_03", "any": [ { "aff": { "m2": ">=5" }, "pair": { "m1-m2": ">=5" } }, { "aff": { "m3": ">=5" }, "pair": { "m1-m3": ">=5" } }, { "aff": { "m4": ">=5" }, "pair": { "m1-m4": ">=5" } }, { "aff": { "m5": ">=5" }, "pair": { "m1-m5": ">=5" } }, { "aff": { "m6": ">=5" }, "pair": { "m1-m6": ">=5" } } ] } } ],
     "wishGame": {"right": "你頭上的天使光環散發著耀眼的金色光芒。", "wrong": "你腳下踩著的那片雲搖搖欲墜。", "dunno": "不知道", "ask": "這是誰的祈願？", "actAsk": "要怎麼做？", "noMore": true, "random": true, "buttons": true, "mustAct": true, "next": "繼續聽", "end": "好", "guess": ["m2", "m3", "m4", "m5", "m6"], "goal": 5, "goalBy": "answered", "doneFlag": "dog_open", "doneCard": {"title": "★ 神力恢復 ★", "lines": ["你可以化身為狗型態了。"], "ok": "OK"}, "memo": {"title": "祈願筆記"}, "dot": true},
     "wishes": [
       {
