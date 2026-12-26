@@ -13,7 +13,7 @@ RIIIZE_ADD({
     }
   ],
   "scenes": {
-    "dog_open": [{"bg": "images/hub/home.jpg"}, {"pic": "images/hub/form-dog.png"}, {"wait": 900}, {"who": "狗", "text": "汪！"}, {"who": "狗", "text": "汪汪汪汪！（等不及要去外面跑跑了！）"}, {"pic": null}],
+    "dog_open": [{"bg": "images/bg/world.png"}, {"figure": "images/hub/form-dog.png", "figureGlow": true, "wait": 900}, {"who": "狗", "text": "汪！"}, {"who": "狗", "text": "汪汪汪汪！（等不及要去外面跑跑了！）"}, {"figure": null}],
     "dog_p1": [{"bg": "images/bg/courtyard_day.jpg"}, {"text": "你看到李炤熙和將太郎在校門口走出後，邊汪汪叫邊跑去蹭將太郎的小腿。將太郎蹲下將你抱在懷裡，輕柔地撫摸你；李炤熙在旁邊邊喊著好可愛，邊小心翼翼地摸（戳）你。"}, {"effects": {"pair": {"m1-m5": 1}}}],
     "dog_p2": [{"bg": "images/bg/shrine_day.jpg"}, {"text": "你在神社吸收神力時，居然看到將太郎獨自一人在祈禱著，嘴裡喃喃自語：「⋯⋯希望卡咪撒嗎和我身邊的人都能幸福。」"}, {"effects": {"vars": {"close": 1}}}],
     "dog_p3": [{"bg": "images/bg/kiosk_day.jpg"}, {"text": "你在公園看到朴元彬和將太郎。你朝著朴元彬汪汪叫，他以喵喵叫回擊，但身體不爭氣地往將太郎身上貼去。將太郎牽著朴元彬離開了。（：為了這兩位，你也是犧牲自己當反派狗了⋯⋯）"}, {"effects": {"pair": {"m1-m4": 1}}}],
