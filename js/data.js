@@ -127,6 +127,7 @@ window.SITE_DATA = {
   "storyGap": 700,
   "storySpeed": 22,
   "storyBg": "",
+  "conds": { "stuck": {"name": "卡關：選擇都做完了，沒有任何人能達到告白條件", "if": {"flag": ["scene_talk_01", "forumc_f1", "scene_talk_03", "wish_w1", "wish_w2", "wish_w3", "wish_w4", "wish_w5"], "not": {"any": [[{"any": [{"flag": "t3_m2"}, {"flag": "wp_m2"}]}, {"any": [{"flag": "t1_m2"}, {"flag": "fo_m2"}, {"flag": "wa_m2"}]}], [{"any": [{"flag": "t3_m3"}, {"flag": "wp_m3"}]}, {"any": [{"flag": "t1_m3"}, {"flag": "fo_m3"}, {"flag": "wa_m3"}]}], [{"any": [{"flag": "t3_m4"}, {"flag": "wp_m4"}]}, {"any": [{"flag": "t1_m4"}, {"flag": "fo_m4"}, {"flag": "wa_m4"}]}], [{"any": [{"flag": "t3_m5"}, {"flag": "wp_m5"}]}, {"any": [{"flag": "t1_m5"}, {"flag": "fo_m5"}, {"flag": "wa_m5"}]}], [{"any": [{"flag": "t3_m6"}, {"flag": "wp_m6"}]}, {"any": [{"flag": "t1_m6"}, {"flag": "fo_m6"}, {"flag": "wa_m6"}]}]]}}} },
   "hub": {
     "hints": false,
     "titleBtn": true,
@@ -162,7 +163,7 @@ window.SITE_DATA = {
       {"text": "如果你不在的話，我會很孤單⋯⋯沒事啦嘿嘿。", "if": {"vars": {"close": ">=5"}}}
     ],
     "map": { "image": "images/hub/map.svg", "sheetBelow": true, "sheetH": 168, "shopBtn": "兌換商店", "places": {
-      "p1": { "miniScenes": { "run": [{ "id": "dog_p1", "memo": "李炤熙和將太郎從校門口走出來後，我邊汪汪叫邊跑去蹭將太郎的小腿。將太郎蹲下把我抱在懷裡，輕柔地撫摸我；李炤熙在旁邊邊喊著好可愛，邊小心翼翼地摸（戳）我。" }] }, "name": "學校", "x": 25, "y": 17, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done" }, { "id": "post_fest", "repeat": true, "toHub": true, "form": ["human", "angel"], "if": [{"any": [{"flag": "fest_end"}, {"flag": "ending_end_m1"}, {"flag": "ending_end_m2"}, {"flag": "ending_end_m3"}, {"flag": "ending_end_m4"}, {"flag": "ending_end_m5"}, {"flag": "ending_end_m6"}]}, {"any": [{"aff": {"m2": ">=5"}, "pair": {"m1-m2": ">=6"}, "not": {"seen": ["fest#yes_m2", "fest#no_m2"]}}, {"aff": {"m3": ">=5"}, "pair": {"m1-m3": ">=6"}, "not": {"seen": ["fest#yes_m3", "fest#no_m3"]}}, {"aff": {"m4": ">=5"}, "pair": {"m1-m4": ">=6"}, "not": {"seen": ["fest#yes_m4", "fest#no_m4"]}}, {"aff": {"m5": ">=5"}, "pair": {"m1-m5": ">=6"}, "not": {"seen": ["fest#yes_m5", "fest#no_m5"]}}, {"aff": {"m6": ">=5"}, "pair": {"m1-m6": ">=6"}, "not": {"seen": ["fest#yes_m6", "fest#no_m6"]}}]}] }, { "id": "fest", "toHub": true, "form": ["human", "angel"], "if": {"flag": "scene_talk_03", "any": [{"aff": {"m2": ">=5"}, "pair": {"m1-m2": ">=6"}}, {"aff": {"m3": ">=5"}, "pair": {"m1-m3": ">=6"}}, {"aff": {"m4": ">=5"}, "pair": {"m1-m4": ">=6"}}, {"aff": {"m5": ">=5"}, "pair": {"m1-m5": ">=6"}}, {"aff": {"m6": ">=5"}, "pair": {"m1-m6": ">=6"}}, {"flag": ["t3_m2", "forumc_f1"], "notFlag": ["t1_m2", "fo_m2"]}, {"flag": ["t3_m3", "forumc_f1"], "notFlag": ["t1_m3", "fo_m3"]}, {"flag": ["t3_m4", "forumc_f1"], "notFlag": ["t1_m4", "fo_m4"]}, {"flag": ["t3_m5", "forumc_f1"], "notFlag": ["t1_m5", "fo_m5"]}, {"flag": ["t3_m6", "forumc_f1"], "notFlag": ["t1_m6", "fo_m6"]}]} } ], "bg": "images/bg/courtyard_day.jpg" },
+      "p1": { "miniScenes": { "run": [{ "id": "dog_p1", "memo": "李炤熙和將太郎從校門口走出來後，我邊汪汪叫邊跑去蹭將太郎的小腿。將太郎蹲下把我抱在懷裡，輕柔地撫摸我；李炤熙在旁邊邊喊著好可愛，邊小心翼翼地摸（戳）我。" }] }, "name": "學校", "x": 25, "y": 17, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done" }, { "id": "post_fest", "repeat": true, "toHub": true, "form": ["human", "angel"], "if": [{"any": [{"flag": "fest_end"}, {"flag": "ending_end_m1"}, {"flag": "ending_end_m2"}, {"flag": "ending_end_m3"}, {"flag": "ending_end_m4"}, {"flag": "ending_end_m5"}, {"flag": "ending_end_m6"}]}, {"any": [{"aff": {"m2": ">=5"}, "pair": {"m1-m2": ">=6"}, "not": {"seen": ["fest#yes_m2", "fest#no_m2"]}}, {"aff": {"m3": ">=5"}, "pair": {"m1-m3": ">=6"}, "not": {"seen": ["fest#yes_m3", "fest#no_m3"]}}, {"aff": {"m4": ">=5"}, "pair": {"m1-m4": ">=6"}, "not": {"seen": ["fest#yes_m4", "fest#no_m4"]}}, {"aff": {"m5": ">=5"}, "pair": {"m1-m5": ">=6"}, "not": {"seen": ["fest#yes_m5", "fest#no_m5"]}}, {"aff": {"m6": ">=5"}, "pair": {"m1-m6": ">=6"}, "not": {"seen": ["fest#yes_m6", "fest#no_m6"]}}]}] }, { "id": "fest", "toHub": true, "form": ["human", "angel"], "if": {"flag": "scene_talk_03", "any": [{"aff": {"m2": ">=5"}, "pair": {"m1-m2": ">=6"}}, {"aff": {"m3": ">=5"}, "pair": {"m1-m3": ">=6"}}, {"aff": {"m4": ">=5"}, "pair": {"m1-m4": ">=6"}}, {"aff": {"m5": ">=5"}, "pair": {"m1-m5": ">=6"}}, {"aff": {"m6": ">=5"}, "pair": {"m1-m6": ">=6"}}, {"use": "stuck"}]} } ], "bg": "images/bg/courtyard_day.jpg" },
       "p2": { "miniScenes": { "run": [{ "id": "dog_p2", "memo": "在神社吸收神力時，居然看到將太郎獨自一人在祈禱著，嘴裡喃喃自語：「⋯⋯希望卡咪撒嗎和我身邊的人都能幸福。」" }] }, "name": "神社", "x": 75, "y": 17, "bg": "images/bg/shrine_day.jpg", "text": "人外有人，天外有天。" },
       "p3": { "miniScenes": { "run": [{ "id": "dog_p3", "memo": "在公園看到朴元彬和將太郎。我朝著朴元彬汪汪叫，他以喵喵叫回擊，但身體不爭氣地往將太郎身上貼去。將太郎牽著朴元彬離開了。（為了這兩位，我也是犧牲自己當反派狗了⋯⋯）" }] }, "name": "公園", "x": 30, "y": 50, "bg": "images/bg/kiosk_day.jpg", "text": "適合來場溫情且曖昧的巧遇。" },
       "p4": { "miniScenes": { "run": [{ "id": "dog_p4", "memo": "透過落地窗看著店內，看到李燦榮和將太郎在服飾店試衣。他們注意到我後，隔著窗戶跟我玩起比手畫腳。此時此刻此畫面中有三隻狗。" }] }, "name": "商店街", "x": 75, "y": 50, "bg": "images/bg/street_day.jpg", "text": "不會幫將太郎拎包的不是好男人！" },
@@ -353,120 +354,9 @@ window.SITE_DATA = {
         "memories": ["dog_p4"]
       }
     },
-    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task", "fail": { "not": { "flag": "fest_yes" } } }, { "id": "t1", "title": "物色身邊男人", "hint": "去學校看看吧！", "if": { "flag": "op_done", "notFlag": "scene_school_01" } }, { "id": "t2", "title": "再更了解委託人一點", "hint": "試著提升與委託人的親近值吧！可以多玩玩小遊戲。", "if": "scene_school_01", "done": "run_all" }, { "id": "t3", "also": true, "title": "助攻時刻！", "hint": "試著提升委託人與你認為的好男人的親密值/好感度吧！可以多玩玩小遊戲，也可以看看哪裡有事情發生。", "if": "scene_school_01", "done": "fest_start" }, { "id": "t4", "also": true, "title": "深夜談話", "hint": "將太郎好像有什麼話想跟你說⋯⋯", "if": { "vars": { "close": ">=4" }, "any": [ { "aff": { "m2": ">=4" }, "pair": { "m1-m2": ">=4" } }, { "aff": { "m3": ">=4" }, "pair": { "m1-m3": ">=4" } }, { "aff": { "m4": ">=4" }, "pair": { "m1-m4": ">=4" } }, { "aff": { "m5": ">=4" }, "pair": { "m1-m5": ">=4" } }, { "aff": { "m6": ">=4" }, "pair": { "m1-m6": ">=4" } } ] }, "done": "scene_talk_03" }, { "id": "t5a", "also": true, "title": "校慶活動", "hint": "校慶快到了！在此之前多和心動男嘉賓們培養感情吧。", "if": { "flag": "scene_talk_03", "not": { "any": [ { "aff": { "m2": ">=5" }, "pair": { "m1-m2": ">=6" } }, { "aff": { "m3": ">=5" }, "pair": { "m1-m3": ">=6" } }, { "aff": { "m4": ">=5" }, "pair": { "m1-m4": ">=6" } }, { "aff": { "m5": ">=5" }, "pair": { "m1-m5": ">=6" } }, { "aff": { "m6": ">=5" }, "pair": { "m1-m6": ">=6" } } ] } } }, { "id": "t5", "also": true, "title": "校慶活動", "hint": "學校舉辦校慶，趕緊去看看吧！去了之後故事會往結局走，還沒達標的人不會告白。", "if": { "flag": "scene_talk_03", "any": [ { "aff": { "m2": ">=5" }, "pair": { "m1-m2": ">=6" } }, { "aff": { "m3": ">=5" }, "pair": { "m1-m3": ">=6" } }, { "aff": { "m4": ">=5" }, "pair": { "m1-m4": ">=6" } }, { "aff": { "m5": ">=5" }, "pair": { "m1-m5": ">=6" } }, { "aff": { "m6": ">=5" }, "pair": { "m1-m6": ">=6" } } ] } } ],
+    "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task", "fail": { "not": { "flag": "fest_yes" } } }, { "id": "t1", "title": "物色身邊男人", "hint": "去學校看看吧！", "if": { "flag": "op_done", "notFlag": "scene_school_01" } }, { "id": "t2", "title": "再更了解委託人一點", "hint": "試著提升與委託人的親近值吧！可以多玩玩小遊戲。", "if": "scene_school_01", "done": "run_all" }, { "id": "t3", "also": true, "title": "助攻時刻！", "hint": "試著提升委託人與你認為的好男人的親密值/好感度吧！可以多玩玩小遊戲，也可以看看哪裡有事情發生。", "if": "scene_school_01", "done": "fest_start" }, { "id": "t4", "also": true, "title": "深夜談話", "hint": "將太郎好像有什麼話想跟你說⋯⋯", "if": { "vars": { "close": ">=4" }, "any": [ { "aff": { "m2": ">=4" }, "pair": { "m1-m2": ">=4" } }, { "aff": { "m3": ">=4" }, "pair": { "m1-m3": ">=4" } }, { "aff": { "m4": ">=4" }, "pair": { "m1-m4": ">=4" } }, { "aff": { "m5": ">=4" }, "pair": { "m1-m5": ">=4" } }, { "aff": { "m6": ">=4" }, "pair": { "m1-m6": ">=4" } } ] }, "done": "scene_talk_03" }, { "id": "t5a", "also": true, "title": "校慶活動", "hint": "校慶快到了！在此之前多和心動男嘉賓們培養感情吧。", "if": {"flag": "scene_talk_03", "not": {"any": [{"aff": {"m2": ">=5"}, "pair": {"m1-m2": ">=6"}}, {"aff": {"m3": ">=5"}, "pair": {"m1-m3": ">=6"}}, {"aff": {"m4": ">=5"}, "pair": {"m1-m4": ">=6"}}, {"aff": {"m5": ">=5"}, "pair": {"m1-m5": ">=6"}}, {"aff": {"m6": ">=5"}, "pair": {"m1-m6": ">=6"}}, {"use": "stuck"}]}} }, { "id": "t5", "also": true, "title": "校慶活動", "hint": "學校舉辦校慶，趕緊去看看吧！去了之後故事會往結局走，還沒達標的人不會告白。", "if": {"flag": "scene_talk_03", "any": [{"aff": {"m2": ">=5"}, "pair": {"m1-m2": ">=6"}}, {"aff": {"m3": ">=5"}, "pair": {"m1-m3": ">=6"}}, {"aff": {"m4": ">=5"}, "pair": {"m1-m4": ">=6"}}, {"aff": {"m5": ">=5"}, "pair": {"m1-m5": ">=6"}}, {"aff": {"m6": ">=5"}, "pair": {"m1-m6": ">=6"}}, {"use": "stuck"}]} } ],
     "wishGame": {"right": "你頭上的天使光環散發著耀眼的金色光芒。", "wrong": "你腳下踩著的那片雲搖搖欲墜。", "dunno": "不知道", "ask": "這是誰的祈願？", "actAsk": "要怎麼做？", "noMore": true, "random": true, "buttons": true, "mustAct": true, "next": "繼續聽", "end": "好", "guess": ["m2", "m3", "m4", "m5", "m6"], "goal": 5, "goalBy": "answered", "doneFlag": "dog_open", "doneCard": {"title": "★ 神力恢復 ★", "lines": ["你可以化身為狗型態了。"], "ok": "OK"}, "doneScene": "dog_open", "memo": {"title": "祈願筆記"}, "dot": true},
-    "wishes": [
-      {
-        "id": "w1",
-        "cast": "m2",
-        "text": "希望明天換座位後能跟他當鄰桌。",
-        "if": "scene_school_01",
-        "hint": "",
-        "acts": [
-          {
-            "text": "用神力讓他如願。",
-            "stat": "aff", "n": 1,
-            "result": "至此，他們兩個不只下課，連上課都要纏綿在一塊，不知道被老師點名了幾次。"
-          },
-          {
-            "text": "讓他們坐前後桌。",
-            "stat": "pair", "n": 1,
-            "result": "他經常看著將太郎如蠟筆小新一般鼓起的臉頰發呆，偶爾會忍不住拿筆戳幾下。"
-          },
-          {
-            "text": "什麼都不做。"
-          }
-        ]
-      },
-      {
-        "id": "w2",
-        "cast": "m3",
-        "text": "希望他能將注意力多放在我身上一點。",
-        "if": "scene_school_01",
-        "hint": "",
-        "acts": [
-          {
-            "text": "用神力讓他如願。",
-            "stat": "aff", "n": 1,
-            "result": "將太郎發現，自己好像只要看向他，就一定能與他對到眼。不知是偶然、默契還是⋯⋯。"
-          },
-          {
-            "text": "製造點小意外。",
-            "stat": "pair", "n": 1,
-            "result": "在經過轉角處時，沒看路的將太郎整個人疊進他懷裡。將太郎雖然很感謝被他扶住，但同時感覺被吃豆腐了。"
-          },
-          {
-            "text": "什麼都不做。"
-          }
-        ]
-      },
-      {
-        "id": "w3",
-        "cast": "m4",
-        "text": "希望他答應我的事都會做到。",
-        "if": "scene_school_01",
-        "hint": "",
-        "acts": [
-          {
-            "text": "用神力讓他如願。",
-            "stat": "pair", "n": 1,
-            "result": "這幾天意外都沒有其他人來找將太郎，他理所應當地霸佔了將太郎的所有課餘時間。"
-          },
-          {
-            "text": "讓將太郎反過來要求他做一些事。",
-            "stat": "aff", "n": 1,
-            "result": "他感到意外，但也同時覺得被依賴了。他把事情做到近乎完美，得到了將太郎的大力誇讚。"
-          },
-          {
-            "text": "什麼都不做。"
-          }
-        ]
-      },
-      {
-        "id": "w4",
-        "cast": "m5",
-        "text": "希望他不要對別人像對我一樣好。",
-        "if": "scene_school_01",
-        "hint": "",
-        "acts": [
-          {
-            "text": "用神力讓他如願。",
-            "stat": "pair", "n": 1,
-            "result": "他發現最近將太郎很常主動黏著自己，即便自己假裝嫌棄，他也只會笑笑地，然後繼續貼近。"
-          },
-          {
-            "text": "讓他得到一點偏愛。",
-            "stat": "aff", "n": 1,
-            "result": "當他對將太郎進行邀約時，看到將太郎先是露出苦惱的表情，而後拿出手機打了些什麼，最後跟他說：「現在可以了~走吧。」"
-          },
-          {
-            "text": "什麼都不做。"
-          }
-        ]
-      },
-      {
-        "id": "w5",
-        "cast": "m6",
-        "text": "希望我能成為他願意依靠的人。",
-        "if": "scene_school_01",
-        "hint": "",
-        "acts": [
-          {
-            "text": "用神力讓他如願。",
-            "stat": "pair", "n": 1,
-            "result": "將太郎不小心靠在他肩上睡著了。他小心翼翼地在不驚醒將太郎的情況下做自己的事，姿勢彆扭得很。"
-          },
-          {
-            "text": "讓將太郎向他傾訴。",
-            "stat": "aff", "n": 1,
-            "result": "他和將太郎徹夜聊了一整晚。隔了一天後，感覺將太郎在他面前更活潑了。"
-          },
-          {
-            "text": "什麼都不做。"
-          }
-        ]
-      }
-    ]
+    "wishes": [{"id": "w1", "cast": "m2", "text": "希望明天換座位後能跟他當鄰桌。", "if": "scene_school_01", "hint": "", "acts": [{"text": "用神力讓他如願。", "stat": "aff", "n": 1, "result": "至此，他們兩個不只下課，連上課都要纏綿在一塊，不知道被老師點名了幾次。", "effects": {"flag": "wa_m2"}}, {"text": "讓他們坐前後桌。", "stat": "pair", "n": 1, "result": "他經常看著將太郎如蠟筆小新一般鼓起的臉頰發呆，偶爾會忍不住拿筆戳幾下。", "effects": {"flag": "wp_m2"}}, {"text": "什麼都不做。"}]}, {"id": "w2", "cast": "m3", "text": "希望他能將注意力多放在我身上一點。", "if": "scene_school_01", "hint": "", "acts": [{"text": "用神力讓他如願。", "stat": "aff", "n": 1, "result": "將太郎發現，自己好像只要看向他，就一定能與他對到眼。不知是偶然、默契還是⋯⋯。", "effects": {"flag": "wa_m3"}}, {"text": "製造點小意外。", "stat": "pair", "n": 1, "result": "在經過轉角處時，沒看路的將太郎整個人疊進他懷裡。將太郎雖然很感謝被他扶住，但同時感覺被吃豆腐了。", "effects": {"flag": "wp_m3"}}, {"text": "什麼都不做。"}]}, {"id": "w3", "cast": "m4", "text": "希望他答應我的事都會做到。", "if": "scene_school_01", "hint": "", "acts": [{"text": "用神力讓他如願。", "stat": "pair", "n": 1, "result": "這幾天意外都沒有其他人來找將太郎，他理所應當地霸佔了將太郎的所有課餘時間。", "effects": {"flag": "wp_m4"}}, {"text": "讓將太郎反過來要求他做一些事。", "stat": "aff", "n": 1, "result": "他感到意外，但也同時覺得被依賴了。他把事情做到近乎完美，得到了將太郎的大力誇讚。", "effects": {"flag": "wa_m4"}}, {"text": "什麼都不做。"}]}, {"id": "w4", "cast": "m5", "text": "希望他不要對別人像對我一樣好。", "if": "scene_school_01", "hint": "", "acts": [{"text": "用神力讓他如願。", "stat": "pair", "n": 1, "result": "他發現最近將太郎很常主動黏著自己，即便自己假裝嫌棄，他也只會笑笑地，然後繼續貼近。", "effects": {"flag": "wp_m5"}}, {"text": "讓他得到一點偏愛。", "stat": "aff", "n": 1, "result": "當他對將太郎進行邀約時，看到將太郎先是露出苦惱的表情，而後拿出手機打了些什麼，最後跟他說：「現在可以了~走吧。」", "effects": {"flag": "wa_m5"}}, {"text": "什麼都不做。"}]}, {"id": "w5", "cast": "m6", "text": "希望我能成為他願意依靠的人。", "if": "scene_school_01", "hint": "", "acts": [{"text": "用神力讓他如願。", "stat": "pair", "n": 1, "result": "將太郎不小心靠在他肩上睡著了。他小心翼翼地在不驚醒將太郎的情況下做自己的事，姿勢彆扭得很。", "effects": {"flag": "wp_m6"}}, {"text": "讓將太郎向他傾訴。", "stat": "aff", "n": 1, "result": "他和將太郎徹夜聊了一整晚。隔了一天後，感覺將太郎在他面前更活潑了。", "effects": {"flag": "wa_m6"}}, {"text": "什麼都不做。"}]}]
   },
   "cg": [ { "id": "cg0", "title": "委託人照片", "image": "images/story/client.jpg" }, { "id": "cg1", "title": "與委託人的初見", "image": "images/cg/cg1.jpg" }, { "id": "cg2", "title": "學院風小芋子", "image": "images/cg/cg2_card.jpg" }, { "id": "cg3", "title": "被抓包了！", "image": "images/cg/cg3_card.jpg" }, { "id": "cg6", "title": "戀愛的條件", "image": "images/cg/cg6.jpg" }, { "id": "cg8", "title": "喜歡/愛？", "image": "images/cg/cg8.jpg" }, { "id": "cg7", "title": "深夜談話", "image": "images/cg/cg7.jpg" }, { "id": "cg4", "title": "讓我們喊出那三個神祕數字", "image": "images/cg/cg4.jpg" }, { "id": "cg5", "title": "萌え萌えキュン♡", "image": "images/cg/cg5.jpg" }, { "id": "photo1", "title": "呀吼～", "image": "images/cg/photo1.jpg" }, { "id": "photo2", "title": "誰家銀耳", "image": "images/cg/photo2.jpg" }, { "id": "photo3", "title": "能在鎖骨裡游泳", "image": "images/cg/photo3.jpg" }, { "id": "photo4", "title": "不只前夜想每夜", "image": "images/cg/photo4.jpg" }, { "id": "photo5", "title": "回眸一笑百媚生", "image": "images/cg/photo5.jpg" }, { "id": "photo6", "title": "shy shy shy", "image": "images/cg/photo6.jpg" }, { "id": "photo8", "title": "讓我試試！", "image": "images/cg/photo8.jpg" }, { "id": "photo9", "title": "好矇好萌呀", "image": "images/cg/photo9.jpg" }, { "id": "photo10", "title": "你想先吃哪個？", "image": "images/cg/photo10.jpg" }, { "id": "photo11", "title": "宇宙都買給你", "image": "images/cg/photo11.jpg" }, { "id": "photo12", "title": "kiss cam一個給吧", "image": "images/cg/photo12.jpg" }, { "id": "photo13", "title": "ctwk", "image": "images/cg/photo13.jpg" }, { "id": "photo14", "title": "你比什麼都美", "image": "images/cg/photo14.jpg" }, { "id": "photo15", "title": "請轉身", "image": "images/cg/photo15.jpg" }, { "id": "photo16", "title": "123報備", "image": "images/cg/photo16.jpg" }, { "id": "photo17", "title": "馬麻不喝沒關係", "image": "images/cg/photo17.jpg" }, { "id": "photo18", "title": "2次有點不夠", "image": "images/cg/photo18.jpg" }, { "id": "photo19", "title": "誰想被電了？", "image": "images/cg/photo19.jpg" }, { "id": "photo20", "title": "粉長髮求你返場", "image": "images/cg/photo20.jpg" }, { "id": "photo21", "title": "我還滿足不了你嗎", "image": "images/cg/photo21.jpg" }, { "id": "follow1", "title": "很受動物喜歡呢", "got": "在路上遇到貓咪的將太郎，和他玩了好一陣子。", "image": "images/cg/follow1.jpg" }, { "id": "follow2", "title": "審美積累ing", "got": "看到好看的街景、衣服、任何，都要拍起來的將太郎。", "image": "images/cg/follow2.jpg" }, { "id": "follow3", "title": "全知心動視角", "got": "看著他專注於欣賞表演的樣子，你悄悄許願，希望時間能停在這一刻。", "image": "images/cg/follow3.jpg" }, { "id": "end_m5", "title": "不只是鄰居弟弟", "image": "images/cg/end_m5.jpg" }, { "id": "end_m4", "title": "名正言順盯著你", "image": "images/cg/end_m4.jpg" }, { "id": "end_m6", "title": "靠著彼此肩膀住在彼此心房", "image": "images/cg/end_m6.jpg" }, { "id": "end_m3", "title": "小火慢熬出橙子醬", "image": "images/cg/end_m3.jpg" }, { "id": "end_m1", "title": "單身獨立新芋頭（我的！）", "image": "images/cg/end_m1.jpg" }, { "id": "end_m2", "title": "是玩伴是男伴", "image": "images/cg/end_m2.jpg" }, { "id": "cg_all", "title": "六椅子長長久久吧！", "image": "images/cg/cg_all.jpg", "allCG": true } ],
   "intro": {
