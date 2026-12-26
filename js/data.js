@@ -767,9 +767,11 @@ window.SITE_DATA = {
   },
   "kakao": {
     "noHeart": true,
+    "dropOldChoices": true,
     "live": [
       { "id": "m1_hello1", "room": "m1", "when": "kakao_m1", "delay": 1500, "text": "哈囉～" },
-      { "id": "m1_hello2", "room": "m1", "when": "kakao_m1", "delay": 3500, "text": "今後還請多多指教！有什麼問題都可以找我～", "flag": "kk_m1_hello" }
+      { "id": "m1_hello2", "room": "m1", "when": "kakao_m1", "delay": 3500, "text": "今後還請多多指教！有什麼問題都可以找我～", "flag": "kk_m1_hello" },
+      { "id": "m1_fest1", "room": "m1", "when": ["kakao_m1", "kk_m1_hello", "scene_talk_03"], "if": { "not": { "flag": "scene_fest" } }, "delay": 1500, "text": "{name}同學～校慶擺攤你排到什麼工作？", "flag": "kk_m1_fest" }
     ],
     "incoming": [],
     "dayChats": [],
@@ -787,7 +789,8 @@ window.SITE_DATA = {
         "messages": [],
         "replies": [],
         "defaultReply": [],
-        "choices": [ { "id": "m1_hello", "if": "kk_m1_hello", "options": [ { "text": "好！請多多指教", "effects": { "vars": { "close": 1 } }, "reply": ["☺️"] } ] } ]
+        "choices": [ { "id": "m1_hello", "if": "kk_m1_hello", "options": [ { "text": "好！請多多指教", "effects": { "vars": { "close": 1 } }, "reply": ["☺️"] } ] },
+          { "id": "m1_fest", "if": "kk_m1_fest", "options": [ { "text": "模擬顧客", "effects": { "vars": { "close": 1 } }, "reply": ["原來有這個工作嗎ㅎㅎ那我就要服務你了呢~"] }, { "text": "我也不清楚", "reply": ["也是呢..畢竟你很少來學校🥺", "希望{name}能再健康一點、幸福一點！"] } ] } ]
       },
       {
         "id": "m2",
