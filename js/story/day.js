@@ -1516,7 +1516,7 @@ RIIIZE_ADD({
             "effects": {
               "aff": {
                 "m2": 1
-              }
+              }, "flag": "t1_m2"
             }
           },
           {
@@ -1524,7 +1524,7 @@ RIIIZE_ADD({
             "effects": {
               "aff": {
                 "m3": 1
-              }
+              }, "flag": "t1_m3"
             }
           },
           {
@@ -1532,7 +1532,7 @@ RIIIZE_ADD({
             "effects": {
               "aff": {
                 "m4": 1
-              }
+              }, "flag": "t1_m4"
             }
           },
           {
@@ -1540,7 +1540,7 @@ RIIIZE_ADD({
             "effects": {
               "aff": {
                 "m5": 1
-              }
+              }, "flag": "t1_m5"
             }
           },
           {
@@ -1548,7 +1548,7 @@ RIIIZE_ADD({
             "effects": {
               "aff": {
                 "m6": 1
-              }
+              }, "flag": "t1_m6"
             }
           }
         ]
@@ -1669,7 +1669,7 @@ RIIIZE_ADD({
             "effects": {
               "pair": {
                 "m1-m2": 1
-              }
+              }, "flag": "t3_m2"
             }
           },
           {
@@ -1677,7 +1677,7 @@ RIIIZE_ADD({
             "effects": {
               "pair": {
                 "m1-m3": 1
-              }
+              }, "flag": "t3_m3"
             }
           },
           {
@@ -1685,7 +1685,7 @@ RIIIZE_ADD({
             "effects": {
               "pair": {
                 "m1-m4": 1
-              }
+              }, "flag": "t3_m4"
             }
           },
           {
@@ -1693,7 +1693,7 @@ RIIIZE_ADD({
             "effects": {
               "pair": {
                 "m1-m5": 1
-              }
+              }, "flag": "t3_m5"
             }
           },
           {
@@ -1701,7 +1701,7 @@ RIIIZE_ADD({
             "effects": {
               "pair": {
                 "m1-m6": 1
-              }
+              }, "flag": "t3_m6"
             }
           }
         ]
