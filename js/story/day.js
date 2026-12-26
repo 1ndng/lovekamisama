@@ -13,6 +13,13 @@ RIIIZE_ADD({
     }
   ],
   "scenes": {
+    "dog_open": [{"bg": "images/hub/home.jpg"}, {"pic": "images/hub/form-dog.png"}, {"wait": 900}, {"who": "狗", "text": "汪！"}, {"who": "狗", "text": "汪汪汪汪！（等不及要去外面跑跑了！）"}, {"pic": null}],
+    "dog_p1": [{"bg": "images/bg/courtyard_day.jpg"}, {"text": "你看到李炤熙和將太郎在校門口走出後，邊汪汪叫邊跑去蹭將太郎的小腿。將太郎蹲下將你抱在懷裡，輕柔地撫摸你；李炤熙在旁邊邊喊著好可愛，邊小心翼翼地摸（戳）你。"}, {"effects": {"pair": {"m1-m5": 1}}}],
+    "dog_p2": [{"bg": "images/bg/shrine_day.jpg"}, {"text": "你在神社吸收神力時，居然看到將太郎獨自一人在祈禱著，嘴裡喃喃自語：「⋯⋯希望卡咪撒嗎和我身邊的人都能幸福。」"}, {"effects": {"vars": {"close": 1}}}],
+    "dog_p3": [{"bg": "images/bg/kiosk_day.jpg"}, {"text": "你在公園看到朴元彬和將太郎。你朝著朴元彬汪汪叫，他以喵喵叫回擊，但身體不爭氣地往將太郎身上貼去。將太郎牽著朴元彬離開了。（：為了這兩位，你也是犧牲自己當反派狗了⋯⋯）"}, {"effects": {"pair": {"m1-m4": 1}}}],
+    "dog_p4": [{"bg": "images/bg/street_day.jpg"}, {"text": "你透過落地窗看著店內，看到李燦榮和將太郎在服飾店試衣。他們注意到你後，隔著窗戶跟你玩起比手畫腳。此時此刻此畫面中有三隻狗。"}, {"effects": {"pair": {"m1-m6": 1}}}],
+    "dog_p5": [{"bg": "images/bg/bank_day.jpg"}, {"text": "你在河堤邊散步時遇到了鄭成燦和將太郎，你聽到鄭成燦說：「⋯⋯下次跟燦榮約跑步前，跟我說吧。不，下次你要跑步時先約我吧。」"}, {"effects": {"pair": {"m1-m3": 1}}}],
+    "dog_p6": [{"bg": "images/bg/station.jpg"}, {"text": "你在車站外投曬太陽時遇到了宋恩奭。他蹲下來，以極為專業的手法把你嚕得很舒服，同時你聽到他低聲說：「dog，你能告訴我怎麼做將太郎才會愛上我嗎。」"}, {"effects": {"pair": {"m1-m2": 1}}}],
     "op_01": [
       {
         "bg": "black",
