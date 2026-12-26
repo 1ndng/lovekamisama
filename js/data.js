@@ -141,12 +141,12 @@ window.SITE_DATA = {
     "talkName": "將太郎",
     "talk": "嗯嗯，怎麼了~\n卡咪撒嗎⋯⋯我畢業前真的有機會脫單嗎TT\n你的光環可以拆卸嗎？\n你會不會很無聊呀，要不要教你跳舞？",
     "map": { "image": "images/hub/map.svg", "sheetBelow": true, "sheetH": 168, "places": {
-      "p1": { "name": "學校", "x": 25, "y": 17, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true } ], "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardBack": "map", "cardOnce": true, "bg": "images/bg/courtyard_day.jpg" },
-      "p2": { "name": "神社", "x": 75, "y": 17, "bg": "images/bg/shrine_day.jpg", "text": "人外有人，天外有天。" },
-      "p3": { "name": "公園", "x": 30, "y": 50, "bg": "images/bg/kiosk_day.jpg", "text": "適合來場溫情且曖昧的巧遇。" },
-      "p4": { "name": "商店街", "x": 75, "y": 50, "bg": "images/bg/street_day.jpg", "text": "不會幫將太郎拎包的不是好男人！" },
-      "p5": { "name": "河堤", "x": 28, "y": 84, "bg": "images/bg/bank_day.jpg", "text": "約會聖地。" },
-      "p6": { "name": "車站", "x": 75, "y": 80, "bg": "images/bg/station.jpg", "text": "就算私奔，也別想逃離神的視線。" },
+      "p1": { "name": "學校", "miniScenes": { "run": ["dog_p1_cg", "dog_p1_line"] }, "x": 25, "y": 17, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done", "thenCard": true } ], "card": { "title": "★ 施工中 ★", "lines": ["尚未更新後續，敬請期待！"] }, "cardBack": "map", "cardOnce": true, "bg": "images/bg/courtyard_day.jpg" },
+      "p2": { "name": "神社", "miniScenes": { "run": ["dog_p2_cg", "dog_p2_line"] }, "x": 75, "y": 17, "bg": "images/bg/shrine_day.jpg", "text": "人外有人，天外有天。" },
+      "p3": { "name": "公園", "miniScenes": { "run": ["dog_p3_cg", "dog_p3_line"] }, "x": 30, "y": 50, "bg": "images/bg/kiosk_day.jpg", "text": "適合來場溫情且曖昧的巧遇。" },
+      "p4": { "name": "商店街", "miniScenes": { "run": ["dog_p4_cg", "dog_p4_line"] }, "x": 75, "y": 50, "bg": "images/bg/street_day.jpg", "text": "不會幫將太郎拎包的不是好男人！" },
+      "p5": { "name": "河堤", "miniScenes": { "run": ["dog_p5_cg", "dog_p5_line"] }, "x": 28, "y": 84, "bg": "images/bg/bank_day.jpg", "text": "約會聖地。" },
+      "p6": { "name": "車站", "miniScenes": { "run": ["dog_p6_cg", "dog_p6_line"] }, "x": 75, "y": 80, "bg": "images/bg/station.jpg", "text": "就算私奔，也別想逃離神的視線。" },
       "p7": { "name": "委託人所在地", "x": 50, "y": 33, "text": "委託人現在在這裡。", "if": "never_show_on_hub" }
     } },
     "mini": {
@@ -192,7 +192,9 @@ window.SITE_DATA = {
             "id": "close",
             "color": "mint"
           }
-        ]
+        ],
+        "mem": true,
+        "memories": [{"scene": "dog_p2_line", "title": "神社：不可以說出去"}, {"scene": "dog_p5_cg", "title": "河堤：草地上的午睡"}]
       },
       "m2": {
         "card": "images/hub/people/m2.jpg",
@@ -219,7 +221,7 @@ window.SITE_DATA = {
           }
         ],
         "mem": true,
-        "memories": []
+        "memories": [{"scene": "dog_p4_cg", "title": "商店街：醜娃娃"}, {"scene": "dog_p6_line", "title": "車站：在等的東西"}]
       },
       "m3": {
         "card": "images/hub/people/m3.jpg",
@@ -246,7 +248,7 @@ window.SITE_DATA = {
           }
         ],
         "mem": true,
-        "memories": []
+        "memories": [{"scene": "dog_p3_cg", "title": "公園：兩瓶水"}, {"scene": "dog_p5_line", "title": "河堤：下次幫我叫他"}]
       },
       "m4": {
         "card": "images/hub/people/m4.jpg",
@@ -273,7 +275,7 @@ window.SITE_DATA = {
           }
         ],
         "mem": true,
-        "memories": []
+        "memories": [{"scene": "dog_p1_cg", "title": "學校：雙人段落的空位"}, {"scene": "dog_p3_line", "title": "公園：分一邊的耳機"}]
       },
       "m5": {
         "card": "images/hub/people/m5.jpg",
@@ -300,7 +302,7 @@ window.SITE_DATA = {
           }
         ],
         "mem": true,
-        "memories": []
+        "memories": [{"scene": "dog_p1_line", "title": "學校：最後一個出來的人"}, {"scene": "dog_p6_cg", "title": "車站：打了又刪的名字"}]
       },
       "m6": {
         "card": "images/hub/people/m6.jpg",
@@ -327,7 +329,7 @@ window.SITE_DATA = {
           }
         ],
         "mem": true,
-        "memories": []
+        "memories": [{"scene": "dog_p2_cg", "title": "神社：留給誰的空位"}, {"scene": "dog_p4_line", "title": "商店街：做研究"}]
       }
     },
     "tasks": [ { "id": "core", "title": "協助將太郎脫單", "pin": true, "if": "core_task" }, { "id": "t1", "title": "物色身邊男人", "hint": "去學校看看吧！", "if": { "flag": "op_done", "notFlag": "scene_school_01" } }, { "id": "t2", "title": "再更了解委託人一點", "hint": "試著提升與委託人的親近值吧！可以多玩玩小遊戲。", "if": "scene_school_01", "done": "run_all" }, { "id": "t3", "also": true, "title": "助攻時刻！", "hint": "試著提升委託人與你認為的好男人的親密值/好感度吧！可以多玩玩小遊戲，也可以看看哪裡有事情發生。", "if": "scene_school_01", "done": ["catch_all", "story_all"] }, { "id": "t4", "also": true, "title": "深夜談話", "hint": "將太郎好像有什麼話想跟你說⋯⋯", "if": { "vars": { "close": ">=4" }, "any": [ { "aff": { "m2": ">=4" }, "pair": { "m1-m2": ">=4" } }, { "aff": { "m3": ">=4" }, "pair": { "m1-m3": ">=4" } }, { "aff": { "m4": ">=4" }, "pair": { "m1-m4": ">=4" } }, { "aff": { "m5": ">=4" }, "pair": { "m1-m5": ">=4" } }, { "aff": { "m6": ">=4" }, "pair": { "m1-m6": ">=4" } } ] }, "done": "scene_talk_03" }, { "id": "t5", "also": true, "title": "校慶活動", "hint": "學校舉辦校慶，趕緊去看看吧！去了之後故事會往結局走，還沒達標的人不會告白。", "if": { "flag": "scene_talk_03", "any": [ { "aff": { "m2": ">=5" }, "pair": { "m1-m2": ">=5" } }, { "aff": { "m3": ">=5" }, "pair": { "m1-m3": ">=5" } }, { "aff": { "m4": ">=5" }, "pair": { "m1-m4": ">=5" } }, { "aff": { "m5": ">=5" }, "pair": { "m1-m5": ">=5" } }, { "aff": { "m6": ">=5" }, "pair": { "m1-m6": ">=5" } } ] } } ],
