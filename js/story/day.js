@@ -1499,9 +1499,7 @@ RIIIZE_ADD({
       }
     ],
     "talk_01": [
-      {
-        "bg": "images/hub/home.jpg"
-      },
+      {"bg": "images/cg/cg6.jpg", "cg": "cg6"},
       {
         "who": "m1",
         "text": "問你哦⋯⋯你覺得我適合什麼樣的男人？"
