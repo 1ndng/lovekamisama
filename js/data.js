@@ -187,7 +187,7 @@ window.SITE_DATA = {
         "stats": [
           {
             "label": "親近值",
-            "max": 10,
+            "max": 6,
             "kind": "vars",
             "id": "close",
             "color": "mint"
@@ -206,13 +206,13 @@ window.SITE_DATA = {
         "stats": [
           {
             "label": "好感度",
-            "max": 10,
+            "max": 6,
             "kind": "aff",
             "id": "m2"
           },
           {
             "label": "親密值",
-            "max": 10,
+            "max": 6,
             "kind": "pair",
             "id": "m1-m2",
             "color": "mint"
@@ -233,13 +233,13 @@ window.SITE_DATA = {
         "stats": [
           {
             "label": "好感度",
-            "max": 10,
+            "max": 6,
             "kind": "aff",
             "id": "m3"
           },
           {
             "label": "親密值",
-            "max": 10,
+            "max": 6,
             "kind": "pair",
             "id": "m1-m3",
             "color": "mint"
@@ -260,13 +260,13 @@ window.SITE_DATA = {
         "stats": [
           {
             "label": "好感度",
-            "max": 10,
+            "max": 6,
             "kind": "aff",
             "id": "m4"
           },
           {
             "label": "親密值",
-            "max": 10,
+            "max": 6,
             "kind": "pair",
             "id": "m1-m4",
             "color": "mint"
@@ -287,13 +287,13 @@ window.SITE_DATA = {
         "stats": [
           {
             "label": "好感度",
-            "max": 10,
+            "max": 6,
             "kind": "aff",
             "id": "m5"
           },
           {
             "label": "親密值",
-            "max": 10,
+            "max": 6,
             "kind": "pair",
             "id": "m1-m5",
             "color": "mint"
@@ -314,13 +314,13 @@ window.SITE_DATA = {
         "stats": [
           {
             "label": "好感度",
-            "max": 10,
+            "max": 6,
             "kind": "aff",
             "id": "m6"
           },
           {
             "label": "親密值",
-            "max": 10,
+            "max": 6,
             "kind": "pair",
             "id": "m1-m6",
             "color": "mint"
