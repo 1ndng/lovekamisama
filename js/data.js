@@ -171,7 +171,7 @@ window.SITE_DATA = {
       "hide": { "form": "human", "bg": "images/bg/street_eve.jpg", "npc": "images/hub/m1-walk.png", "npcTurn": "images/hub/m1-turn.png", "onePlace": true, "cgs": ["follow1", "follow2", "follow3"] },
       "catch": { "form": "angel", "bg": "images/bg/heaven.png", "cost": 15, "max": 3, "doneFlag": "catch_all" },
       "helpMarks": true,
-      "text": { "catchTop": "接住 ★，不要接到 💧，接到就結束", "catchHelp": "左右拖曳移動天使\n接住 ★，不要接到 💧，接到就結束", "runSheet": " ", "runBest": " " }
+      "text": { "cgGotLine": "{title}（{n}/{max}）", "catchTop": "接住 ★，不要接到 💧，接到就結束", "catchHelp": "左右拖曳移動天使\n接住 ★，不要接到 💧，接到就結束", "runSheet": " ", "runBest": " " }
     },
     "bg": "images/hub/home.jpg",
     "preBg": "images/wallpaper.jpg",
