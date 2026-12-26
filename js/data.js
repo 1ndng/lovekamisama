@@ -613,7 +613,8 @@ window.SITE_DATA = {
       {
         "id": "browser",
         "label": "瀏覽器",
-        "icon": "images/icon_browser.png"
+        "icon": "images/icon_browser.png",
+        "hidden": true
       },
       {
         "id": "shop",
