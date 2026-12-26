@@ -312,6 +312,7 @@ RIIIZE_ADD({
     ],
     "fest": [
       {"music": "school"},
+      {"flag": "fest_start"},
       {
         "label": "fest_day"
       },
