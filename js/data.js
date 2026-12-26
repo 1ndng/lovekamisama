@@ -190,7 +190,7 @@ window.SITE_DATA = {
     "forms": [
       { "id": "human", "name": "人類", "image": "images/hub/form-human.png", "label": "★ 人類 ★", "say": [ { "text": "視間人類的時刻到了。", "when": "phone" }, { "text": "是時候行動了⋯⋯", "when": "map" }, { "text": "人類⋯⋯很有趣⋯⋯" } ],
         "acts": [ { "label": "查看手機", "sub": "訊息・照片・社群", "do": "phone", "open": "phone_open", "closed": "你還無法使用手機。" }, { "label": "打開地圖", "sub": "到處走走・找人", "do": "map" } ] },
-      { "id": "dog", "name": "狗", "image": "images/hub/form-dog.png", "open": "dog_open", "lockText": "神力不足", "label": "★ 狗 ★", "say": [ { "text": "汪！出去玩出去玩", "when": "map" }, { "text": "汪汪你想當舔狗還是單身狗。" } ],
+      { "id": "dog", "name": "狗", "image": "images/hub/form-dog.png", "open": "dog_open", "lockText": "神力不足", "label": "★ 狗 ★", "say": [ { "text": "汪！出去玩出去玩", "when": "map" }, { "text": "你想當舔狗還是單身狗。" } ],
         "acts": [ { "label": "打開地圖", "sub": "到處閒晃・找人", "do": "map" } ] },
       { "id": "angel", "name": "天使", "image": "images/hub/form-angel.png", "label": "★ 天使 ★", "say": [ { "text": "將太郎好像欲言又止。", "when": "talk" }, { "text": "好像聽到了誰的聲音⋯⋯", "when": "wish" }, { "text": "在下是！卡咪撒嗎！" } ], "short": "對話・祈願",
         "acts": [ { "label": "與他對話", "sub": "在天界說說話", "do": "scene", "scenes": [ { "id": "talk_01", "if": "op_done" }, { "id": "talk_02", "if": "scene_school_01" }, { "id": "talk_03", "if": { "vars": { "close": ">=4" }, "any": [ { "aff": { "m2": ">=4" }, "pair": { "m1-m2": ">=4" } }, { "aff": { "m3": ">=4" }, "pair": { "m1-m3": ">=4" } }, { "aff": { "m4": ">=4" }, "pair": { "m1-m4": ">=4" } }, { "aff": { "m5": ">=4" }, "pair": { "m1-m5": ">=4" } }, { "aff": { "m6": ">=4" }, "pair": { "m1-m6": ">=4" } } ] } } ], "empty": ["將太郎睡著了。", "將太郎出門了。", "將太郎看了你一眼，沒有理你。", "將太郎在認真練舞中。", "將太郎在死命地趕作業。"] },
