@@ -129,6 +129,7 @@ window.SITE_DATA = {
   "storyBg": "",
   "conds": { "stuck": {"name": "卡關：選擇都做完了，沒有任何人能達到告白條件", "if": {"flag": ["scene_talk_01", "forumc_f1", "scene_talk_03", "wish_w1", "wish_w2", "wish_w3", "wish_w4", "wish_w5"], "not": {"any": [[{"any": [{"flag": "t3_m2"}, {"flag": "wp_m2"}]}, {"any": [{"flag": "t1_m2"}, {"flag": "fo_m2"}, {"flag": "wa_m2"}]}], [{"any": [{"flag": "t3_m3"}, {"flag": "wp_m3"}]}, {"any": [{"flag": "t1_m3"}, {"flag": "fo_m3"}, {"flag": "wa_m3"}]}], [{"any": [{"flag": "t3_m4"}, {"flag": "wp_m4"}]}, {"any": [{"flag": "t1_m4"}, {"flag": "fo_m4"}, {"flag": "wa_m4"}]}], [{"any": [{"flag": "t3_m5"}, {"flag": "wp_m5"}]}, {"any": [{"flag": "t1_m5"}, {"flag": "fo_m5"}, {"flag": "wa_m5"}]}], [{"any": [{"flag": "t3_m6"}, {"flag": "wp_m6"}]}, {"any": [{"flag": "t1_m6"}, {"flag": "fo_m6"}, {"flag": "wa_m6"}]}]]}}} },
   "hub": {
+    "taskPlain": true,
     "hints": false,
     "titleBtn": true,
     "inSettings": ["save", "title"],
@@ -162,7 +163,7 @@ window.SITE_DATA = {
       {"text": "如果我交到男朋友了，你就會消失嗎？", "if": {"vars": {"close": ">=5"}}},
       {"text": "如果你不在的話，我會很孤單⋯⋯沒事啦嘿嘿。", "if": {"vars": {"close": ">=5"}}}
     ],
-    "map": { "image": "images/hub/map.svg", "sheetBelow": true, "sheetH": 168, "shopBtn": "兌換商店", "places": {
+    "map": { "image": "images/hub/map.svg", "sheetBelow": true, "sheetH": 168, "shopBare": true, "shopBtn": "兌換商店", "places": {
       "p1": { "miniScenes": { "run": [{ "id": "dog_p1", "memo": "李炤熙和將太郎從校門口走出來後，我邊汪汪叫邊跑去蹭將太郎的小腿。將太郎蹲下把我抱在懷裡，輕柔地撫摸我；李炤熙在旁邊邊喊著好可愛，邊小心翼翼地摸（戳）我。" }] }, "name": "學校", "x": 25, "y": 17, "text": "男高放肆之處。", "scenes": [ { "id": "school_01", "if": "op_done" }, { "id": "post_fest", "repeat": true, "toHub": true, "form": ["human", "angel"], "if": [{"any": [{"flag": "fest_end"}, {"flag": "ending_end_m1"}, {"flag": "ending_end_m2"}, {"flag": "ending_end_m3"}, {"flag": "ending_end_m4"}, {"flag": "ending_end_m5"}, {"flag": "ending_end_m6"}]}, {"any": [{"aff": {"m2": ">=5"}, "pair": {"m1-m2": ">=6"}, "not": {"seen": ["fest#yes_m2", "fest#no_m2"]}}, {"aff": {"m3": ">=5"}, "pair": {"m1-m3": ">=6"}, "not": {"seen": ["fest#yes_m3", "fest#no_m3"]}}, {"aff": {"m4": ">=5"}, "pair": {"m1-m4": ">=6"}, "not": {"seen": ["fest#yes_m4", "fest#no_m4"]}}, {"aff": {"m5": ">=5"}, "pair": {"m1-m5": ">=6"}, "not": {"seen": ["fest#yes_m5", "fest#no_m5"]}}, {"aff": {"m6": ">=5"}, "pair": {"m1-m6": ">=6"}, "not": {"seen": ["fest#yes_m6", "fest#no_m6"]}}]}] }, { "id": "fest", "toHub": true, "form": ["human", "angel"], "if": {"flag": "scene_talk_03", "any": [{"aff": {"m2": ">=5"}, "pair": {"m1-m2": ">=6"}}, {"aff": {"m3": ">=5"}, "pair": {"m1-m3": ">=6"}}, {"aff": {"m4": ">=5"}, "pair": {"m1-m4": ">=6"}}, {"aff": {"m5": ">=5"}, "pair": {"m1-m5": ">=6"}}, {"aff": {"m6": ">=5"}, "pair": {"m1-m6": ">=6"}}, {"use": "stuck"}]} } ], "bg": "images/bg/courtyard_day.jpg" },
       "p2": { "miniScenes": { "run": [{ "id": "dog_p2", "memo": "在神社吸收神力時，居然看到將太郎獨自一人在祈禱著，嘴裡喃喃自語：「⋯⋯希望卡咪撒嗎和我身邊的人都能幸福。」" }] }, "name": "神社", "x": 75, "y": 17, "bg": "images/bg/shrine_day.jpg", "text": "人外有人，天外有天。" },
       "p3": { "miniScenes": { "run": [{ "id": "dog_p3", "memo": "在公園看到朴元彬和將太郎。我朝著朴元彬汪汪叫，他以喵喵叫回擊，但身體不爭氣地往將太郎身上貼去。將太郎牽著朴元彬離開了。（為了這兩位，我也是犧牲自己當反派狗了⋯⋯）" }] }, "name": "公園", "x": 30, "y": 50, "bg": "images/bg/kiosk_day.jpg", "text": "適合來場溫情且曖昧的巧遇。" },
