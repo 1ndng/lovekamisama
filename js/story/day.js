@@ -363,7 +363,7 @@ RIIIZE_ADD({
       {
         "label": "confess_m2"
       },
-      {"bg": "images/bg/courtyard_night.jpg"},
+      {"bg": "images/bg/courtyard_night.jpg", "cut": true},
       {"text": "你看著宋恩奭氣喘吁吁的跑過來。"},
       {"who": "m2", "text": "呼⋯⋯謝謝你等我。"},
       {"text": "他的髮絲在奔跑下顯得有些凌亂。"},
@@ -440,7 +440,7 @@ RIIIZE_ADD({
       {
         "label": "confess_m3"
       },
-      {"bg": "images/bg/courtyard_night.jpg"},
+      {"bg": "images/bg/courtyard_night.jpg", "cut": true},
       {"text": "過了一陣子後，你看見鄭成燦從遠處緩緩走來。"},
       {"who": "m3", "text": "將太郎。"},
       {"who": "m1", "text": "嗯嗯，你約我有什麼事嗎？"},
@@ -491,7 +491,7 @@ RIIIZE_ADD({
       {
         "label": "taken_m3"
       },
-      {"bg": "images/bg/courtyard_night.jpg"},
+      {"bg": "images/bg/courtyard_night.jpg", "cut": true},
       {"text": "過了一陣子後，你看見鄭成燦從遠處緩緩走來。"},
       {"who": "m3", "text": "將太郎。"},
       {"who": "m1", "text": "嗯嗯，你約我有什麼事嗎？"},
@@ -531,7 +531,7 @@ RIIIZE_ADD({
       {
         "label": "confess_m4"
       },
-      {"bg": "images/bg/courtyard_night.jpg"},
+      {"bg": "images/bg/courtyard_night.jpg", "cut": true},
       {"text": "不知何時，朴元彬已經站到了將太郎的面前。"},
       {"who": "m1", "text": "好難得是你先約我呢~"},
       {"who": "m4", "text": "那個、就是⋯⋯"},
@@ -581,7 +581,7 @@ RIIIZE_ADD({
       {
         "label": "taken_m4"
       },
-      {"bg": "images/bg/courtyard_night.jpg"},
+      {"bg": "images/bg/courtyard_night.jpg", "cut": true},
       {"text": "不知何時，朴元彬已經站到了將太郎的面前。"},
       {"who": "m1", "text": "好難得是你先約我呢~"},
       {"who": "m4", "text": "那個、就是⋯⋯"},
@@ -622,7 +622,7 @@ RIIIZE_ADD({
       {
         "label": "confess_m5"
       },
-      {"bg": "images/bg/courtyard_night.jpg"},
+      {"bg": "images/bg/courtyard_night.jpg", "cut": true},
       {"text": "李炤熙從遠處走來，磨磨蹭蹭地朝著將太郎的方向靠近。"},
       {"who": "m1", "text": "ㅋㅋㅋ你幹嘛。快點過來呀。"},
       {"who": "m5", "text": "那是因為我有很重要的事要說，我還沒做好準備。"},
@@ -679,7 +679,7 @@ RIIIZE_ADD({
       {
         "label": "taken_m5"
       },
-      {"bg": "images/bg/courtyard_night.jpg"},
+      {"bg": "images/bg/courtyard_night.jpg", "cut": true},
       {"text": "李炤熙從遠處走來，磨磨蹭蹭地朝著將太郎的方向靠近。"},
       {"who": "m1", "text": "ㅋㅋㅋ你幹嘛。快點過來呀。"},
       {"who": "m5", "text": "那是因為我有很重要的事要說，我還沒做好準備。"},
@@ -724,7 +724,7 @@ RIIIZE_ADD({
       {
         "label": "confess_m6"
       },
-      {"bg": "images/bg/courtyard_night.jpg"},
+      {"bg": "images/bg/courtyard_night.jpg", "cut": true},
       {"who": "m6", "text": "sorry! 等很久了吧⋯⋯"},
       {"who": "m1", "text": "ㅋㅋㅋ沒事，不用著急呀~"},
       {"who": "m1", "text": "怎麼突然找我？"},
@@ -783,7 +783,7 @@ RIIIZE_ADD({
       {
         "label": "taken_m6"
       },
-      {"bg": "images/bg/courtyard_night.jpg"},
+      {"bg": "images/bg/courtyard_night.jpg", "cut": true},
       {"who": "m6", "text": "sorry! 等很久了吧⋯⋯"},
       {"who": "m1", "text": "ㅋㅋㅋ沒事，不用著急呀~"},
       {"who": "m1", "text": "怎麼突然找我？"},
